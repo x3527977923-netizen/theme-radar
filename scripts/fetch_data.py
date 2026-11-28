@@ -3,14 +3,16 @@
 
 产出（全部写进 site/data/）：
   home.json      首页盘后驾驶舱：交易日 + 市场广度 + 涨停情绪 + 强势题材
-  limitup.json   涨停解读与连板梯队（涨停池 / 炸板池 / 跌停池 / 题材归因）
-  sectors.json   全部题材当日行情 + 较上一交易日变化 + 真实热度
-  stocks.json    每个题材涨幅靠前的成分股（前 20 只）
+  limitup.json   涨停解读与连板梯队（含选股宝细分概念标签 + 一句话正宗涨停逻辑 + 炸板/跌停/核按钮）
+  sectors.json   全部题材当日行情（东方财富 500+ 实时最新概念为主，新浪兜底）
+  stocks.json    核心热门题材前 25 只成分股（其余题材前端支持东财 JSONP 实时拉取）
   indices.json   主要指数
   history.json   近 30 个交易日 × 题材 的涨幅矩阵（由 data/_daily/*.json 累积）
-  _daily/YYYY-MM-DD.json  当日原始快照（用于累积历史）
+  dates.json     可回看的历史交易日列表（供前端「历史时光机」切换）
+  _daily/YYYY-MM-DD.json    当日全部题材行情快照
+  _archive/YYYY-MM-DD.json  当日驾驶舱与涨停复盘归档快照（供历史日期秒级回放）
 
-数据来源：新浪财经、腾讯财经、东方财富公开行情接口。仅陈述事实，不预测涨跌。
+数据来源：东方财富、选股宝（财联社）、新浪财经、腾讯财经公开接口。仅陈述事实，不预测涨跌。
 """
 import json
 import math
@@ -20,66 +22,40 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "site", "data")
 DAILY = os.path.join(DATA, "_daily")
+ARCHIVE = os.path.join(DATA, "_archive")
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 HDR_SINA = {"User-Agent": UA, "Referer": "https://finance.sina.com.cn/"}
 HDR_EM = {"User-Agent": UA, "Referer": "https://quote.eastmoney.com/"}
+HDR_XGB = {"User-Agent": UA, "Referer": "https://xuangubao.cn/"}
 
+# 过滤非题材类的统计/指数/股本结构/渠道伪板块
 SKIP = {
     "融资融券", "转融券标的", "基金重仓", "QFII重仓", "保险重仓", "社保重仓",
-    "券商重仓", "信托重仓", "超大盘", "大盘", "中盘", "小盘", "微盘",
-    "含H股", "含B股", "含GDR", "央企50", "证金持股", "汇金持股",
-    "预盈预增", "预亏预减", "破净股", "次新股", "股权转让", "参股新股",
-    "本月解禁", "股权激励", "机构调研", "昨日涨停", "举牌概念",
+    "券商重仓", "信托重仓", "超大盘", "大盘", "中盘", "小盘", "微盘", "微盘股", "微盘精选",
+    "含H股", "含B股", "含GDR", "AH股", "AB股", "B股", "H股", "GDR",
+    "央企50", "证金持股", "汇金持股", "百元股", "低价股", "破净股", "长期破净", "红利破净股", "红利股",
+    "预盈预增", "预亏预减", "次新股", "注册制次新股", "近端次新股", "股权转让", "参股新股",
+    "本月解禁", "股权激励", "股权集中", "股权分散", "机构调研", "昨日涨停", "举牌", "举牌概念",
+    "沪股通", "深股通", "转债标的", "QFII新进", "茅指数", "宁组合", "富时罗素", "MSCI中国", "标普概念",
 }
+SKIP_SUBSTR = (
+    "昨日", "HS300", "上证50", "上证180", "上证380", "深成500", "中证500", "央视50",
+    "重仓", "股通", "融券", "破净",
+)
 
-DESC = {
-    "白酒概念": "白酒生产与销售相关的上市公司，代表高端消费品的一类资产。",
-    "猪肉": "生猪养殖、屠宰与肉制品加工相关公司，价格周期跟随猪价波动。",
-    "鸡肉": "白羽鸡、黄羽鸡养殖与禽肉加工相关公司。",
-    "奢侈品": "高端消费与奢侈品牌代理、销售相关的公司。",
-    "华为海思": "与华为海思在芯片、模组或供应链上有合作关系的公司。",
-    "华为汽车": "与华为在智能汽车方案上有合作关系的公司。",
-    "新能源车": "整车、电池、电机电控及充电设施相关公司。",
-    "锂电池": "锂矿、正负极材料、电解液、隔膜与电芯制造相关公司。",
-    "光伏概念": "硅料、硅片、电池片、组件与逆变器相关公司。",
-    "半导体": "芯片设计、制造、封测与设备材料相关公司。",
-    "国产芯片": "以国产替代为主线的芯片设计、制造与设备公司。",
-    "人工智能": "大模型、算力、算法与应用落地相关公司。",
-    "算力概念": "数据中心、服务器、光模块与算力租赁相关公司。",
-    "光模块": "光通信器件与高速光模块制造相关公司。",
-    "军工": "航空、航天、兵器、船舶与军工电子相关公司。",
-    "创新药": "以创新药研发为主线的医药公司。",
-    "医疗器械": "医疗设备、耗材与体外诊断相关公司。",
-    "房地产": "住宅与商业地产开发、运营相关公司。",
-    "煤炭": "动力煤、焦煤开采与销售相关公司。",
-    "有色金属": "铜、铝、锌、黄金等金属采选与冶炼相关公司。",
-    "黄金概念": "黄金采选、冶炼与销售相关公司。",
-    "稀土永磁": "稀土开采、分离与永磁材料相关公司。",
-    "风电": "风机整机、叶片、塔筒与海上风电相关公司。",
-    "储能": "电化学储能、抽水蓄能与储能系统集成相关公司。",
-    "氢能源": "制氢、储运氢、加氢站与燃料电池相关公司。",
-    "食品饮料": "食品加工、饮料制造与调味品相关公司。",
-    "养殖业": "生猪、禽类与水产养殖相关公司。",
-    "游戏概念": "游戏研发、发行与运营相关公司。",
-    "传媒": "影视、出版、广告与内容平台相关公司。",
-    "数据要素": "数据确权、交易、治理与安全相关公司。",
-    "信创": "基础软硬件国产化替代相关公司。",
-    "机器人概念": "工业机器人、人形机器人与核心零部件相关公司。",
-    "充电桩": "充电设备制造与充电运营相关公司。",
-    "特斯拉概念": "特斯拉供应链上的零部件与材料公司。",
-    "苹果概念": "苹果供应链上的零部件与组装公司。",
-    "消费电子": "手机、可穿戴与消费电子零组件相关公司。",
-    "聚氨酯": "聚氨酯原料（MDI、TDI 等）生产与应用相关公司。",
-    "仿制药": "以仿制药品生产与销售为主的公司。",
-    "股期概念": "与股指期货、期权等衍生品相关的标的集合。",
-}
+
+def is_pseudo_board(name: str) -> bool:
+    if not name or name in SKIP:
+        return True
+    return any(k in name for k in SKIP_SUBSTR)
 
 
 def http(url, headers=None, timeout=20, tries=4):
@@ -91,7 +67,7 @@ def http(url, headers=None, timeout=20, tries=4):
                 return r.read()
         except Exception as e:
             last = e
-            time.sleep(1.2 * (i + 1))
+            time.sleep(1.0 * (i + 1))
     raise last
 
 
@@ -100,6 +76,7 @@ def write_json_safe(path, payload, is_valid=True, indent=None):
     if (not is_valid) and os.path.isfile(path):
         print(f"WARN: {os.path.basename(path)} 新数据无效/为空，保留已有文件")
         return False
+    os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=indent)
@@ -114,6 +91,10 @@ def _qt_prefix(code):
     if c.startswith(("6", "5", "900")):
         return "sh" + c
     return "sz" + c
+
+
+def gbk_text(url, headers=None):
+    return http(url, headers).decode("gbk", "ignore")
 
 
 def fetch_tencent_quotes(codes):
@@ -144,10 +125,6 @@ def fetch_tencent_quotes(codes):
     return res
 
 
-def gbk_text(url, headers=None):
-    return http(url, headers).decode("gbk", "ignore")
-
-
 def fmt_hhmmss(v):
     if not v:
         return ""
@@ -165,6 +142,55 @@ def market_trade_date():
         d = ts[:8]
         return f"{d[:4]}-{d[4:6]}-{d[6:8]}"
     return datetime.now().strftime("%Y-%m-%d")
+
+
+# ---------- 选股宝涨停原因与细分题材解析 ----------
+def fetch_xgb_reasons(trade_date=None):
+    """拉取选股宝涨停池人工梳理的「细分题材标签 + 板块催化 + 个股一句话正宗涨停逻辑」"""
+    url = "https://flash-api.xuangubao.cn/api/pool/detail?pool_name=limit_up"
+    if trade_date:
+        # 先拉默认池核对日期，若不一致则带 date 参数拉指定日
+        try:
+            raw0 = http(url, headers=HDR_XGB, timeout=12, tries=2).decode("utf-8", "ignore")
+            items = json.loads(raw0).get("data") or []
+            if items:
+                ts0 = items[0].get("last_limit_up") or items[0].get("first_limit_up") or 0
+                dt0 = datetime.fromtimestamp(ts0).strftime("%Y-%m-%d") if ts0 else ""
+                if dt0 and dt0 != trade_date:
+                    raw1 = http(f"{url}&date={trade_date}", headers=HDR_XGB, timeout=12, tries=2).decode("utf-8", "ignore")
+                    items = json.loads(raw1).get("data") or []
+        except Exception as e:
+            print("选股宝涨停解读拉取失败:", repr(e)[:100])
+            return {}, {}
+    else:
+        try:
+            raw0 = http(url, headers=HDR_XGB, timeout=12, tries=2).decode("utf-8", "ignore")
+            items = json.loads(raw0).get("data") or []
+        except Exception:
+            return {}, {}
+
+    by_code = {}
+    plate_catalysts = {}
+    for it in items:
+        sym = str(it.get("symbol") or "")
+        code = sym.split(".")[0].strip()
+        if not code:
+            continue
+        sr = it.get("surge_reason") or {}
+        reason = str(sr.get("stock_reason") or "").strip()
+        plates = []
+        for p in (sr.get("related_plates") or []):
+            pname = str(p.get("plate_name") or "").strip()
+            preason = str(p.get("plate_reason") or "").strip()
+            if pname and pname not in ("其他", "其它", "ST股", "公告"):
+                plates.append(pname)
+                if preason and pname not in plate_catalysts:
+                    plate_catalysts[pname] = preason
+        by_code[code] = {
+            "plates": plates,
+            "reason": reason,
+        }
+    return by_code, plate_catalysts
 
 
 # ---------- 东财涨停/炸板/跌停池（自动翻页拉全量，防止百股涨停日截断） ----------
@@ -211,18 +237,29 @@ def fetch_limitup(trade_date, prev_date=None):
     except Exception as e:
         print("跌停池拉取失败:", repr(e)[:100])
 
+    xgb_map, plate_catalysts = fetch_xgb_reasons(trade_date)
+
     zt_list = []
     for x in zt_raw:
+        code = str(x.get("c") or "")
         zttj = x.get("zttj") or {}
         days, ct = zttj.get("days") or 0, zttj.get("ct") or 0
         stat = f"{days}天{ct}板" if days > 1 and ct > 1 else ""
+        hybk = (x.get("hybk") or "其他").strip() or "其他"
+        xgb = xgb_map.get(code) or {}
+        plates = xgb.get("plates") or []
+        reason = xgb.get("reason") or ""
+        primary_tag = plates[0] if plates else hybk
         zt_list.append({
-            "code": str(x.get("c") or ""),
+            "code": code,
             "name": x.get("n") or "",
             "price": round((x.get("p") or 0) / 1000.0, 2),
             "pct": round(float(x.get("zdp") or 0), 2),
             "lbc": int(x.get("lbc") or 1),
-            "hybk": (x.get("hybk") or "其他").strip() or "其他",
+            "hybk": primary_tag,
+            "industry": hybk,
+            "plates": plates,
+            "reason": reason,
             "fund": float(x.get("fund") or 0),
             "amount": float(x.get("amount") or 0),
             "hs": round(float(x.get("hs") or 0), 2),
@@ -247,15 +284,20 @@ def fetch_limitup(trade_date, prev_date=None):
             "stocks": arr,
         })
 
-    # 按所属题材/行业归因
+    # 按细分题材归因（优先使用选股宝精准概念标签，无标签时回退东财行业）
     by_theme = {}
     for s in zt_list:
-        by_theme.setdefault(s["hybk"], []).append(s)
+        tags = s["plates"] if s["plates"] else ([s["industry"]] if s["industry"] != "其他" else ["其他"])
+        for tg in tags:
+            by_theme.setdefault(tg, []).append(s)
     theme_groups = []
     for tname, arr in by_theme.items():
+        if tname == "其他" and len(by_theme) > 5:
+            continue
         arr_sorted = sorted(arr, key=lambda x: (-x["lbc"], x["fbt"] or "99:99:99"))
         theme_groups.append({
             "name": tname,
+            "plate_reason": plate_catalysts.get(tname) or "",
             "count": len(arr_sorted),
             "max_board": max(x["lbc"] for x in arr_sorted),
             "total_seal": sum(x["fund"] for x in arr_sorted),
@@ -325,7 +367,7 @@ def fetch_limitup(trade_date, prev_date=None):
             prev_raw = []
         if prev_raw:
             today_zt_codes = {x["code"] for x in zt_list}
-            prev_by_tier = {1: [], 2: [], 3: []}  # 3 代表 3板及以上
+            prev_by_tier = {1: [], 2: [], 3: []}
             prev_items = []
             for x in prev_raw:
                 c = str(x.get("c") or "")
@@ -359,7 +401,6 @@ def fetch_limitup(trade_date, prev_date=None):
             promotion["promoted_total"] = prom_total
             promotion["overall_rate"] = round(prom_total / prev_total * 100, 1) if prev_total else None
 
-            # 拉取昨日涨停股今日收盘涨跌幅（计算溢价率 & 核按钮）
             qt = fetch_tencent_quotes([x["code"] for x in prev_items])
             pcts = []
             for it in prev_items:
@@ -402,17 +443,74 @@ def fetch_limitup(trade_date, prev_date=None):
         "themes": theme_groups,
         "zb_pool": zb_list,
         "dt_pool": dt_list,
+        "reason_count": sum(1 for s in zt_list if s.get("reason")),
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
     }
 
 
-# ---------- 题材 ----------
-def fetch_sectors():
-    """新浪概念板块（172 个）
-    字段顺序：
-      0:code 1:name 2:count 3:avg_price 4:avg_chg_yuan 5:pct(%)
-      6:volume 7:amount 8:lead_code 9:lead_pct(%) 10:lead_price 11:lead_chg_yuan 12:lead_name
-    """
+# ---------- 题材（东方财富 500+ 实时概念为主，新浪概念兜底） ----------
+def fetch_sectors_em():
+    """东方财富全部概念板块（m:90+t:3），过滤伪统计板块后约 500 个最新概念"""
+    out = []
+    seen = set()
+    for pn in range(1, 10):
+        url = (f"https://push2.eastmoney.com/api/qt/clist/get"
+               f"?pn={pn}&pz=100&po=1&np=1&fltt=2&invt=2&fid=f3&fs=m:90+t:3"
+               f"&fields=f12,f14,f3,f6,f62,f104,f105,f128,f136,f140")
+        raw = http(url, headers=HDR_EM, timeout=15, tries=3).decode("utf-8", "ignore")
+        d = json.loads(raw).get("data") or {}
+        diff = d.get("diff") or []
+        if not diff:
+            break
+        for x in diff:
+            code = str(x.get("f12") or "").strip()
+            name = str(x.get("f14") or "").strip()
+            if not code or not name or code in seen or is_pseudo_board(name):
+                continue
+            seen.add(code)
+            def fnum(k):
+                v = x.get(k)
+                if v is None or v == "-":
+                    return None
+                try:
+                    return float(v)
+                except Exception:
+                    return None
+            pct = fnum("f3")
+            amt = fnum("f6")
+            inflow = fnum("f62")
+            up_c = int(fnum("f104") or 0)
+            dn_c = int(fnum("f105") or 0)
+            cnt = (up_c + dn_c) if (up_c or dn_c) else None
+            lead_pct = fnum("f136")
+            lead_name = str(x.get("f128") or "").strip() or None
+            if lead_name == "-":
+                lead_name = None
+            lead_code = str(x.get("f140") or "").strip()
+            if lead_code == "-":
+                lead_code = ""
+            out.append({
+                "code": code,
+                "name": name,
+                "count": cnt,
+                "up_count": up_c,
+                "down_count": dn_c,
+                "amount": amt,
+                "main_inflow": inflow,
+                "pct": round(pct, 2) if pct is not None else None,
+                "lead_code": lead_code,
+                "lead_name": lead_name,
+                "lead_pct": round(lead_pct, 2) if lead_pct is not None else None,
+                "src": "eastmoney",
+            })
+        if len(diff) < 100:
+            break
+    out.sort(key=lambda x: (x["pct"] is not None, x["pct"] or -99), reverse=True)
+    return out
+
+
+def fetch_sectors_sina():
+    """新浪概念板块兜底（172 个）"""
     url = "https://vip.stock.finance.sina.com.cn/q/view/newFLJK.php?param=class"
     txt = gbk_text(url)
     body = txt.split("=", 1)[1].strip().strip(";").strip()
@@ -421,6 +519,8 @@ def fetch_sectors():
     for k, v in obj.items():
         p = v.split(",")
         if len(p) < 13:
+            continue
+        if is_pseudo_board(p[1]):
             continue
         try:
             pct = round(float(p[5]), 2)
@@ -438,12 +538,59 @@ def fetch_sectors():
             "lead_code": re.sub(r"^[a-z]{2}", "", p[8]),
             "lead_name": p[12] if len(p) > 12 else None,
             "lead_pct": lead_pct,
+            "src": "sina",
         })
     out.sort(key=lambda x: (x["pct"] is not None, x["pct"] or -99), reverse=True)
     return out
 
 
-def sector_stocks(code, num=20):
+def fetch_sectors():
+    try:
+        em = fetch_sectors_em()
+        if len(em) >= 200:
+            return em
+    except Exception as e:
+        print("东财概念列表失败，回退新浪:", repr(e)[:100])
+    return fetch_sectors_sina()
+
+
+def sector_stocks_em(bk_code, num=25):
+    url = (f"https://push2.eastmoney.com/api/qt/clist/get"
+           f"?pn=1&pz={num}&po=1&np=1&fltt=2&invt=2&fid=f3&fs=b:{bk_code}+f:!50"
+           f"&fields=f12,f14,f2,f3,f6,f8,f21")
+    try:
+        raw = http(url, headers=HDR_EM, timeout=12, tries=2).decode("utf-8", "ignore")
+        diff = (json.loads(raw).get("data") or {}).get("diff") or []
+    except Exception:
+        return []
+    out = []
+    for x in diff:
+        nm = str(x.get("f14") or "")
+        if not nm or "退" in nm:
+            continue
+        try:
+            price = float(x.get("f2"))
+            pct = round(float(x.get("f3")), 2)
+        except Exception:
+            continue
+        if price <= 0:
+            continue
+        amt = x.get("f6")
+        hs = x.get("f8")
+        ltsz = x.get("f21")
+        out.append({
+            "code": str(x.get("f12") or ""),
+            "name": nm,
+            "price": price,
+            "pctChg": pct,
+            "amount": float(amt) if isinstance(amt, (int, float)) else None,
+            "hs": round(float(hs), 2) if isinstance(hs, (int, float)) else None,
+            "ltsz": float(ltsz) if isinstance(ltsz, (int, float)) else None,
+        })
+    return out
+
+
+def sector_stocks_sina(code, num=25):
     url = ("https://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/"
            f"Market_Center.getHQNodeData?page=1&num={num}&sort=changepercent&asc=0&node={code}")
     try:
@@ -459,24 +606,110 @@ def sector_stocks(code, num=20):
             continue
         try:
             price = float(x.get("trade"))
+            pct = round(float(x.get("changepercent")), 2)
         except Exception:
             continue
         if not price or price <= 0:
             continue
-        try:
-            pct = round(float(x.get("changepercent")), 2)
-        except Exception:
-            pct = None
-        if pct is None:
-            continue
         out.append({
             "code": re.sub(r"^[a-z]{2}", "", str(x.get("code", ""))),
-            "name": x.get("name"),
-            "price": x.get("trade"),
+            "name": nm,
+            "price": price,
             "pctChg": pct,
             "amount": x.get("amount"),
         })
     return out
+
+
+def sector_stocks(code, num=25):
+    if str(code).startswith("BK"):
+        return sector_stocks_em(code, num)
+    return sector_stocks_sina(code, num)
+
+
+def backfill_bk_history_if_needed(sectors, trade_date):
+    """首次切换到东财 BK 概念体系时，自动用东财板块日K回填近 26 个交易日的真实板块历史"""
+    dates_pre = recent_dates(30)
+    prev_d = next((d for d in dates_pre if d < trade_date), None)
+    if prev_d:
+        pd = load_daily(prev_d) or {}
+        sample_keys = list((pd.get("rows") or {}).keys())[:5]
+        if sample_keys and any(k.startswith("BK") for k in sample_keys):
+            return  # 已经是 BK 历史体系，无需回填
+
+    print("检测到旧版概念历史，正在回填近 26 个交易日的东财最新概念板块日 K 历史...")
+    # 选取当日涨幅前 100 + 成交额前 120 的去重核心板块回填真实板块指数日 K
+    top_by_pct = sectors[:100]
+    top_by_amt = sorted(sectors, key=lambda x: -(x.get("amount") or 0))[:120]
+    picked_map = {}
+    for s in top_by_pct + top_by_amt:
+        if s["code"].startswith("BK"):
+            picked_map[s["code"]] = s
+    targets = list(picked_map.values())
+
+    def fetch_one_kline(s):
+        code = s["code"]
+        url = (f"https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=90.{code}"
+               f"&fields1=f1,f2,f3&fields2=f51,f53,f57,f58&klt=101&fqt=1&end=20500101&lmt=28")
+        try:
+            raw = http(url, headers=HDR_EM, timeout=12, tries=2).decode("utf-8", "ignore")
+            kl = ((json.loads(raw).get("data") or {}).get("klines")) or []
+            out = {}
+            for line in kl:
+                p = line.split(",")
+                # f51=date, f53=close, f57=amount, f58=pct_chg(%)
+                if len(p) >= 4:
+                    out[p[0]] = {
+                        "pct": round(float(p[3]), 2),
+                        "amount": float(p[2]) if p[2] else None,
+                    }
+            return code, s, out
+        except Exception:
+            return code, s, {}
+
+    by_date = {}
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        for code, s, kmap in ex.map(fetch_one_kline, targets):
+            for dt, cell in kmap.items():
+                if dt >= trade_date:
+                    continue
+                by_date.setdefault(dt, {})[code] = {
+                    "name": s["name"],
+                    "pct": cell["pct"],
+                    "count": s["count"],
+                    "lead_name": None,
+                    "lead_pct": None,
+                    "amount": cell["amount"],
+                }
+
+    # 同时把旧 _daily 中同名概念的数据合并补齐（保留领涨股信息）
+    name_to_bk = {s["name"]: s for s in sectors}
+    for dt in list(dates_pre):
+        if dt >= trade_date:
+            continue
+        old = load_daily(dt)
+        if not old:
+            continue
+        day_rows = by_date.setdefault(dt, {})
+        for old_code, v in (old.get("rows") or {}).items():
+            nm = v.get("name")
+            if old_code.startswith("BK"):
+                day_rows.setdefault(old_code, v)
+            elif nm in name_to_bk:
+                bk = name_to_bk[nm]["code"]
+                if bk in day_rows:
+                    if not day_rows[bk].get("lead_name") and v.get("lead_name"):
+                        day_rows[bk]["lead_name"] = v.get("lead_name")
+                        day_rows[bk]["lead_pct"] = v.get("lead_pct")
+                else:
+                    day_rows[bk] = {**v, "count": name_to_bk[nm]["count"] or v.get("count")}
+
+    written = 0
+    for dt, rows in sorted(by_date.items()):
+        if len(rows) >= 50:
+            write_json_safe(os.path.join(DAILY, dt + ".json"), {"date": dt, "rows": rows}, is_valid=True)
+            written += 1
+    print(f"已回填并升级 {written} 个历史交易日的东财概念快照。")
 
 
 # ---------- 东财板块主力资金流向 ----------
@@ -490,6 +723,9 @@ def _em_flow_list(fs, po=1, pz=25):
     diff = (d.get("data") or {}).get("diff") or []
     out = []
     for x in diff:
+        nm = str(x.get("f14") or "")
+        if is_pseudo_board(nm):
+            continue
         def num(k):
             v = x.get(k)
             if v is None or v == "-":
@@ -500,7 +736,7 @@ def _em_flow_list(fs, po=1, pz=25):
                 return None
         out.append({
             "code": str(x.get("f12") or ""),
-            "name": str(x.get("f14") or ""),
+            "name": nm,
             "pct": num("f3"),
             "main_inflow": num("f62"),
             "main_ratio": num("f184"),
@@ -526,7 +762,7 @@ def fetch_fund_flow(trade_date):
         ("industry_out", "m:90+t:2", 0),
     ]:
         try:
-            res[key] = _em_flow_list(fs, po=po, pz=25)
+            res[key] = _em_flow_list(fs, po=po, pz=35)[:25]
         except Exception as e:
             print(f"资金流 {key} 拉取失败:", repr(e)[:100])
     return res
@@ -641,8 +877,6 @@ def fetch_lhb(trade_date):
         out["net_buy"] = sorted([r for r in all_rows if r["net_amt"] > 0], key=lambda r: -r["net_amt"])[:30]
         out["net_sell"] = sorted([r for r in all_rows if r["net_amt"] < 0], key=lambda r: r["net_amt"])[:30]
 
-        # 并发拉取净买前 15 / 净卖前 15 的买卖前五席位明细
-        from concurrent.futures import ThreadPoolExecutor
         buy_targets = out["net_buy"][:15]
         sell_targets = out["net_sell"][:15]
         if buy_targets or sell_targets:
@@ -673,23 +907,37 @@ def fetch_lhb(trade_date):
     return out
 
 
-# ---------- 隔夜外盘 → A 股映射 ----------
-GLOBAL_MAP = [
-    ("usSOXX", "费城半导体ETF", "半导体/芯片", [("gn_bdt", "半导体"), ("gn_gcxp", "国产芯片"), ("gn_hwhs", "华为海思")]),
-    ("usNVDA", "英伟达 NVDA", "AI算力", [("gn_rgzn", "人工智能"), ("gn_slgn", "算力概念"), ("gn_gmk", "光模块")]),
-    ("usXLK", "美股科技ETF", "科技成长", [("gn_rgzn", "人工智能"), ("gn_xc", "信创"), ("gn_sjys", "数据要素")]),
-    ("usTSLA", "特斯拉 TSLA", "智能汽车/机器人", [("gn_tslgn", "特斯拉概念"), ("gn_xnyc", "新能源车"), ("gn_jqrgn", "机器人概念")]),
-    ("usAAPL", "苹果 AAPL", "消费电子", [("gn_pggn", "苹果概念"), ("gn_xfdz", "消费电子")]),
-    ("usKWEB", "中概互联ETF", "互联网/传媒", [("gn_cm", "传媒"), ("gn_yxgn", "游戏概念")]),
-    ("usGLD", "黄金ETF", "贵金属", [("gn_hjgn", "黄金概念"), ("gn_ysjs", "有色金属")]),
-    ("usXLE", "美股能源ETF", "传统能源", [("gn_mt", "煤炭")]),
-    ("usXLV", "美股医疗ETF", "医药医疗", [("gn_cxy", "创新药"), ("gn_ylqx", "医疗器械")]),
+# ---------- 隔夜外盘 → A 股映射（自动绑定东财最新 BK 代码） ----------
+GLOBAL_MAP_SPEC = [
+    ("usSOXX", "费城半导体ETF", "半导体/芯片", ["半导体", "高带宽内存", "国产芯片", "华为海思"]),
+    ("usNVDA", "英伟达 NVDA", "AI算力", ["算力概念", "CPO概念", "华为昇腾", "人工智能"]),
+    ("usXLK", "美股科技ETF", "科技成长", ["AI智能体", "人工智能", "信创", "数据要素"]),
+    ("usTSLA", "特斯拉 TSLA", "智能汽车/机器人", ["人形机器人", "固态电池", "无人驾驶", "特斯拉"]),
+    ("usAAPL", "苹果 AAPL", "消费电子", ["消费电子", "苹果概念", "AI手机"]),
+    ("usKWEB", "中概互联ETF", "互联网/传媒", ["电商概念", "文化传媒", "网络游戏"]),
+    ("usGLD", "黄金ETF", "贵金属", ["黄金概念", "贵金属", "小金属"]),
+    ("usXLE", "美股能源ETF", "传统能源", ["油气设服", "煤炭概念"]),
+    ("usXLV", "美股医疗ETF", "医药医疗", ["创新药", "合成生物", "医疗器械"]),
 ]
 
 
-def fetch_global_map(trade_date):
-    syms = [x[0] for x in GLOBAL_MAP]
-    meta = {x[0].replace("us", ""): x for x in GLOBAL_MAP}
+def resolve_theme_links(names, sectors):
+    name_map = {s["name"]: s["code"] for s in sectors}
+    out = []
+    for nm in names:
+        if nm in name_map:
+            out.append({"code": name_map[nm], "name": nm})
+            continue
+        # 模糊匹配（如 算力概念 -> 东数西算/算力租赁）
+        hit = next((s for s in sectors if nm.replace("概念", "") in s["name"]), None)
+        if hit and not any(x["code"] == hit["code"] for x in out):
+            out.append({"code": hit["code"], "name": hit["name"]})
+    return out[:3]
+
+
+def fetch_global_map(trade_date, sectors):
+    syms = [x[0] for x in GLOBAL_MAP_SPEC]
+    meta = {x[0].replace("us", ""): x for x in GLOBAL_MAP_SPEC}
     items = []
     try:
         txt = gbk_text("https://qt.gtimg.cn/q=" + ",".join(syms),
@@ -714,7 +962,7 @@ def fetch_global_map(trade_date):
                 "sector": m[2],
                 "price": f[3],
                 "pct": pct,
-                "a_themes": [{"code": c, "name": n} for c, n in m[3]],
+                "a_themes": resolve_theme_links(m[3], sectors),
             })
     except Exception as e:
         print("外盘映射拉取失败:", repr(e)[:100])
@@ -827,12 +1075,13 @@ def calc_hot(pct, amount, zt_hits=0):
         score += max(-20.0, min(50.0, (pct + 2.0) * 7.0))
     if amount and amount > 0:
         score += min(30.0, max(0.0, (math.log10(amount) - 7.5) * 9.0))
-    score += zt_hits * 15.0
+    score += min(45.0, zt_hits * 8.0)
     return max(0, int(round(score)))
 
 
 def main():
     os.makedirs(DAILY, exist_ok=True)
+    os.makedirs(ARCHIVE, exist_ok=True)
     try:
         trade_date = market_trade_date()
     except Exception as e:
@@ -842,9 +1091,10 @@ def main():
 
     force = "--force" in sys.argv
     existing = load_daily(trade_date)
-    if (not force) and existing and len((existing.get("rows") or {})) >= 150:
-        if all(os.path.isfile(os.path.join(DATA, fn)) for fn in ("limitup.json", "flow.json", "global.json", "home.json")):
-            # 检查龙虎榜是否已更新到当日（龙虎榜常在 16:30~17:30 才出，晚于 15:10 首轮抓取）
+    existing_keys = list(((existing or {}).get("rows") or {}).keys())
+    has_bk = any(k.startswith("BK") for k in existing_keys[:10])
+    if (not force) and existing and has_bk and len(existing_keys) >= 250:
+        if all(os.path.isfile(os.path.join(DATA, fn)) for fn in ("limitup.json", "flow.json", "global.json", "home.json", "dates.json")):
             lhb_path = os.path.join(DATA, "lhb.json")
             lhb_cur_date = None
             if os.path.isfile(lhb_path):
@@ -862,38 +1112,45 @@ def main():
                 else:
                     print("当日行情已存在，龙虎榜(%s)尚未公布，跳过。" % trade_date)
                 return 0
-            print("当天数据已完整存在（%d 个题材 + 当日龙虎榜），跳过。需要重抓请加 --force" % len(existing.get("rows") or {}))
+            print("当天数据已完整存在（%d 个题材 + 当日龙虎榜），跳过。需要重抓请加 --force" % len(existing_keys))
             return 0
 
     try:
         sectors = fetch_sectors()
     except Exception as e:
-        print("WARN: 新浪题材接口暂时不可达，保留已有数据并跳过本次运行:", repr(e)[:120])
+        print("WARN: 题材接口暂时不可达，保留已有数据并跳过本次运行:", repr(e)[:120])
         return 0
     if not sectors:
         print("WARN: 题材数据为空，放弃本次生成（保留上次数据）")
         return 0
-    print("题材数:", len(sectors))
+    print("题材数:", len(sectors), "源:", sectors[0].get("src"))
+
+    # 如历史 _daily 尚未升级为东财 BK 概念体系，自动回填近 26 个交易日
+    if sectors[0]["code"].startswith("BK"):
+        backfill_bk_history_if_needed(sectors, trade_date)
 
     dates_pre = recent_dates(30)
     prev_date = next((d for d in dates_pre if d < trade_date), None)
 
-    # ---- limitup.json + 快讯归因 + 情绪历史 ----
+    # ---- limitup.json + 选股宝涨停逻辑 + 快讯归因 + 情绪历史 ----
     news = fetch_news(limit=200)
     limitup = fetch_limitup(trade_date, prev_date=prev_date)
     for g in limitup.get("themes") or []:
         g["catalyst"] = match_news(g["name"], news)
     for tier in limitup.get("ladders") or []:
         for s in tier.get("stocks") or []:
-            s["catalyst"] = match_news(s["name"], news) or match_news(s["hybk"], news)
-    limitup["news_feed"] = news[:20]
+            if not s.get("reason"):
+                cat = match_news(s["name"], news) or match_news(s["hybk"], news)
+                if cat:
+                    s["catalyst"] = cat
+    limitup["news_feed"] = news[:25]
     lu_ok = (limitup["summary"]["zt_count"] > 0 or limitup["summary"]["zb_count"] > 0)
     write_json_safe(os.path.join(DATA, "limitup.json"), limitup, is_valid=lu_ok)
     sm = limitup["summary"]
     emo_hist = update_emotion_history(trade_date, limitup) if lu_ok else []
-    print("涨停池: 涨停 %d / 炸板 %d (%.1f%%) / 跌停 %d / 最高 %d 板 / 昨涨停溢价 %s%% | 情绪历史 %d 天"
-          % (sm["zt_count"], sm["zb_count"], sm["zb_rate"], sm["dt_count"], sm["max_board"],
-             sm.get("prev_zt_avg_pct"), len(emo_hist)))
+    print("涨停池: 涨停 %d (含逻辑解读 %d) / 炸板 %d (%.1f%%) / 跌停 %d / 最高 %d 板 / 昨涨停溢价 %s%%"
+          % (sm["zt_count"], limitup.get("reason_count", 0), sm["zb_count"], sm["zb_rate"],
+             sm["dt_count"], sm["max_board"], sm.get("prev_zt_avg_pct")))
 
     # ---- flow.json ----
     flow = fetch_fund_flow(trade_date)
@@ -907,19 +1164,29 @@ def main():
     print("龙虎榜(%s): 净买 %d / 净卖 %d" % (lhb["data_date"], len(lhb["net_buy"]), len(lhb["net_sell"])))
 
     # ---- global.json ----
-    global_map = fetch_global_map(trade_date)
+    global_map = fetch_global_map(trade_date, sectors)
     write_json_safe(os.path.join(DATA, "global.json"), global_map, is_valid=bool(global_map["items"]))
     print("外盘映射: %d 项" % len(global_map["items"]))
 
-    zt_codes = {s["code"] for l in limitup["ladders"] for s in l["stocks"]}
+    zt_all_stocks = [s for l in limitup["ladders"] for s in l["stocks"]]
+    zt_codes = {s["code"] for s in zt_all_stocks}
+
+    # 按题材名统计涨停匹配池（结合选股宝标签与行业名）
+    zt_by_tag = {}
+    for s in zt_all_stocks:
+        for tg in set((s.get("plates") or []) + [s.get("industry") or "", s.get("hybk") or ""]):
+            k = tg.replace("概念", "").replace("板块", "").strip()
+            if len(k) >= 2:
+                zt_by_tag.setdefault(k, set()).add(s["code"])
 
     # 当日快照落盘
     write_json_safe(
         os.path.join(DAILY, trade_date + ".json"),
         {"date": trade_date,
          "rows": {s["code"]: {"name": s["name"], "pct": s["pct"],
-                              "count": s["count"], "lead_name": s["lead_name"],
-                              "lead_pct": s["lead_pct"], "amount": s["amount"]}
+                              "count": s["count"], "lead_code": s.get("lead_code"),
+                              "lead_name": s["lead_name"], "lead_pct": s["lead_pct"],
+                              "amount": s["amount"]}
                   for s in sectors}},
         is_valid=len(sectors) >= 100,
     )
@@ -932,12 +1199,21 @@ def main():
         if pd:
             prev = {k: v.get("pct") for k, v in (pd.get("rows") or {}).items()}
 
-    # ---- stocks.json（每个题材前 20 只） ----
+    # ---- stocks.json（预抓前 65 个最活跃/领涨概念的成分股供秒开与全局搜索；其余题材前端走东财 JSONP 实时拉取） ----
+    hot_candidates = []
+    seen_c = set()
+    for s in sectors[:45] + sorted(sectors, key=lambda x: -(x.get("amount") or 0))[:35]:
+        if s["code"] not in seen_c:
+            seen_c.add(s["code"])
+            hot_candidates.append(s)
+    hot_candidates = hot_candidates[:65]
+
     all_stocks = {}
-    for i, s in enumerate(sectors, 1):
-        all_stocks[s["code"]] = sector_stocks(s["code"], 20)
-        if i % 30 == 0:
-            print("  成分股进度 %d/%d" % (i, len(sectors)))
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        for s, arr in zip(hot_candidates, ex.map(lambda item: sector_stocks(item["code"], 25), hot_candidates)):
+            if arr:
+                all_stocks[s["code"]] = arr
+    print("核心题材成分股预缓存: %d 个题材" % len(all_stocks))
     with open(os.path.join(DATA, "stocks.json"), "w", encoding="utf-8") as f:
         json.dump({"data_date": trade_date, "data": all_stocks}, f, ensure_ascii=False)
 
@@ -949,18 +1225,24 @@ def main():
         if prev_date and s["pct"] is not None and prev.get(code) is not None:
             d = round(s["pct"] - prev[code], 2)
         st_list = all_stocks.get(code) or []
-        zt_hits = sum(1 for x in st_list if x["code"] in zt_codes)
+        matched_codes = {x["code"] for x in st_list if x["code"] in zt_codes}
+        clean_nm = s["name"].replace("概念", "").replace("板块", "").strip()
+        if clean_nm in zt_by_tag:
+            matched_codes |= zt_by_tag[clean_nm]
+        zt_hits = len(matched_codes)
         hot = calc_hot(s["pct"], s["amount"], zt_hits)
         data_rows.append({
             "id": code, "code": code, "name": s["name"],
             "name_code": code.upper(),
-            "pct": s["pct"], "pct_chg": s["pct"], "pct_src": "sina",
+            "pct": s["pct"], "pct_chg": s["pct"], "pct_src": s.get("src", "eastmoney"),
             "delta": d,
             "count": s["count"], "stock_count": s["count"],
+            "up_count": s.get("up_count"), "down_count": s.get("down_count"),
             "amount": s["amount"],
+            "main_inflow": s.get("main_inflow"),
             "lead_code": s["lead_code"], "lead_name": s["lead_name"],
             "lead_pct": s["lead_pct"],
-            "leader": {"name": s["lead_name"], "pctChg": s["lead_pct"]},
+            "leader": {"code": s["lead_code"], "name": s["lead_name"], "pctChg": s["lead_pct"]},
             "hot": hot, "limit_up": zt_hits,
         })
     with open(os.path.join(DATA, "sectors.json"), "w", encoding="utf-8") as f:
@@ -975,15 +1257,24 @@ def main():
         idx = []
     write_json_safe(os.path.join(DATA, "indices.json"), {"data": idx}, is_valid=bool(idx))
 
-    # ---- history.json ----
+    # ---- history.json & dates.json ----
     hist_dates = sorted(recent_dates(30))
+    write_json_safe(os.path.join(DATA, "dates.json"),
+                    {"dates": hist_dates, "latest": trade_date}, is_valid=bool(hist_dates))
+
+    active_codes = {s["code"] for s in sectors}
     hist_rows = {}
     for d in hist_dates:
         dd = load_daily(d)
         if not dd:
             continue
         for code, v in (dd.get("rows") or {}).items():
+            if active_codes and code not in active_codes:
+                continue
+            if is_pseudo_board(v.get("name", "")):
+                continue
             hist_rows.setdefault(code, {"name": v.get("name"), "cells": {}})
+            hist_rows[code]["name"] = v.get("name") or hist_rows[code]["name"]
             hist_rows[code]["cells"][d] = {"pct_chg": v.get("pct"),
                                            "lead_name": v.get("lead_name"),
                                            "lead_pct": v.get("lead_pct")}
@@ -994,19 +1285,19 @@ def main():
         json.dump({"dates": hist_dates, "rows": rows}, f, ensure_ascii=False)
 
     # ---- home.json（盘后驾驶舱） ----
-    cand = [r for r in data_rows if r["name"] not in SKIP and r["pct"] is not None]
+    cand = [r for r in data_rows if not is_pseudo_board(r["name"]) and r["pct"] is not None]
     cand.sort(key=lambda r: r["pct"], reverse=True)
     themes = []
-    for s in cand[:8]:
+    for s in cand[:10]:
         code = s["code"]
         prev_pct = prev.get(code) if prev_date else None
         themes.append({
             "code": code, "name": s["name"], "pct": s["pct"],
             "delta": s["delta"], "prev_pct": prev_pct,
             "stock_count": s["count"], "amount": s["amount"],
+            "lead_code": s["lead_code"],
             "lead_name": s["lead_name"], "lead_pct": s["lead_pct"],
             "hot": s["hot"], "limit_up": s["limit_up"],
-            "desc": DESC.get(s["name"]) or f"题材分类，包含 {s['count']} 只股票。",
             "stocks": [{"code": x["code"], "name": x["name"], "pct": x["pctChg"]}
                        for x in (all_stocks.get(code) or [])[:3]],
             "news": match_news(s["name"], news),
@@ -1016,11 +1307,11 @@ def main():
     last5 = hist_dates[-5:]
     sustained = []
     for r in rows:
-        if r["name"] in SKIP:
+        if is_pseudo_board(r["name"]):
             continue
         up_days = sum(1 for d in last5 if (r["cells"].get(d) or {}).get("pct_chg") is not None and r["cells"][d]["pct_chg"] > 0)
         latest = (r["cells"].get(trade_date) or {}).get("pct_chg")
-        if up_days >= 2 and latest is not None:
+        if up_days >= 3 and latest is not None:
             sustained.append({
                 "code": r["code"], "name": r["name"],
                 "up_days": up_days, "window": len(last5), "latest": latest,
@@ -1036,12 +1327,12 @@ def main():
         "market_trade_date": trade_date, "is_latest": True,
         "stats": {"total": total, "up": up, "down": down, "flat": total - up - down},
         "emotion": limitup["summary"],
-        "top_ladders": [l for l in limitup["ladders"] if l["board"] >= 2][:4],
-        "zt_themes": limitup["themes"][:8],
+        "top_ladders": [l for l in limitup["ladders"] if l["board"] >= 2][:5],
+        "zt_themes": limitup["themes"][:10],
         "top_inflow": flow["concept_in"][:6],
         "global_items": global_map["items"][:6],
         "themes": themes,
-        "sustained": sustained[:6],
+        "sustained": sustained[:8],
         "sustained_dates": last5,
         "note": None,
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
@@ -1049,7 +1340,21 @@ def main():
     with open(os.path.join(DATA, "home.json"), "w", encoding="utf-8") as f:
         json.dump(home, f, ensure_ascii=False, indent=1)
 
-    print("完成: 题材 %d / 成分股题材 %d / 历史 %d 天 / 首页题材 %d 条"
+    # 归档当日盘后核心快照，供历史时光机秒级回看
+    write_json_safe(
+        os.path.join(ARCHIVE, trade_date + ".json"),
+        {"date": trade_date, "home": home, "limitup": limitup},
+        is_valid=lu_ok,
+    )
+    # 清理超过 35 天的旧归档，避免仓库体积膨胀
+    arch_files = sorted(f for f in os.listdir(ARCHIVE) if f.endswith(".json"))
+    for old_f in arch_files[:-35]:
+        try:
+            os.remove(os.path.join(ARCHIVE, old_f))
+        except Exception:
+            pass
+
+    print("完成: 题材 %d / 预缓存成分股 %d / 历史 %d 天 / 首页题材 %d 条"
           % (len(sectors), len(all_stocks), len(hist_dates), len(themes)))
     return 0
 

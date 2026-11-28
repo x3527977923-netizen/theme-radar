@@ -71,11 +71,12 @@ def main():
         pulled = 0
         for item in tree0.get("tree") or []:
             pth = item.get("path", "")
-            if not pth.startswith("site/data/_daily/") or not pth.endswith(".json"):
+            if not ((pth.startswith("site/data/_daily/") or pth.startswith("site/data/_archive/")) and pth.endswith(".json")):
                 continue
             local = os.path.join(ROOT, pth.replace("/", os.sep))
             if os.path.exists(local):
                 continue
+            os.makedirs(os.path.dirname(local), exist_ok=True)
             s1, blob = call(f"/repos/{OWNER}/{REPO}/git/blobs/{item['sha']}")
             if s1 == 200:
                 with open(local, "wb") as f:
