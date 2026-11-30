@@ -19,8 +19,8 @@
   "lianban_count": 146,
   "total_seal": 17345121768.0,
   "zt_amount": 277419891373.0,
-  "prev_zt_avg_pct": 8.89,
-  "overall_promote_rate": 34.8
+  "prev_zt_avg_pct": 9.03,
+  "overall_promote_rate": 36.9
  },
  "top_ladders": [
   {
@@ -6942,8 +6942,8 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "138.15",
-   "pct": 3.04,
+   "price": "138.24",
+   "pct": 3.11,
    "a_themes": [
     {
      "code": "gn_hwhs",
@@ -6955,24 +6955,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "150.05",
-   "pct": -0.29,
+   "price": "150.20",
+   "pct": -0.19,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "162.12",
-   "pct": 1.23,
+   "price": "162.27",
+   "pct": 1.32,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "413.24",
-   "pct": 3.31,
+   "price": "413.58",
+   "pct": 3.39,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -6988,8 +6988,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "355.50",
-   "pct": -0.85,
+   "price": "356.01",
+   "pct": -0.71,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -7001,8 +7001,8 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.82",
-   "pct": -1.33,
+   "price": "21.83",
+   "pct": -1.27,
    "a_themes": [
     {
      "code": "gn_dsgn",
@@ -7346,5 +7346,5 @@
   "2026-11-30"
  ],
  "note": null,
- "generated_at": "2026-11-30 20:11:26"
+ "generated_at": "2026-11-30 20:30:46"
 }
