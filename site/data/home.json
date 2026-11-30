@@ -5,10 +5,10 @@
  "market_trade_date": "2026-11-30",
  "is_latest": true,
  "stats": {
-  "total": 158,
-  "up": 155,
+  "total": 508,
+  "up": 506,
   "down": 2,
-  "flat": 1
+  "flat": 0
  },
  "emotion": {
   "zt_count": 226,
@@ -19,8 +19,8 @@
   "lianban_count": 146,
   "total_seal": 17345121768.0,
   "zt_amount": 277419891373.0,
-  "prev_zt_avg_pct": 9.03,
-  "overall_promote_rate": 36.9
+  "prev_zt_avg_pct": 8.75,
+  "overall_promote_rate": 34.6
  },
  "top_ladders": [
   {
@@ -1764,7 +1764,7 @@
      "hs": 7.31,
      "fbt": "10:52:06",
      "lbt": "13:40:06",
-     "zbc": 8,
+     "zbc": 9,
      "stat": "2天2板",
      "ltsz": 13738504634.8
     },
@@ -3540,7 +3540,7 @@
      "hs": 7.31,
      "fbt": "10:52:06",
      "lbt": "13:40:06",
-     "zbc": 8,
+     "zbc": 9,
      "stat": "2天2板",
      "ltsz": 13738504634.8
     },
@@ -6936,17 +6936,92 @@
    "catalyst": null
   }
  ],
- "top_inflow": [],
+ "top_inflow": [
+  {
+   "code": "BK1689",
+   "name": "基金减仓",
+   "pct": 3.97,
+   "main_inflow": 32019681280.0,
+   "main_ratio": 2.43,
+   "super_inflow": 17902616576.0,
+   "big_inflow": 14117064704.0,
+   "lead_name": "兆易创新",
+   "lead_code": "603986"
+  },
+  {
+   "code": "BK1638",
+   "name": "最近多板",
+   "pct": 8.12,
+   "main_inflow": 21170466816.0,
+   "main_ratio": 3.19,
+   "super_inflow": 17686880256.0,
+   "big_inflow": 3483586560.0,
+   "lead_name": "兆易创新",
+   "lead_code": "603986"
+  },
+  {
+   "code": "BK0917",
+   "name": "半导体概念",
+   "pct": 6.41,
+   "main_inflow": 20424273920.0,
+   "main_ratio": 3.35,
+   "super_inflow": 12955136000.0,
+   "big_inflow": 7469137920.0,
+   "lead_name": "长鑫科技",
+   "lead_code": "688825"
+  },
+  {
+   "code": "BK0891",
+   "name": "芯片概念",
+   "pct": 5.94,
+   "main_inflow": 17561255936.0,
+   "main_ratio": 3.16,
+   "super_inflow": 13167693824.0,
+   "big_inflow": 4393562112.0,
+   "lead_name": "长鑫科技",
+   "lead_code": "688825"
+  },
+  {
+   "code": "BK1737",
+   "name": "回购计划",
+   "pct": 4.05,
+   "main_inflow": 17167298560.0,
+   "main_ratio": 2.18,
+   "super_inflow": 7365120000.0,
+   "big_inflow": 9802178560.0,
+   "lead_name": "长鑫科技",
+   "lead_code": "688825"
+  },
+  {
+   "code": "BK1749",
+   "name": "2026中报预增",
+   "pct": 4.09,
+   "main_inflow": 17020399616.0,
+   "main_ratio": 2.83,
+   "super_inflow": 12430524416.0,
+   "big_inflow": 4589875200.0,
+   "lead_name": "兆易创新",
+   "lead_code": "603986"
+  }
+ ],
  "global_items": [
   {
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "138.24",
-   "pct": 3.11,
+   "price": "137.91",
+   "pct": 2.86,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK0917",
+     "name": "半导体概念"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -6955,32 +7030,62 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "150.20",
-   "pct": -0.19,
-   "a_themes": []
+   "price": "152.55",
+   "pct": 1.37,
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "162.27",
-   "pct": 1.32,
-   "a_themes": []
+   "price": "161.85",
+   "pct": 1.06,
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "413.58",
-   "pct": 3.39,
+   "price": "413.73",
+   "pct": 3.43,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -6988,12 +7093,20 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "356.01",
-   "pct": -0.71,
+   "price": "354.00",
+   "pct": -1.27,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -7005,339 +7118,448 @@
    "pct": -1.27,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_hwhs",
-   "name": "华为海思",
-   "pct": 9.98,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 36,
-   "amount": 54675233914.0,
-   "lead_code": "300339",
-   "lead_name": "润和软件",
-   "lead_pct": 20.01,
-   "hot": 124,
-   "limit_up": 9,
+   "code": "BK1152",
+   "name": "高带宽内存",
+   "pct": 10.25,
+   "delta": -5.19,
+   "prev_pct": 15.44,
+   "stock_count": 28,
+   "amount": 72452366943.0,
+   "lead_code": "688535",
+   "lead_name": "华海诚科",
+   "lead_pct": 20.0,
+   "hot": 125,
+   "limit_up": 7,
    "stocks": [
     {
-     "code": "300339",
-     "name": "润和软件",
-     "pct": 20.01
-    },
-    {
-     "code": "301316",
-     "name": "慧博云通",
+     "code": "300567",
+     "name": "精测电子",
      "pct": 20.0
     },
     {
-     "code": "300602",
-     "name": "飞荣达",
-     "pct": 14.6
+     "code": "688535",
+     "name": "华海诚科",
+     "pct": 20.0
+    },
+    {
+     "code": "688627",
+     "name": "精智达",
+     "pct": 20.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_kdts",
-   "name": "宽带提速",
-   "pct": 7.81,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 18,
-   "amount": 29624303531.0,
-   "lead_code": "600498",
-   "lead_name": "烽火通信",
-   "lead_pct": 10.01,
-   "hot": 101,
-   "limit_up": 3,
+   "code": "BK1145",
+   "name": "机器人执行器",
+   "pct": 9.23,
+   "delta": -0.64,
+   "prev_pct": 9.87,
+   "stock_count": 42,
+   "amount": 36114438230.0,
+   "lead_code": "003033",
+   "lead_name": "征和工业",
+   "lead_pct": 9.99,
+   "hot": 123,
+   "limit_up": 11,
    "stocks": [
     {
-     "code": "600498",
-     "name": "烽火通信",
-     "pct": 10.01
+     "code": "920593",
+     "name": "鼎智科技",
+     "pct": 29.94
     },
-    {
-     "code": "002281",
-     "name": "光迅科技",
-     "pct": 10.01
-    },
-    {
-     "code": "600487",
-     "name": "亨通光电",
-     "pct": 9.99
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_hwgn",
-   "name": "华为概念",
-   "pct": 7.6,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 52,
-   "amount": 94295141272.0,
-   "lead_code": "300602",
-   "lead_name": "飞荣达",
-   "lead_pct": 14.6,
-   "hot": 125,
-   "limit_up": 10,
-   "stocks": [
-    {
-     "code": "300602",
-     "name": "飞荣达",
-     "pct": 14.6
-    },
-    {
-     "code": "300548",
-     "name": "长芯博创",
-     "pct": 11.23
-    },
-    {
-     "code": "000034",
-     "name": "神州数码",
-     "pct": 10.02
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_gcrj",
-   "name": "国产软件",
-   "pct": 7.14,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 23,
-   "amount": 16852813344.0,
-   "lead_code": "300339",
-   "lead_name": "润和软件",
-   "lead_pct": 20.01,
-   "hot": 107,
-   "limit_up": 4,
-   "stocks": [
-    {
-     "code": "300339",
-     "name": "润和软件",
-     "pct": 20.01
-    },
-    {
-     "code": "300302",
-     "name": "同有科技",
-     "pct": 10.25
-    },
-    {
-     "code": "002368",
-     "name": "太极股份",
-     "pct": 10.03
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_zjtx",
-   "name": "专精特新",
-   "pct": 6.96,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 100,
-   "amount": 42611937316.0,
-   "lead_code": "688017",
-   "lead_name": "绿的谐波",
-   "lead_pct": 18.32,
-   "hot": 102,
-   "limit_up": 3,
-   "stocks": [
     {
      "code": "300946",
      "name": "恒而达",
      "pct": 20.0
     },
     {
-     "code": "300604",
-     "name": "长川科技",
-     "pct": 18.91
-    },
-    {
-     "code": "301086",
-     "name": "鸿富瀚",
-     "pct": 18.49
+     "code": "300115",
+     "name": "长盈精密",
+     "pct": 20.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_xxaq",
-   "name": "信息安全",
-   "pct": 6.88,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 15,
-   "amount": 10641487721.0,
-   "lead_code": "300369",
-   "lead_name": "绿盟科技",
-   "lead_pct": 17.46,
-   "hot": 81,
-   "limit_up": 1,
+   "code": "BK0884",
+   "name": "光刻机",
+   "pct": 8.78,
+   "delta": -5.98,
+   "prev_pct": 14.76,
+   "stock_count": 45,
+   "amount": 62311566263.0,
+   "lead_code": "603297",
+   "lead_name": "永新光学",
+   "lead_pct": 10.0,
+   "hot": 125,
+   "limit_up": 7,
    "stocks": [
     {
-     "code": "300369",
-     "name": "绿盟科技",
-     "pct": 17.46
+     "code": "688195",
+     "name": "腾景科技",
+     "pct": 20.0
     },
     {
-     "code": "300324",
-     "name": "旋极信息",
-     "pct": 10.74
+     "code": "688630",
+     "name": "芯碁微装",
+     "pct": 19.25
     },
     {
-     "code": "300302",
-     "name": "同有科技",
-     "pct": 10.25
+     "code": "301421",
+     "name": "波长光电",
+     "pct": 18.5
     }
    ],
    "news": null
   },
   {
-   "code": "gn_5Ggn",
-   "name": "5G概念",
-   "pct": 6.7,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 47,
-   "amount": 38668756975.0,
-   "lead_code": "300047",
-   "lead_name": "天源迪科",
-   "lead_pct": 20.0,
-   "hot": 123,
-   "limit_up": 6,
+   "code": "BK1637",
+   "name": "东方财富热股",
+   "pct": 8.55,
+   "delta": 2.28,
+   "prev_pct": 6.27,
+   "stock_count": 98,
+   "amount": 399185645869.0,
+   "lead_code": "000158",
+   "lead_name": "常山北明",
+   "lead_pct": 10.02,
+   "hot": 125,
+   "limit_up": 20,
    "stocks": [
+    {
+     "code": "300663",
+     "name": "科蓝软件",
+     "pct": 20.03
+    },
+    {
+     "code": "300339",
+     "name": "润和软件",
+     "pct": 20.01
+    },
+    {
+     "code": "688629",
+     "name": "华丰科技",
+     "pct": 20.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1013",
+   "name": "华为欧拉",
+   "pct": 8.39,
+   "delta": -7.04,
+   "prev_pct": 15.43,
+   "stock_count": 20,
+   "amount": 15519101250.0,
+   "lead_code": "002261",
+   "lead_name": "拓维信息",
+   "lead_pct": 10.02,
+   "hot": 98,
+   "limit_up": 3,
+   "stocks": [
+    {
+     "code": "300339",
+     "name": "润和软件",
+     "pct": 20.01
+    },
     {
      "code": "300047",
      "name": "天源迪科",
      "pct": 20.0
     },
     {
-     "code": "002261",
-     "name": "拓维信息",
-     "pct": 10.02
-    },
-    {
-     "code": "600498",
-     "name": "烽火通信",
-     "pct": 10.01
+     "code": "688165",
+     "name": "埃夫特-U",
+     "pct": 18.49
     }
    ],
    "news": null
   },
   {
-   "code": "gn_3Ddy",
-   "name": "3D打印",
-   "pct": 6.42,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 39,
-   "amount": 23391212320.0,
-   "lead_code": "300161",
-   "lead_name": "华中数控",
-   "lead_pct": 11.8,
-   "hot": 108,
+   "code": "BK1688",
+   "name": "大基金持股",
+   "pct": 8.13,
+   "delta": -6.31,
+   "prev_pct": 14.44,
+   "stock_count": 30,
+   "amount": 112552638298.0,
+   "lead_code": "002409",
+   "lead_name": "雅克科技",
+   "lead_pct": 10.0,
+   "hot": 112,
    "limit_up": 4,
    "stocks": [
     {
-     "code": "300161",
-     "name": "华中数控",
-     "pct": 11.8
+     "code": "688172",
+     "name": "燕东微",
+     "pct": 18.5
     },
     {
-     "code": "002222",
-     "name": "福晶科技",
-     "pct": 10.01
+     "code": "300672",
+     "name": "国科微",
+     "pct": 17.88
     },
     {
-     "code": "000988",
-     "name": "华工科技",
-     "pct": 10.0
+     "code": "688702",
+     "name": "盛科通信-U",
+     "pct": 16.58
     }
    ],
    "news": null
   },
   {
-   "code": "gn_cdgn",
-   "name": "超导概念",
-   "pct": 6.36,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 17,
-   "amount": 14219053428.0,
-   "lead_code": "600105",
-   "lead_name": "永鼎股份",
+   "code": "BK1638",
+   "name": "最近多板",
+   "pct": 8.12,
+   "delta": 3.63,
+   "prev_pct": 4.49,
+   "stock_count": 472,
+   "amount": 663964874882.0,
+   "lead_code": "000158",
+   "lead_name": "常山北明",
+   "lead_pct": 10.02,
+   "hot": 125,
+   "limit_up": 18,
+   "stocks": [
+    {
+     "code": "920092",
+     "name": "汉鑫科技",
+     "pct": 29.97
+    },
+    {
+     "code": "300663",
+     "name": "科蓝软件",
+     "pct": 20.03
+    },
+    {
+     "code": "300339",
+     "name": "润和软件",
+     "pct": 20.01
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1004",
+   "name": "工业母机",
+   "pct": 8.0,
+   "delta": -1.93,
+   "prev_pct": 9.93,
+   "stock_count": 90,
+   "amount": 56887810160.0,
+   "lead_code": "688827",
+   "lead_name": "钶锐锶",
+   "lead_pct": 20.0,
+   "hot": 124,
+   "limit_up": 15,
+   "stocks": [
+    {
+     "code": "920870",
+     "name": "恒进感应",
+     "pct": 30.0
+    },
+    {
+     "code": "920553",
+     "name": "凯腾精工",
+     "pct": 24.73
+    },
+    {
+     "code": "300461",
+     "name": "田中精机",
+     "pct": 20.01
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1101",
+   "name": "先进封装",
+   "pct": 7.98,
+   "delta": -6.05,
+   "prev_pct": 14.03,
+   "stock_count": 114,
+   "amount": 207556115981.0,
+   "lead_code": "600520",
+   "lead_name": "三佳科技",
    "lead_pct": 10.01,
-   "hot": 90,
+   "hot": 112,
+   "limit_up": 4,
+   "stocks": [
+    {
+     "code": "920593",
+     "name": "鼎智科技",
+     "pct": 29.94
+    },
+    {
+     "code": "688535",
+     "name": "华海诚科",
+     "pct": 20.0
+    },
+    {
+     "code": "688627",
+     "name": "精智达",
+     "pct": 20.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1137",
+   "name": "存储芯片",
+   "pct": 7.74,
+   "delta": -5.81,
+   "prev_pct": 13.55,
+   "stock_count": 144,
+   "amount": 314330792911.0,
+   "lead_code": "605178",
+   "lead_name": "时空科技",
+   "lead_pct": 10.0,
+   "hot": 96,
    "limit_up": 2,
    "stocks": [
     {
-     "code": "600105",
-     "name": "永鼎股份",
-     "pct": 10.01
+     "code": "300567",
+     "name": "精测电子",
+     "pct": 20.0
     },
     {
-     "code": "000962",
-     "name": "东方钽业",
-     "pct": 9.99
+     "code": "688627",
+     "name": "精智达",
+     "pct": 20.0
     },
     {
-     "code": "002149",
-     "name": "西部材料",
-     "pct": 8.16
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_lszm",
-   "name": "绿色照明",
-   "pct": 6.35,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 43,
-   "amount": 40243596109.0,
-   "lead_code": "002197",
-   "lead_name": "证通电子",
-   "lead_pct": 10.05,
-   "hot": 102,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "002197",
-     "name": "证通电子",
-     "pct": 10.05
-    },
-    {
-     "code": "600584",
-     "name": "长电科技",
-     "pct": 10.0
-    },
-    {
-     "code": "002384",
-     "name": "东山精密",
-     "pct": 10.0
+     "code": "300604",
+     "name": "长川科技",
+     "pct": 18.91
     }
    ],
    "news": null
   }
  ],
- "sustained": [],
+ "sustained": [
+  {
+   "code": "BK1152",
+   "name": "高带宽内存",
+   "up_days": 5,
+   "window": 5,
+   "latest": 10.25,
+   "series": [
+    5.5,
+    6.75,
+    5.07,
+    15.44,
+    10.25
+   ]
+  },
+  {
+   "code": "BK1145",
+   "name": "机器人执行器",
+   "up_days": 5,
+   "window": 5,
+   "latest": 9.23,
+   "series": [
+    4.45,
+    6.54,
+    5.9,
+    9.87,
+    9.23
+   ]
+  },
+  {
+   "code": "BK0884",
+   "name": "光刻机",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.78,
+   "series": [
+    5.01,
+    6.99,
+    4.35,
+    14.76,
+    8.78
+   ]
+  },
+  {
+   "code": "BK1637",
+   "name": "东方财富热股",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.55,
+   "series": [
+    2.87,
+    3.28,
+    3.53,
+    6.27,
+    8.55
+   ]
+  },
+  {
+   "code": "BK1013",
+   "name": "华为欧拉",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.39,
+   "series": [
+    4.39,
+    5.68,
+    3.73,
+    15.43,
+    8.39
+   ]
+  },
+  {
+   "code": "BK1688",
+   "name": "大基金持股",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.13,
+   "series": [
+    4.33,
+    6.31,
+    4.79,
+    14.44,
+    8.13
+   ]
+  },
+  {
+   "code": "BK1638",
+   "name": "最近多板",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.12,
+   "series": [
+    2.9,
+    4.18,
+    2.16,
+    4.49,
+    8.12
+   ]
+  },
+  {
+   "code": "BK1004",
+   "name": "工业母机",
+   "up_days": 5,
+   "window": 5,
+   "latest": 8.0,
+   "series": [
+    4.09,
+    5.75,
+    3.77,
+    9.93,
+    8.0
+   ]
+  }
+ ],
  "sustained_dates": [
   "2026-11-24",
   "2026-11-25",
@@ -7346,5 +7568,5 @@
   "2026-11-30"
  ],
  "note": null,
- "generated_at": "2026-11-30 20:30:46"
+ "generated_at": "2026-11-30 21:29:08"
 }
