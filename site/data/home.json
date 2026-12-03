@@ -2423,7 +2423,11 @@
      "pct": 2.73
     }
    ],
-   "news": null
+   "news": {
+    "title": "土耳其央行数据显示，银行家称60公吨黄金被用于70亿美元的互换交易。",
+    "time": "2026-12-03 20:43:21",
+    "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawmix2148376.d.html"
+   }
   },
   {
    "code": "gn_tjy",
@@ -2563,5 +2567,5 @@
   "2026-12-03"
  ],
  "note": null,
- "generated_at": "2026-12-03 12:01:41"
+ "generated_at": "2026-12-03 12:45:03"
 }
