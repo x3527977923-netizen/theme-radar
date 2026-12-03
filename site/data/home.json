@@ -5,10 +5,10 @@
  "market_trade_date": "2026-12-03",
  "is_latest": true,
  "stats": {
-  "total": 158,
-  "up": 118,
-  "down": 40,
-  "flat": 0
+  "total": 508,
+  "up": 409,
+  "down": 97,
+  "flat": 2
  },
  "emotion": {
   "zt_count": 88,
@@ -2153,17 +2153,92 @@
    "catalyst": null
   }
  ],
- "top_inflow": [],
+ "top_inflow": [
+  {
+   "code": "BK0690",
+   "name": "氟化工概念",
+   "pct": 3.73,
+   "main_inflow": 2282247392.0,
+   "main_ratio": 6.27,
+   "super_inflow": 1808500704.0,
+   "big_inflow": 473746688.0,
+   "lead_name": "中船特气",
+   "lead_code": "688146"
+  },
+  {
+   "code": "BK0883",
+   "name": "数字货币",
+   "pct": 4.19,
+   "main_inflow": 2241323504.0,
+   "main_ratio": 5.0,
+   "super_inflow": 2104233200.0,
+   "big_inflow": 137090304.0,
+   "lead_name": "广电运通",
+   "lead_code": "002152"
+  },
+  {
+   "code": "BK0981",
+   "name": "工业气体",
+   "pct": 4.7,
+   "main_inflow": 2198627024.0,
+   "main_ratio": 8.26,
+   "super_inflow": 1667289808.0,
+   "big_inflow": 531337216.0,
+   "lead_name": "中船特气",
+   "lead_code": "688146"
+  },
+  {
+   "code": "BK0949",
+   "name": "氦气概念",
+   "pct": 5.27,
+   "main_inflow": 1617700816.0,
+   "main_ratio": 10.24,
+   "super_inflow": 1357304048.0,
+   "big_inflow": 260396768.0,
+   "lead_name": "中船特气",
+   "lead_code": "688146"
+  },
+  {
+   "code": "BK0710",
+   "name": "量子科技",
+   "pct": 4.62,
+   "main_inflow": 1473094656.0,
+   "main_ratio": 1.99,
+   "super_inflow": 1584521984.0,
+   "big_inflow": -111427328.0,
+   "lead_name": "光迅科技",
+   "lead_code": "002281"
+  },
+  {
+   "code": "BK0577",
+   "name": "核能核电",
+   "pct": 1.16,
+   "main_inflow": 1467921920.0,
+   "main_ratio": 2.79,
+   "super_inflow": 1850155520.0,
+   "big_inflow": -382233600.0,
+   "lead_name": "利欧股份",
+   "lead_code": "002131"
+  }
+ ],
  "global_items": [
   {
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "141.16",
-   "pct": -2.55,
+   "price": "143.87",
+   "pct": 1.92,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK1121",
+     "name": "第四代半导体"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -2172,32 +2247,62 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "151.72",
-   "pct": -3.0,
-   "a_themes": []
+   "price": "149.00",
+   "pct": -1.8,
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "164.07",
-   "pct": -0.89,
-   "a_themes": []
+   "price": "165.45",
+   "pct": 0.84,
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "424.59",
-   "pct": 0.03,
+   "price": "425.82",
+   "pct": 0.29,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -2205,12 +2310,20 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "350.95",
-   "pct": -0.07,
+   "price": "345.08",
+   "pct": -1.67,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -2218,294 +2331,190 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.75",
-   "pct": 0.18,
+   "price": "21.31",
+   "pct": -2.02,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_xxaq",
-   "name": "信息安全",
-   "pct": 2.87,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 15,
-   "amount": 14289822629.0,
-   "lead_code": "002268",
-   "lead_name": "电科网安",
-   "lead_pct": 10.02,
-   "hot": 66,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "002268",
-     "name": "电科网安",
-     "pct": 10.02
-    },
-    {
-     "code": "300352",
-     "name": "ST信源",
-     "pct": 6.94
-    },
-    {
-     "code": "002439",
-     "name": "启明星辰",
-     "pct": 6.46
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_hmgn",
-   "name": "鸿蒙概念",
-   "pct": 2.61,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 20,
-   "amount": 22704009828.0,
-   "lead_code": "300579",
-   "lead_name": "数字认证",
-   "lead_pct": 16.02,
-   "hot": 58,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "300579",
-     "name": "数字认证",
-     "pct": 16.02
-    },
-    {
-     "code": "688696",
-     "name": "极米科技",
-     "pct": 8.15
-    },
-    {
-     "code": "300352",
-     "name": "ST信源",
-     "pct": 6.94
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_qny",
-   "name": "氢能源",
-   "pct": 2.27,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 28,
-   "amount": 6853093705.0,
-   "lead_code": "002274",
-   "lead_name": "华昌化工",
-   "lead_pct": 10.09,
-   "hot": 75,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "002274",
-     "name": "华昌化工",
-     "pct": 10.09
-    },
-    {
-     "code": "002783",
-     "name": "凯龙股份",
-     "pct": 10.03
-    },
-    {
-     "code": "601678",
-     "name": "滨化股份",
-     "pct": 9.95
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_spaq",
-   "name": "食品安全",
-   "pct": 2.26,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 22,
-   "amount": 7982041764.0,
-   "lead_code": "300203",
-   "lead_name": "聚光科技",
-   "lead_pct": 5.69,
-   "hot": 51,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "300203",
-     "name": "聚光科技",
-     "pct": 5.69
-    },
-    {
-     "code": "300271",
-     "name": "华宇软件",
-     "pct": 5.24
-    },
-    {
-     "code": "000530",
-     "name": "冰山冷热",
-     "pct": 5.13
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_zjtx",
-   "name": "专精特新",
-   "pct": 2.19,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 100,
-   "amount": 29393462979.0,
-   "lead_code": "688027",
-   "lead_name": "国盾量子",
-   "lead_pct": 20.0,
-   "hot": 101,
+   "code": "BK1066",
+   "name": "民爆概念",
+   "pct": 6.22,
+   "delta": 5.44,
+   "prev_pct": 0.78,
+   "stock_count": 21,
+   "amount": 8563171078.0,
+   "lead_code": "002037",
+   "lead_name": "保利联合",
+   "lead_pct": 10.01,
+   "hot": 117,
    "limit_up": 8,
    "stocks": [
     {
-     "code": "688027",
-     "name": "国盾量子",
-     "pct": 20.0
-    },
-    {
-     "code": "300546",
-     "name": "雄帝科技",
-     "pct": 11.56
+     "code": "300722",
+     "name": "新余国科",
+     "pct": 12.77
     },
     {
      "code": "002226",
      "name": "江南化工",
+     "pct": 10.06
+    },
+    {
+     "code": "002096",
+     "name": "易普力",
      "pct": 10.06
     }
    ],
    "news": null
   },
   {
-   "code": "gn_hjgn",
-   "name": "黄金概念",
-   "pct": 2.17,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 27,
-   "amount": 13145888392.0,
-   "lead_code": "002721",
-   "lead_name": "金一文化",
-   "lead_pct": 5.56,
-   "hot": 53,
-   "limit_up": 0,
+   "code": "BK1075",
+   "name": "电子身份证",
+   "pct": 5.58,
+   "delta": 1.56,
+   "prev_pct": 4.02,
+   "stock_count": 38,
+   "amount": 18214319644.0,
+   "lead_code": "603232",
+   "lead_name": "格尔软件",
+   "lead_pct": 9.99,
+   "hot": 120,
+   "limit_up": 6,
    "stocks": [
     {
-     "code": "002721",
-     "name": "金一文化",
-     "pct": 5.56
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
     },
     {
-     "code": "002345",
-     "name": "潮宏基",
-     "pct": 5.39
+     "code": "688651",
+     "name": "盛邦安全",
+     "pct": 19.98
     },
     {
-     "code": "600612",
-     "name": "老凤祥",
-     "pct": 2.73
+     "code": "688262",
+     "name": "国芯科技",
+     "pct": 17.91
     }
    ],
-   "news": {
-    "title": "土耳其央行数据显示，银行家称60公吨黄金被用于70亿美元的互换交易。",
-    "time": "2026-12-03 20:43:21",
-    "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawmix2148376.d.html"
-   }
+   "news": null
   },
   {
-   "code": "gn_tjy",
-   "name": "碳交易",
-   "pct": 2.15,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 27,
-   "amount": 7069254639.0,
-   "lead_code": "002549",
-   "lead_name": "凯美特气",
-   "lead_pct": 10.04,
-   "hot": 66,
-   "limit_up": 2,
+   "code": "BK0949",
+   "name": "氦气概念",
+   "pct": 5.27,
+   "delta": 3.31,
+   "prev_pct": 1.96,
+   "stock_count": 19,
+   "amount": 15797849372.0,
+   "lead_code": "600378",
+   "lead_name": "昊华科技",
+   "lead_pct": 9.99,
+   "hot": 106,
+   "limit_up": 4,
    "stocks": [
+    {
+     "code": "688146",
+     "name": "中船特气",
+     "pct": 20.0
+    },
+    {
+     "code": "688268",
+     "name": "华特气体",
+     "pct": 17.67
+    },
     {
      "code": "002549",
      "name": "凯美特气",
      "pct": 10.04
-    },
-    {
-     "code": "600378",
-     "name": "昊华科技",
-     "pct": 9.99
-    },
-    {
-     "code": "603060",
-     "name": "国检集团",
-     "pct": 4.82
     }
    ],
    "news": null
   },
   {
-   "code": "gn_hwfz",
-   "name": "核污防治",
-   "pct": 2.09,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 26,
-   "amount": 3984590441.0,
-   "lead_code": "002246",
-   "lead_name": "北化股份",
-   "lead_pct": 10.0,
-   "hot": 56,
-   "limit_up": 1,
+   "code": "BK0981",
+   "name": "工业气体",
+   "pct": 4.7,
+   "delta": 3.84,
+   "prev_pct": 0.86,
+   "stock_count": 33,
+   "amount": 26628650642.0,
+   "lead_code": "600378",
+   "lead_name": "昊华科技",
+   "lead_pct": 9.99,
+   "hot": 113,
+   "limit_up": 5,
    "stocks": [
     {
-     "code": "002246",
-     "name": "北化股份",
-     "pct": 10.0
+     "code": "688146",
+     "name": "中船特气",
+     "pct": 20.0
     },
     {
-     "code": "688151",
-     "name": "华强科技",
-     "pct": 5.42
+     "code": "688268",
+     "name": "华特气体",
+     "pct": 17.67
     },
     {
-     "code": "002474",
-     "name": "榕基软件",
-     "pct": 4.94
+     "code": "920402",
+     "name": "硅烷科技",
+     "pct": 12.11
     }
    ],
    "news": null
   },
   {
-   "code": "gn_jaz",
-   "name": "聚氨酯",
-   "pct": 2.09,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 25,
-   "amount": 10235816174.0,
-   "lead_code": "300343",
-   "lead_name": "联创股份",
-   "lead_pct": 19.11,
-   "hot": 75,
-   "limit_up": 3,
+   "code": "BK0710",
+   "name": "量子科技",
+   "pct": 4.62,
+   "delta": 0.78,
+   "prev_pct": 3.84,
+   "stock_count": 86,
+   "amount": 73982484771.0,
+   "lead_code": "603232",
+   "lead_name": "格尔软件",
+   "lead_pct": 9.99,
+   "hot": 121,
+   "limit_up": 11,
+   "stocks": [
+    {
+     "code": "688171",
+     "name": "纬德信息",
+     "pct": 20.02
+    },
+    {
+     "code": "300520",
+     "name": "科大国创",
+     "pct": 20.01
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1012",
+   "name": "PVDF概念",
+   "pct": 4.37,
+   "delta": 3.38,
+   "prev_pct": 0.99,
+   "stock_count": 14,
+   "amount": 10115864225.0,
+   "lead_code": "600378",
+   "lead_name": "昊华科技",
+   "lead_pct": 9.99,
+   "hot": 83,
+   "limit_up": 2,
    "stocks": [
     {
      "code": "300343",
@@ -2513,52 +2522,261 @@
      "pct": 19.11
     },
     {
-     "code": "002246",
-     "name": "北化股份",
-     "pct": 10.0
-    },
-    {
-     "code": "601678",
-     "name": "滨化股份",
-     "pct": 9.95
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_djy",
-   "name": "电解液",
-   "pct": 1.94,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 29,
-   "amount": 12915417687.0,
-   "lead_code": "002407",
-   "lead_name": "多氟多",
-   "lead_pct": 10.01,
-   "hot": 59,
-   "limit_up": 1,
-   "stocks": [
-    {
      "code": "002407",
      "name": "多氟多",
      "pct": 10.01
     },
     {
-     "code": "300082",
-     "name": "奥克股份",
-     "pct": 5.14
+     "code": "600378",
+     "name": "昊华科技",
+     "pct": 9.99
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1103",
+   "name": "熔盐储能",
+   "pct": 4.29,
+   "delta": 3.59,
+   "prev_pct": 0.7,
+   "stock_count": 12,
+   "amount": 1363473820.0,
+   "lead_code": "920304",
+   "lead_name": "迪尔化工",
+   "lead_pct": 29.9,
+   "hot": 67,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "920304",
+     "name": "迪尔化工",
+     "pct": 29.9
     },
     {
-     "code": "002759",
-     "name": "ST天际",
-     "pct": 4.11
+     "code": "301082",
+     "name": "久盛电气",
+     "pct": 5.23
+    },
+    {
+     "code": "601798",
+     "name": "蓝科高新",
+     "pct": 3.54
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK0885",
+   "name": "VPN",
+   "pct": 4.23,
+   "delta": -2.51,
+   "prev_pct": 6.74,
+   "stock_count": 19,
+   "amount": 13425341258.0,
+   "lead_code": "002268",
+   "lead_name": "电科网安",
+   "lead_pct": 10.02,
+   "hot": 83,
+   "limit_up": 2,
+   "stocks": [
+    {
+     "code": "688030",
+     "name": "山石网科",
+     "pct": 20.0
+    },
+    {
+     "code": "300768",
+     "name": "迪普科技",
+     "pct": 10.2
+    },
+    {
+     "code": "002268",
+     "name": "电科网安",
+     "pct": 10.02
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK0883",
+   "name": "数字货币",
+   "pct": 4.19,
+   "delta": 0.33,
+   "prev_pct": 3.86,
+   "stock_count": 80,
+   "amount": 44866166682.0,
+   "lead_code": "603232",
+   "lead_name": "格尔软件",
+   "lead_pct": 9.99,
+   "hot": 117,
+   "limit_up": 10,
+   "stocks": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    },
+    {
+     "code": "301153",
+     "name": "中科江南",
+     "pct": 19.99
+    },
+    {
+     "code": "688262",
+     "name": "国芯科技",
+     "pct": 17.91
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1047",
+   "name": "数据安全",
+   "pct": 4.18,
+   "delta": -1.24,
+   "prev_pct": 5.42,
+   "stock_count": 83,
+   "amount": 43761523829.0,
+   "lead_code": "603232",
+   "lead_name": "格尔软件",
+   "lead_pct": 9.99,
+   "hot": 117,
+   "limit_up": 11,
+   "stocks": [
+    {
+     "code": "688171",
+     "name": "纬德信息",
+     "pct": 20.02
+    },
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    },
+    {
+     "code": "688030",
+     "name": "山石网科",
+     "pct": 20.0
     }
    ],
    "news": null
   }
  ],
- "sustained": [],
+ "sustained": [
+  {
+   "code": "BK1066",
+   "name": "民爆概念",
+   "up_days": 5,
+   "window": 5,
+   "latest": 6.22,
+   "series": [
+    5.02,
+    2.82,
+    0.24,
+    0.78,
+    6.22
+   ]
+  },
+  {
+   "code": "BK1075",
+   "name": "电子身份证",
+   "up_days": 5,
+   "window": 5,
+   "latest": 5.58,
+   "series": [
+    10.47,
+    5.73,
+    0.9,
+    4.02,
+    5.58
+   ]
+  },
+  {
+   "code": "BK0710",
+   "name": "量子科技",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.62,
+   "series": [
+    9.84,
+    5.38,
+    0.91,
+    3.84,
+    4.62
+   ]
+  },
+  {
+   "code": "BK1012",
+   "name": "PVDF概念",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.37,
+   "series": [
+    8.37,
+    3.68,
+    0.05,
+    0.99,
+    4.37
+   ]
+  },
+  {
+   "code": "BK1103",
+   "name": "熔盐储能",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.29,
+   "series": [
+    5.97,
+    2.6,
+    0.03,
+    0.7,
+    4.29
+   ]
+  },
+  {
+   "code": "BK0885",
+   "name": "VPN",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.23,
+   "series": [
+    9.88,
+    5.11,
+    0.87,
+    6.74,
+    4.23
+   ]
+  },
+  {
+   "code": "BK0883",
+   "name": "数字货币",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.19,
+   "series": [
+    10.67,
+    5.26,
+    0.16,
+    3.86,
+    4.19
+   ]
+  },
+  {
+   "code": "BK1047",
+   "name": "数据安全",
+   "up_days": 5,
+   "window": 5,
+   "latest": 4.18,
+   "series": [
+    10.29,
+    5.57,
+    1.28,
+    5.42,
+    4.18
+   ]
+  }
+ ],
  "sustained_dates": [
   "2026-11-27",
   "2026-11-30",
@@ -2567,5 +2785,5 @@
   "2026-12-03"
  ],
  "note": null,
- "generated_at": "2026-12-03 12:45:03"
+ "generated_at": "2026-12-03 15:01:13"
 }
