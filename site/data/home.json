@@ -5,9 +5,9 @@
  "market_trade_date": "2026-12-04",
  "is_latest": true,
  "stats": {
-  "total": 158,
-  "up": 8,
-  "down": 150,
+  "total": 508,
+  "up": 2,
+  "down": 506,
   "flat": 0
  },
  "emotion": {
@@ -683,7 +683,11 @@
      "ltsz": 4182827538.24
     }
    ],
-   "catalyst": null
+   "catalyst": {
+    "title": "市场消息：日本第一生命保险将采用 Anthropic 的 Mythos 开展网络安全工作。",
+    "time": "2026-12-05 00:15:32",
+    "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxk8538205.d.html"
+   }
   },
   {
    "name": "国产芯片",
@@ -1060,17 +1064,92 @@
    "catalyst": null
   }
  ],
- "top_inflow": [],
+ "top_inflow": [
+  {
+   "code": "BK1130",
+   "name": "时空大数据",
+   "pct": -2.58,
+   "main_inflow": 3283740816.0,
+   "main_ratio": 13.23,
+   "super_inflow": 4162221456.0,
+   "big_inflow": -878480640.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  },
+  {
+   "code": "BK1676",
+   "name": "百日新高",
+   "pct": -0.43,
+   "main_inflow": 2173058816.0,
+   "main_ratio": 2.78,
+   "super_inflow": 4069875968.0,
+   "big_inflow": -1896817152.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  },
+  {
+   "code": "BK0600",
+   "name": "参股新三板",
+   "pct": -2.83,
+   "main_inflow": 2164806656.0,
+   "main_ratio": 4.34,
+   "super_inflow": 3926925312.0,
+   "big_inflow": -1762118656.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  },
+  {
+   "code": "BK1715",
+   "name": "趋势股",
+   "pct": -1.41,
+   "main_inflow": 1979598592.0,
+   "main_ratio": 1.19,
+   "super_inflow": 2090142208.0,
+   "big_inflow": -110543616.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  },
+  {
+   "code": "BK0886",
+   "name": "智慧政务",
+   "pct": -3.04,
+   "main_inflow": 1869148672.0,
+   "main_ratio": 2.92,
+   "super_inflow": 3405266176.0,
+   "big_inflow": -1536117504.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  },
+  {
+   "code": "BK1674",
+   "name": "近期新高",
+   "pct": 0.08,
+   "main_inflow": 1748884224.0,
+   "main_ratio": 1.7,
+   "super_inflow": 3423368960.0,
+   "big_inflow": -1674484736.0,
+   "lead_name": "华胜天成",
+   "lead_code": "600410"
+  }
+ ],
  "global_items": [
   {
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "137.29",
-   "pct": -6.8,
+   "price": "138.57",
+   "pct": -5.93,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK1121",
+     "name": "第四代半导体"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -1079,32 +1158,62 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "137.23",
-   "pct": -8.86,
-   "a_themes": []
+   "price": "138.36",
+   "pct": -8.11,
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "160.80",
-   "pct": -3.76,
-   "a_themes": []
+   "price": "161.70",
+   "pct": -3.23,
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "411.88",
-   "pct": -3.03,
+   "price": "413.10",
+   "pct": -2.75,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -1112,12 +1221,20 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "346.95",
-   "pct": 0.03,
+   "price": "347.66",
+   "pct": 0.23,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -1125,65 +1242,221 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.22",
-   "pct": -0.73,
+   "price": "21.17",
+   "pct": -0.96,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_swyz",
-   "name": "生物育种",
-   "pct": 2.0,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 15,
-   "amount": 8045208496.0,
-   "lead_code": "002086",
-   "lead_name": "东方海洋",
-   "lead_pct": 10.09,
-   "hot": 66,
-   "limit_up": 2,
+   "code": "BK0477",
+   "name": "酿酒概念",
+   "pct": 0.77,
+   "delta": 0.96,
+   "prev_pct": -0.19,
+   "stock_count": 38,
+   "amount": 22722664105.0,
+   "lead_code": "603919",
+   "lead_name": "金徽酒",
+   "lead_pct": 9.97,
+   "hot": 53,
+   "limit_up": 1,
    "stocks": [
     {
-     "code": "002086",
-     "name": "东方海洋",
-     "pct": 10.09
+     "code": "603919",
+     "name": "金徽酒",
+     "pct": 9.97
     },
     {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 10.0
+     "code": "000995",
+     "name": "皇台酒业",
+     "pct": 5.55
     },
     {
-     "code": "300189",
-     "name": "神农种业",
-     "pct": 4.97
+     "code": "600809",
+     "name": "山西汾酒",
+     "pct": 4.96
     }
    ],
    "news": null
   },
   {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "pct": 1.87,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 38,
-   "amount": 22616490366.0,
+   "code": "BK1674",
+   "name": "近期新高",
+   "pct": 0.08,
+   "delta": 0.47,
+   "prev_pct": -0.39,
+   "stock_count": 66,
+   "amount": 103010695592.0,
+   "lead_code": "002226",
+   "lead_name": "江南化工",
+   "lead_pct": 10.03,
+   "hot": 90,
+   "limit_up": 6,
+   "stocks": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    },
+    {
+     "code": "300366",
+     "name": "创意信息",
+     "pct": 20.0
+    },
+    {
+     "code": "920092",
+     "name": "汉鑫科技",
+     "pct": 11.45
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK0811",
+   "name": "超级品牌",
+   "pct": -0.05,
+   "delta": -0.4,
+   "prev_pct": 0.35,
+   "stock_count": 32,
+   "amount": 32999648765.0,
+   "lead_code": "001328",
+   "lead_name": "登康口腔",
+   "lead_pct": 7.52,
+   "hot": 41,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "001328",
+     "name": "登康口腔",
+     "pct": 7.52
+    },
+    {
+     "code": "000333",
+     "name": "美的集团",
+     "pct": 3.58
+    },
+    {
+     "code": "600600",
+     "name": "青岛啤酒",
+     "pct": 3.09
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1711",
+   "name": "消费风格",
+   "pct": -0.08,
+   "delta": -0.45,
+   "prev_pct": 0.37,
+   "stock_count": 100,
+   "amount": 68232032334.0,
+   "lead_code": "600839",
+   "lead_name": "四川长虹",
+   "lead_pct": 9.97,
+   "hot": 51,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "600839",
+     "name": "四川长虹",
+     "pct": 9.97
+    },
+    {
+     "code": "600809",
+     "name": "山西汾酒",
+     "pct": 4.96
+    },
+    {
+     "code": "000729",
+     "name": "燕京啤酒",
+     "pct": 4.64
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1071",
+   "name": "跨境支付",
+   "pct": -0.39,
+   "delta": -3.7,
+   "prev_pct": 3.31,
+   "stock_count": 65,
+   "amount": 74529971803.0,
+   "lead_code": "000555",
+   "lead_name": "神州信息",
+   "lead_pct": 9.97,
+   "hot": 86,
+   "limit_up": 6,
+   "stocks": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    },
+    {
+     "code": "002268",
+     "name": "电科网安",
+     "pct": 10.02
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "pct": 9.98
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK1676",
+   "name": "百日新高",
+   "pct": -0.43,
+   "delta": -0.43,
+   "prev_pct": 0.0,
+   "stock_count": 67,
+   "amount": 78306385693.0,
+   "lead_code": "002226",
+   "lead_name": "江南化工",
+   "lead_pct": 10.03,
+   "hot": 86,
+   "limit_up": 6,
+   "stocks": [
+    {
+     "code": "688489",
+     "name": "三未信安",
+     "pct": 20.0
+    },
+    {
+     "code": "300366",
+     "name": "创意信息",
+     "pct": 20.0
+    },
+    {
+     "code": "920092",
+     "name": "汉鑫科技",
+     "pct": 11.45
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "BK0896",
+   "name": "白酒",
+   "pct": -0.51,
+   "delta": -0.17,
+   "prev_pct": -0.34,
+   "stock_count": 41,
+   "amount": 24169670534.0,
    "lead_code": "603919",
    "lead_name": "金徽酒",
    "lead_pct": 9.97,
-   "hot": 61,
+   "hot": 44,
    "limit_up": 1,
    "stocks": [
     {
@@ -1199,119 +1472,87 @@
     {
      "code": "000995",
      "name": "皇台酒业",
-     "pct": 5.54
+     "pct": 5.55
     }
    ],
    "news": null
   },
   {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "pct": 1.54,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 16,
-   "amount": 14943846659.0,
-   "lead_code": "600519",
-   "lead_name": "贵州茅台",
-   "lead_pct": 1.89,
-   "hot": 49,
+   "code": "BK1675",
+   "name": "历史新高",
+   "pct": -0.68,
+   "delta": 0.58,
+   "prev_pct": -1.26,
+   "stock_count": 3,
+   "amount": 1114450195.0,
+   "lead_code": "600901",
+   "lead_name": "江苏金租",
+   "lead_pct": 0.88,
+   "hot": 23,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "600519",
-     "name": "贵州茅台",
-     "pct": 1.89
+     "code": "600901",
+     "name": "江苏金租",
+     "pct": 0.88
     },
     {
-     "code": "300123",
-     "name": "ST亚光",
-     "pct": 1.63
+     "code": "002948",
+     "name": "青岛银行",
+     "pct": 0.0
     },
     {
-     "code": "600612",
-     "name": "老凤祥",
-     "pct": 0.56
+     "code": "301395",
+     "name": "仁信新材",
+     "pct": -1.65
     }
    ],
    "news": null
   },
   {
-   "code": "gn_jycx",
-   "name": "基因测序",
-   "pct": 0.75,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 10,
-   "amount": 7270774307.0,
-   "lead_code": "002642",
-   "lead_name": "荣联科技",
-   "lead_pct": 9.29,
-   "hot": 41,
+   "code": "BK1743",
+   "name": "券商金股",
+   "pct": -0.83,
+   "delta": -1.13,
+   "prev_pct": 0.3,
+   "stock_count": 24,
+   "amount": 74441366395.0,
+   "lead_code": "603345",
+   "lead_name": "安井食品",
+   "lead_pct": 4.39,
+   "hot": 38,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "002642",
-     "name": "荣联科技",
-     "pct": 9.29
+     "code": "603345",
+     "name": "安井食品",
+     "pct": 4.39
     },
     {
-     "code": "600127",
-     "name": "金健米业",
-     "pct": 3.95
+     "code": "000333",
+     "name": "美的集团",
+     "pct": 3.58
     },
     {
-     "code": "600993",
-     "name": "马应龙",
-     "pct": 3.38
+     "code": "600066",
+     "name": "宇通客车",
+     "pct": 2.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_zr",
-   "name": "猪肉",
-   "pct": 0.63,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 21,
-   "amount": 6227592342.0,
-   "lead_code": "002567",
-   "lead_name": "唐人神",
-   "lead_pct": 3.19,
-   "hot": 39,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002567",
-     "name": "唐人神",
-     "pct": 3.19
-    },
-    {
-     "code": "000860",
-     "name": "顺鑫农业",
-     "pct": 2.48
-    },
-    {
-     "code": "002311",
-     "name": "海大集团",
-     "pct": 2.24
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_dsn",
-   "name": "迪士尼",
-   "pct": 0.22,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 27,
-   "amount": 7288121225.0,
+   "code": "BK1714",
+   "name": "金融地产风格",
+   "pct": -0.85,
+   "delta": -1.0,
+   "prev_pct": 0.15,
+   "stock_count": 98,
+   "amount": 74850661011.0,
    "lead_code": "600895",
    "lead_name": "张江高科",
    "lead_pct": 10.01,
-   "hot": 45,
+   "hot": 46,
    "limit_up": 1,
    "stocks": [
     {
@@ -1320,148 +1561,133 @@
      "pct": 10.01
     },
     {
-     "code": "600009",
-     "name": "上海机场",
-     "pct": 1.97
+     "code": "601998",
+     "name": "中信银行",
+     "pct": 3.68
     },
     {
-     "code": "600754",
-     "name": "锦江酒店",
-     "pct": 0.93
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_gqgn",
-   "name": "股期概念",
-   "pct": 0.19,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 28,
-   "amount": 7468460155.0,
-   "lead_code": "000628",
-   "lead_name": "高新发展",
-   "lead_pct": 9.99,
-   "hot": 45,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "000628",
-     "name": "高新发展",
-     "pct": 9.99
-    },
-    {
-     "code": "600704",
-     "name": "物产中大",
-     "pct": -1.01
-    },
-    {
-     "code": "000010",
-     "name": "*ST美丽",
-     "pct": -1.09
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_swrl",
-   "name": "生物燃料",
-   "pct": 0.07,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 13,
-   "amount": 2008420139.0,
-   "lead_code": "600371",
-   "lead_name": "万向德农",
-   "lead_pct": 10.0,
-   "hot": 39,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 10.0
-    },
-    {
-     "code": "600803",
-     "name": "新奥股份",
-     "pct": 0.94
-    },
-    {
-     "code": "600311",
-     "name": "*ST荣华",
-     "pct": 0.0
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_hssl",
-   "name": "海上丝路",
-   "pct": -0.05,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 21,
-   "amount": 2607430309.0,
-   "lead_code": "600436",
-   "lead_name": "片仔癀",
-   "lead_pct": 1.49,
-   "hot": 31,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600436",
-     "name": "片仔癀",
-     "pct": 1.49
-    },
-    {
-     "code": "601018",
-     "name": "宁波港",
-     "pct": 0.56
-    },
-    {
-     "code": "600717",
-     "name": "天津港",
-     "pct": 0.47
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_stny",
-   "name": "生态农业",
-   "pct": -0.53,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 22,
-   "amount": 6282739264.0,
-   "lead_code": "600371",
-   "lead_name": "万向德农",
-   "lead_pct": 10.0,
-   "hot": 39,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 10.0
-    },
-    {
-     "code": "300189",
-     "name": "神农种业",
-     "pct": 4.97
-    },
-    {
-     "code": "000860",
-     "name": "顺鑫农业",
-     "pct": 2.48
+     "code": "601939",
+     "name": "建设银行",
+     "pct": 3.14
     }
    ],
    "news": null
   }
  ],
- "sustained": [],
+ "sustained": [
+  {
+   "code": "BK1071",
+   "name": "跨境支付",
+   "up_days": 4,
+   "window": 5,
+   "latest": -0.39,
+   "series": [
+    4.51,
+    0.01,
+    3.89,
+    3.31,
+    -0.39
+   ]
+  },
+  {
+   "code": "BK1075",
+   "name": "电子身份证",
+   "up_days": 4,
+   "window": 5,
+   "latest": -1.13,
+   "series": [
+    5.73,
+    0.9,
+    4.02,
+    5.58,
+    -1.13
+   ]
+  },
+  {
+   "code": "BK0710",
+   "name": "量子科技",
+   "up_days": 4,
+   "window": 5,
+   "latest": -1.15,
+   "series": [
+    5.38,
+    0.91,
+    3.84,
+    4.62,
+    -1.15
+   ]
+  },
+  {
+   "code": "BK0883",
+   "name": "数字货币",
+   "up_days": 4,
+   "window": 5,
+   "latest": -1.35,
+   "series": [
+    5.26,
+    0.16,
+    3.86,
+    4.19,
+    -1.35
+   ]
+  },
+  {
+   "code": "BK1013",
+   "name": "华为欧拉",
+   "up_days": 4,
+   "window": 5,
+   "latest": -1.42,
+   "series": [
+    8.39,
+    0.38,
+    7.7,
+    1.24,
+    -1.42
+   ]
+  },
+  {
+   "code": "BK0995",
+   "name": "华为昇腾",
+   "up_days": 4,
+   "window": 5,
+   "latest": -1.99,
+   "series": [
+    7.74,
+    0.28,
+    7.04,
+    1.53,
+    -1.99
+   ]
+  },
+  {
+   "code": "BK0872",
+   "name": "青蒿素",
+   "up_days": 4,
+   "window": 5,
+   "latest": -2.13,
+   "series": [
+    1.51,
+    0.03,
+    0.8,
+    1.03,
+    -2.13
+   ]
+  },
+  {
+   "code": "BK1087",
+   "name": "超超临界发电",
+   "up_days": 4,
+   "window": 5,
+   "latest": -2.16,
+   "series": [
+    0.76,
+    0.08,
+    0.18,
+    0.89,
+    -2.16
+   ]
+  }
+ ],
  "sustained_dates": [
   "2026-11-30",
   "2026-12-01",
@@ -1470,5 +1696,5 @@
   "2026-12-04"
  ],
  "note": null,
- "generated_at": "2026-12-04 15:53:33"
+ "generated_at": "2026-12-04 16:24:18"
 }
