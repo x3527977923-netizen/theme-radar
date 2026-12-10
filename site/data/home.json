@@ -6,9 +6,9 @@
  "is_latest": true,
  "stats": {
   "total": 158,
-  "up": 14,
-  "down": 143,
-  "flat": 1
+  "up": 22,
+  "down": 134,
+  "flat": 2
  },
  "emotion": {
   "zt_count": 53,
@@ -19,8 +19,8 @@
   "lianban_count": 15,
   "total_seal": 3561486563.0,
   "zt_amount": 47312502158.0,
-  "prev_zt_avg_pct": 0.87,
-  "overall_promote_rate": 13.9
+  "prev_zt_avg_pct": 1.28,
+  "overall_promote_rate": 16.5
  },
  "top_ladders": [
   {
@@ -894,11 +894,7 @@
      "ltsz": 14493793599.36
     }
    ],
-   "catalyst": {
-    "title": "【地平线机器人实验室发布具身基座世界模型HWM-0】12月9日，地平线机器人实验室发布第一代具身基座世界模型HWM-0（Horizon World Model）。据介绍HWM-0基于统一世界建模（Unified World Modeling",
-    "time": "2026-12-10 08:18:19",
-    "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqzns9721292.d.html"
-   }
+   "catalyst": null
   },
   {
    "name": "国产芯片",
@@ -1666,31 +1662,74 @@
   {
    "code": "gn_xxaq",
    "name": "信息安全",
-   "pct": 4.13,
+   "pct": 2.87,
    "delta": null,
    "prev_pct": null,
    "stock_count": 15,
-   "amount": 14831487572.0,
-   "lead_code": "300302",
-   "lead_name": "同有科技",
-   "lead_pct": 12.02,
-   "hot": 75,
-   "limit_up": 1,
+   "amount": 166557066.0,
+   "lead_code": "600271",
+   "lead_name": "航天信息",
+   "lead_pct": 2.87,
+   "hot": 41,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "gn_hwhs",
+   "name": "华为海思",
+   "pct": 2.14,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 36,
+   "amount": 9542110474.0,
+   "lead_code": "688037",
+   "lead_name": "芯源微",
+   "lead_pct": 6.88,
+   "hot": 51,
+   "limit_up": 0,
    "stocks": [
     {
-     "code": "300302",
-     "name": "同有科技",
-     "pct": 12.02
+     "code": "603700",
+     "name": "宁水集团",
+     "pct": 0.0
     },
     {
-     "code": "002268",
-     "name": "电科网安",
-     "pct": 10.02
+     "code": "688170",
+     "name": "德龙激光",
+     "pct": 0.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_qcdz",
+   "name": "汽车电子",
+   "pct": 1.57,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 31,
+   "amount": 4502949766.0,
+   "lead_code": "600654",
+   "lead_name": "中安科",
+   "lead_pct": 10.07,
+   "hot": 60,
+   "limit_up": 2,
+   "stocks": [
+    {
+     "code": "600198",
+     "name": "大唐电信",
+     "pct": 0.0
     },
     {
-     "code": "300311",
-     "name": "任子行",
-     "pct": 7.16
+     "code": "600525",
+     "name": "长园集团",
+     "pct": 0.0
+    },
+    {
+     "code": "600654",
+     "name": "中安科",
+     "pct": 0.0
     }
    ],
    "news": null
@@ -1698,95 +1737,154 @@
   {
    "code": "gn_scp",
    "name": "奢侈品",
-   "pct": 1.08,
+   "pct": 1.23,
    "delta": null,
    "prev_pct": null,
    "stock_count": 16,
-   "amount": 9671774773.0,
+   "amount": 5606744230.0,
    "lead_code": "600337",
    "lead_name": "ST美克",
    "lead_pct": 4.51,
-   "hot": 44,
+   "hot": 43,
    "limit_up": 0,
    "stocks": [
     {
      "code": "600337",
      "name": "ST美克",
-     "pct": 4.51
+     "pct": 0.0
     },
     {
-     "code": "600519",
-     "name": "贵州茅台",
-     "pct": 1.4
-    },
-    {
-     "code": "000858",
-     "name": "五 粮 液",
-     "pct": 0.54
+     "code": "002731",
+     "name": "萃华退",
+     "pct": -8.7
     }
    ],
    "news": null
   },
   {
-   "code": "gn_krb",
-   "name": "可燃冰",
-   "pct": 1.04,
+   "code": "gn_jzjn",
+   "name": "建筑节能",
+   "pct": 1.15,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 17,
-   "amount": 3939053529.0,
-   "lead_code": "600583",
-   "lead_name": "海油工程",
-   "lead_pct": 5.66,
+   "stock_count": 23,
+   "amount": 2277661813.0,
+   "lead_code": "600309",
+   "lead_name": "万华化学",
+   "lead_pct": 2.1,
+   "hot": 39,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "600100",
+     "name": "同方股份",
+     "pct": 0.0
+    },
+    {
+     "code": "600309",
+     "name": "万华化学",
+     "pct": 0.0
+    },
+    {
+     "code": "600819",
+     "name": "耀皮玻璃",
+     "pct": 0.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_jaz",
+   "name": "聚氨酯",
+   "pct": 1.12,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 25,
+   "amount": 3447259402.0,
+   "lead_code": "600810",
+   "lead_name": "神马股份",
+   "lead_pct": 3.14,
    "hot": 40,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "600583",
-     "name": "海油工程",
-     "pct": 5.66
+     "code": "600230",
+     "name": "沧州大化",
+     "pct": 0.0
     },
     {
-     "code": "002353",
-     "name": "杰瑞股份",
-     "pct": 3.5
+     "code": "600299",
+     "name": "安迪苏",
+     "pct": 0.0
     },
     {
-     "code": "603727",
-     "name": "博迈科",
-     "pct": 2.31
+     "code": "600309",
+     "name": "万华化学",
+     "pct": 0.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_dzzf",
-   "name": "电子支付",
-   "pct": 1.01,
+   "code": "gn_wlyx",
+   "name": "网络游戏",
+   "pct": 1.12,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 43,
-   "amount": 24995208970.0,
-   "lead_code": "002017",
-   "lead_name": "东信和平",
-   "lead_pct": 10.04,
-   "hot": 71,
-   "limit_up": 3,
+   "stock_count": 47,
+   "amount": 2402381072.0,
+   "lead_code": "600198",
+   "lead_name": "大唐电信",
+   "lead_pct": 9.99,
+   "hot": 47,
+   "limit_up": 1,
    "stocks": [
     {
-     "code": "002017",
-     "name": "东信和平",
-     "pct": 10.04
-    },
-    {
-     "code": "002268",
-     "name": "电科网安",
-     "pct": 10.02
+     "code": "600100",
+     "name": "同方股份",
+     "pct": 0.0
     },
     {
      "code": "600198",
      "name": "大唐电信",
-     "pct": 9.99
+     "pct": 0.0
+    },
+    {
+     "code": "600633",
+     "name": "浙数文化",
+     "pct": 0.0
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_tsl",
+   "name": "特斯拉",
+   "pct": 0.96,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 58,
+   "amount": 7951332926.0,
+   "lead_code": "600114",
+   "lead_name": "东睦股份",
+   "lead_pct": 10.03,
+   "hot": 50,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "600110",
+     "name": "诺德股份",
+     "pct": 0.0
+    },
+    {
+     "code": "600114",
+     "name": "东睦股份",
+     "pct": 0.0
+    },
+    {
+     "code": "600335",
+     "name": "国机汽车",
+     "pct": 0.0
     }
    ],
    "news": null
@@ -1794,191 +1892,48 @@
   {
    "code": "gn_yqgg",
    "name": "油气改革",
-   "pct": 1.01,
+   "pct": 0.96,
    "delta": null,
    "prev_pct": null,
    "stock_count": 28,
-   "amount": 4671261943.0,
+   "amount": 2441804429.0,
    "lead_code": "600583",
    "lead_name": "海油工程",
    "lead_pct": 5.66,
-   "hot": 41,
+   "hot": 38,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "600583",
-     "name": "海油工程",
-     "pct": 5.66
+     "code": "600339",
+     "name": "中油工程",
+     "pct": 0.0
     },
     {
-     "code": "002353",
-     "name": "杰瑞股份",
-     "pct": 3.5
-    },
-    {
-     "code": "600256",
-     "name": "广汇能源",
-     "pct": 2.12
+     "code": "601028",
+     "name": "玉龙股份",
+     "pct": 0.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_hgzb",
-   "name": "海工装备",
-   "pct": 0.69,
+   "code": "gn_cdz",
+   "name": "充电桩",
+   "pct": 0.75,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 34,
-   "amount": 9563222832.0,
-   "lead_code": "600583",
-   "lead_name": "海油工程",
-   "lead_pct": 5.66,
-   "hot": 41,
+   "stock_count": 46,
+   "amount": 1294957269.0,
+   "lead_code": "600289",
+   "lead_name": "ST信通",
+   "lead_pct": 1.6,
+   "hot": 34,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "600583",
-     "name": "海油工程",
-     "pct": 5.66
-    },
-    {
-     "code": "300217",
-     "name": "东方电热",
-     "pct": 5.15
-    },
-    {
-     "code": "002353",
-     "name": "杰瑞股份",
-     "pct": 3.5
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "pct": 0.56,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 38,
-   "amount": 16280783356.0,
-   "lead_code": "000721",
-   "lead_name": "西安饮食",
-   "lead_pct": 10.06,
-   "hot": 66,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "000721",
-     "name": "西安饮食",
-     "pct": 10.06
-    },
-    {
-     "code": "603025",
-     "name": "大豪科技",
-     "pct": 10.01
-    },
-    {
-     "code": "000888",
-     "name": "峨眉山Ａ",
-     "pct": 9.96
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_smgn",
-   "name": "赛马概念",
-   "pct": 0.32,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 15,
-   "amount": 3865766901.0,
-   "lead_code": "000592",
-   "lead_name": "平潭发展",
-   "lead_pct": 10.02,
-   "hot": 43,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "000592",
-     "name": "平潭发展",
-     "pct": 10.02
-    },
-    {
-     "code": "002520",
-     "name": "日发精机",
-     "pct": 6.61
-    },
-    {
-     "code": "600777",
-     "name": "新潮能源",
-     "pct": 1.53
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_gykc",
-   "name": "高压快充",
-   "pct": 0.3,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 53,
-   "amount": 8574896348.0,
-   "lead_code": "002339",
-   "lead_name": "积成电子",
-   "lead_pct": 10.05,
-   "hot": 46,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "002339",
-     "name": "积成电子",
-     "pct": 10.05
-    },
-    {
-     "code": "002870",
-     "name": "香山股份",
-     "pct": 8.06
-    },
-    {
-     "code": "300843",
-     "name": "胜蓝股份",
-     "pct": 6.71
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_gcrj",
-   "name": "国产软件",
-   "pct": 0.26,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 23,
-   "amount": 23721996249.0,
-   "lead_code": "300302",
-   "lead_name": "同有科技",
-   "lead_pct": 12.02,
-   "hot": 50,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "300302",
-     "name": "同有科技",
-     "pct": 12.02
-    },
-    {
-     "code": "002657",
-     "name": "中科金财",
-     "pct": 10.0
-    },
-    {
-     "code": "002195",
-     "name": "岩山科技",
-     "pct": 4.34
+     "code": "600680",
+     "name": "*ST上普",
+     "pct": 0.0
     }
    ],
    "news": null
@@ -1993,5 +1948,5 @@
   "2026-12-09"
  ],
  "note": null,
- "generated_at": "2026-12-10 00:20:15"
+ "generated_at": "2026-12-10 01:00:32"
 }
