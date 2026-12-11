@@ -6,21 +6,21 @@
  "is_latest": true,
  "stats": {
   "total": 158,
-  "up": 7,
-  "down": 151,
+  "up": 16,
+  "down": 142,
   "flat": 0
  },
  "emotion": {
-  "zt_count": 15,
-  "zb_count": 3,
+  "zt_count": 31,
+  "zb_count": 6,
   "dt_count": 1,
-  "zb_rate": 16.7,
+  "zb_rate": 16.2,
   "max_board": 5,
-  "lianban_count": 5,
-  "total_seal": 4625800636.0,
-  "zt_amount": 2370432615.0,
-  "prev_zt_avg_pct": 1.72,
-  "overall_promote_rate": 8.5
+  "lianban_count": 12,
+  "total_seal": 8993232059.0,
+  "zt_amount": 14976570243.0,
+  "prev_zt_avg_pct": 2.52,
+  "overall_promote_rate": 20.3
  },
  "top_ladders": [
   {
@@ -38,9 +38,9 @@
      "industry": "酒店餐饮",
      "plates": [],
      "reason": "",
-     "fund": 688794247.0,
-     "amount": 83104344.0,
-     "hs": 1.77,
+     "fund": 635189784.0,
+     "amount": 101823064.0,
+     "hs": 2.17,
      "fbt": "09:25:00",
      "lbt": "09:25:00",
      "zbc": 0,
@@ -52,7 +52,7 @@
   {
    "board": 3,
    "label": "3连板",
-   "count": 2,
+   "count": 3,
    "stocks": [
     {
      "code": "000888",
@@ -64,9 +64,9 @@
      "industry": "旅游及景",
      "plates": [],
      "reason": "",
-     "fund": 306785355.0,
-     "amount": 180966818.0,
-     "hs": 2.38,
+     "fund": 283588565.0,
+     "amount": 209928725.0,
+     "hs": 2.76,
      "fbt": "09:25:00",
      "lbt": "09:25:00",
      "zbc": 0,
@@ -83,21 +83,40 @@
      "industry": "电机Ⅱ",
      "plates": [],
      "reason": "",
-     "fund": 122596313.0,
-     "amount": 138837435.0,
-     "hs": 5.44,
+     "fund": 86203868.0,
+     "amount": 307211648.0,
+     "hs": 12.05,
      "fbt": "09:30:03",
-     "lbt": "09:30:03",
-     "zbc": 0,
+     "lbt": "09:41:48",
+     "zbc": 2,
      "stat": "3天3板",
      "ltsz": 2553035441.69
+    },
+    {
+     "code": "002017",
+     "name": "东信和平",
+     "price": 17.38,
+     "pct": 10.0,
+     "lbc": 3,
+     "hybk": "通信设备",
+     "industry": "通信设备",
+     "plates": [],
+     "reason": "",
+     "fund": 288096528.0,
+     "amount": 1257454208.0,
+     "hs": 12.64,
+     "fbt": "09:40:51",
+     "lbt": "09:55:18",
+     "zbc": 1,
+     "stat": "7天4板",
+     "ltsz": 10083396120.82
     }
    ]
   },
   {
    "board": 2,
    "label": "2连板",
-   "count": 2,
+   "count": 8,
    "stocks": [
     {
      "code": "000030",
@@ -109,14 +128,33 @@
      "industry": "汽车零部",
      "plates": [],
      "reason": "",
-     "fund": 218268894.0,
-     "amount": 157337000.0,
-     "hs": 2.31,
+     "fund": 316962054.0,
+     "amount": 167241200.0,
+     "hs": 2.46,
      "fbt": "09:30:00",
      "lbt": "09:30:00",
      "zbc": 0,
      "stat": "2天2板",
      "ltsz": 6816899271.6
+    },
+    {
+     "code": "000978",
+     "name": "桂林旅游",
+     "price": 7.47,
+     "pct": 10.01,
+     "lbc": 2,
+     "hybk": "旅游及景",
+     "industry": "旅游及景",
+     "plates": [],
+     "reason": "",
+     "fund": 56871351.0,
+     "amount": 557748128.0,
+     "hs": 16.16,
+     "fbt": "09:30:12",
+     "lbt": "09:39:54",
+     "zbc": 3,
+     "stat": "2天2板",
+     "ltsz": 3496868075.6099997
     },
     {
      "code": "605179",
@@ -128,19 +166,109 @@
      "industry": "饮料乳品",
      "plates": [],
      "reason": "",
-     "fund": 94115161.0,
-     "amount": 213862661.0,
-     "hs": 2.3,
+     "fund": 112119848.0,
+     "amount": 376720064.0,
+     "hs": 4.02,
      "fbt": "09:31:30",
-     "lbt": "09:31:30",
+     "lbt": "09:36:30",
+     "zbc": 1,
+     "stat": "4天3板",
+     "ltsz": 9507710000.0
+    },
+    {
+     "code": "002685",
+     "name": "华东重机",
+     "price": 10.29,
+     "pct": 10.05,
+     "lbc": 2,
+     "hybk": "工程机械",
+     "industry": "工程机械",
+     "plates": [],
+     "reason": "",
+     "fund": 300815184.0,
+     "amount": 1690101888.0,
+     "hs": 16.55,
+     "fbt": "09:35:18",
+     "lbt": "09:35:42",
+     "zbc": 1,
+     "stat": "2天2板",
+     "ltsz": 10368094061.64
+    },
+    {
+     "code": "000530",
+     "name": "冰山冷热",
+     "price": 12.89,
+     "pct": 9.98,
+     "lbc": 2,
+     "hybk": "通用设备",
+     "industry": "通用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 287133283.0,
+     "amount": 1315842832.0,
+     "hs": 17.24,
+     "fbt": "09:37:57",
+     "lbt": "09:37:57",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 7735504585.25
+    },
+    {
+     "code": "002696",
+     "name": "百洋股份",
+     "price": 7.77,
+     "pct": 10.06,
+     "lbc": 2,
+     "hybk": "饲料",
+     "industry": "饲料",
+     "plates": [],
+     "reason": "",
+     "fund": 148230854.0,
+     "amount": 396341808.0,
+     "hs": 15.63,
+     "fbt": "09:45:15",
+     "lbt": "09:45:15",
      "zbc": 0,
      "stat": "4天3板",
-     "ltsz": 9507710000.0,
-     "catalyst": {
-      "title": "【乳业板块直线拉升，一鸣食品涨停】乳业板块直线拉升，一鸣食品涨停，妙可蓝多、立高食品、金健米业、品渥食品、青岛食品跟涨。",
-      "time": "2026-12-11 09:32:53",
-      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5024341.d.html"
-     }
+     "ltsz": 2597191792.8599997
+    },
+    {
+     "code": "000812",
+     "name": "陕西金叶",
+     "price": 4.07,
+     "pct": 10.0,
+     "lbc": 2,
+     "hybk": "包装印刷",
+     "industry": "包装印刷",
+     "plates": [],
+     "reason": "",
+     "fund": 164337719.0,
+     "amount": 350996048.0,
+     "hs": 11.75,
+     "fbt": "09:47:21",
+     "lbt": "09:47:21",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 3077447801.67
+    },
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "price": 8.13,
+     "pct": 10.01,
+     "lbc": 2,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 519610877.0,
+     "amount": 1008581328.0,
+     "hs": 12.74,
+     "fbt": "09:49:13",
+     "lbt": "09:49:13",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 8353789388.1
     }
    ]
   }
@@ -149,10 +277,10 @@
   {
    "name": "电力",
    "plate_reason": "",
-   "count": 3,
+   "count": 4,
    "max_board": 1,
-   "total_seal": 713019503.0,
-   "total_amount": 156008003.0,
+   "total_seal": 1084545136.0,
+   "total_amount": 958144162.0,
    "leader": "廊坊发展",
    "stocks": [
     {
@@ -165,14 +293,19 @@
      "industry": "电力",
      "plates": [],
      "reason": "",
-     "fund": 185976500.0,
-     "amount": 24786485.0,
-     "hs": 1.58,
+     "fund": 123015589.0,
+     "amount": 31949274.0,
+     "hs": 2.02,
      "fbt": "09:33:34",
      "lbt": "09:33:34",
      "zbc": 0,
      "stat": "",
-     "ltsz": 1638489599.9999998
+     "ltsz": 1638489599.9999998,
+     "catalyst": {
+      "title": "【电力改革概念震荡反弹，华电辽能涨停】电力改革概念震荡反弹，华电辽能涨停，华电能源、大唐发电、华银电力、豫能控股、闽东电力等跟涨。",
+      "time": "2026-12-11 10:01:10",
+      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5052084.d.html"
+     }
     },
     {
      "code": "600719",
@@ -184,64 +317,140 @@
      "industry": "电力",
      "plates": [],
      "reason": "",
-     "fund": 135423891.0,
-     "amount": 21946760.0,
-     "hs": 0.92,
+     "fund": 99127323.0,
+     "amount": 35406360.0,
+     "hs": 1.46,
      "fbt": "09:33:41",
      "lbt": "09:33:41",
      "zbc": 0,
      "stat": "",
-     "ltsz": 2492333536.0
+     "ltsz": 2492333536.0,
+     "catalyst": {
+      "title": "【电力改革概念震荡反弹，华电辽能涨停】电力改革概念震荡反弹，华电辽能涨停，华电能源、大唐发电、华银电力、豫能控股、闽东电力等跟涨。",
+      "time": "2026-12-11 10:01:10",
+      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5052084.d.html"
+     }
     },
     {
-     "code": "001258",
-     "name": "立新能源",
-     "price": 8.79,
-     "pct": 10.01,
+     "code": "605011",
+     "name": "杭州热电",
+     "price": 15.96,
+     "pct": 9.99,
      "lbc": 1,
      "hybk": "电力",
      "industry": "电力",
      "plates": [],
      "reason": "",
-     "fund": 391619112.0,
-     "amount": 109274758.0,
-     "hs": 1.38,
-     "fbt": "09:34:30",
-     "lbt": "09:34:30",
+     "fund": 102201456.0,
+     "amount": 165888160.0,
+     "hs": 2.65,
+     "fbt": "09:44:36",
+     "lbt": "09:44:36",
      "zbc": 0,
      "stat": "",
-     "ltsz": 8203918918.11
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "酒店餐饮",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 5,
-   "total_seal": 688794247.0,
-   "total_amount": 83104344.0,
-   "leader": "西安饮食",
-   "stocks": [
+     "ltsz": 6385596000.0,
+     "catalyst": {
+      "title": "【电力改革概念震荡反弹，华电辽能涨停】电力改革概念震荡反弹，华电辽能涨停，华电能源、大唐发电、华银电力、豫能控股、闽东电力等跟涨。",
+      "time": "2026-12-11 10:01:10",
+      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5052084.d.html"
+     }
+    },
     {
-     "code": "000721",
-     "name": "西安饮食",
-     "price": 9.14,
-     "pct": 9.99,
-     "lbc": 5,
-     "hybk": "酒店餐饮",
-     "industry": "酒店餐饮",
+     "code": "600396",
+     "name": "华电辽能",
+     "price": 9.21,
+     "pct": 10.04,
+     "lbc": 1,
+     "hybk": "电力",
+     "industry": "电力",
      "plates": [],
      "reason": "",
-     "fund": 688794247.0,
-     "amount": 83104344.0,
-     "hs": 1.77,
-     "fbt": "09:25:00",
-     "lbt": "09:25:00",
+     "fund": 760200768.0,
+     "amount": 724900368.0,
+     "hs": 5.51,
+     "fbt": "09:56:41",
+     "lbt": "09:56:41",
      "zbc": 0,
-     "stat": "8天6板",
-     "ltsz": 4682973215.12
+     "stat": "",
+     "ltsz": 13563629784.570002,
+     "catalyst": {
+      "title": "【电力改革概念震荡反弹，华电辽能涨停】电力改革概念震荡反弹，华电辽能涨停，华电能源、大唐发电、华银电力、豫能控股、闽东电力等跟涨。",
+      "time": "2026-12-11 10:01:10",
+      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5052084.d.html"
+     }
+    }
+   ],
+   "catalyst": {
+    "title": "【电力改革概念震荡反弹，华电辽能涨停】电力改革概念震荡反弹，华电辽能涨停，华电能源、大唐发电、华银电力、豫能控股、闽东电力等跟涨。",
+    "time": "2026-12-11 10:01:10",
+    "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5052084.d.html"
+   }
+  },
+  {
+   "name": "IT服务Ⅱ",
+   "plate_reason": "",
+   "count": 3,
+   "max_board": 2,
+   "total_seal": 878782323.0,
+   "total_amount": 1738902176.0,
+   "leader": "浙大网新",
+   "stocks": [
+    {
+     "code": "600797",
+     "name": "浙大网新",
+     "price": 8.13,
+     "pct": 10.01,
+     "lbc": 2,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 519610877.0,
+     "amount": 1008581328.0,
+     "hs": 12.74,
+     "fbt": "09:49:13",
+     "lbt": "09:49:13",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 8353789388.1
+    },
+    {
+     "code": "600571",
+     "name": "信雅达",
+     "price": 11.94,
+     "pct": 10.05,
+     "lbc": 1,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 179839086.0,
+     "amount": 298006512.0,
+     "hs": 5.54,
+     "fbt": "09:31:07",
+     "lbt": "09:32:01",
+     "zbc": 1,
+     "stat": "",
+     "ltsz": 5465555333.82
+    },
+    {
+     "code": "000409",
+     "name": "云鼎科技",
+     "price": 10.12,
+     "pct": 10.0,
+     "lbc": 1,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 179332360.0,
+     "amount": 432314336.0,
+     "hs": 7.49,
+     "fbt": "09:40:24",
+     "lbt": "09:41:09",
+     "zbc": 1,
+     "stat": "",
+     "ltsz": 5981638418.799999
     }
    ],
    "catalyst": null
@@ -249,10 +458,10 @@
   {
    "name": "旅游及景",
    "plate_reason": "",
-   "count": 1,
+   "count": 2,
    "max_board": 3,
-   "total_seal": 306785355.0,
-   "total_amount": 180966818.0,
+   "total_seal": 340459916.0,
+   "total_amount": 767676853.0,
    "leader": "峨眉山Ａ",
    "stocks": [
     {
@@ -265,14 +474,145 @@
      "industry": "旅游及景",
      "plates": [],
      "reason": "",
-     "fund": 306785355.0,
-     "amount": 180966818.0,
-     "hs": 2.38,
+     "fund": 283588565.0,
+     "amount": 209928725.0,
+     "hs": 2.76,
      "fbt": "09:25:00",
      "lbt": "09:25:00",
      "zbc": 0,
      "stat": "3天3板",
      "ltsz": 7598086930.84
+    },
+    {
+     "code": "000978",
+     "name": "桂林旅游",
+     "price": 7.47,
+     "pct": 10.01,
+     "lbc": 2,
+     "hybk": "旅游及景",
+     "industry": "旅游及景",
+     "plates": [],
+     "reason": "",
+     "fund": 56871351.0,
+     "amount": 557748128.0,
+     "hs": 16.16,
+     "fbt": "09:30:12",
+     "lbt": "09:39:54",
+     "zbc": 3,
+     "stat": "2天2板",
+     "ltsz": 3496868075.6099997
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "农产品加",
+   "plate_reason": "",
+   "count": 2,
+   "max_board": 1,
+   "total_seal": 1224630110.0,
+   "total_amount": 1241979464.0,
+   "leader": "金健米业",
+   "stocks": [
+    {
+     "code": "600127",
+     "name": "金健米业",
+     "price": 9.57,
+     "pct": 10.0,
+     "lbc": 1,
+     "hybk": "农产品加",
+     "industry": "农产品加",
+     "plates": [],
+     "reason": "",
+     "fund": 1123929510.0,
+     "amount": 1130924592.0,
+     "hs": 18.9,
+     "fbt": "09:39:39",
+     "lbt": "09:39:39",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 6141865396.26
+    },
+    {
+     "code": "001338",
+     "name": "永顺泰",
+     "price": 9.1,
+     "pct": 10.04,
+     "lbc": 1,
+     "hybk": "农产品加",
+     "industry": "农产品加",
+     "plates": [],
+     "reason": "",
+     "fund": 100700600.0,
+     "amount": 111054872.0,
+     "hs": 2.53,
+     "fbt": "09:45:51",
+     "lbt": "09:45:51",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 4565750589.4
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "酒店餐饮",
+   "plate_reason": "",
+   "count": 1,
+   "max_board": 5,
+   "total_seal": 635189784.0,
+   "total_amount": 101823064.0,
+   "leader": "西安饮食",
+   "stocks": [
+    {
+     "code": "000721",
+     "name": "西安饮食",
+     "price": 9.14,
+     "pct": 9.99,
+     "lbc": 5,
+     "hybk": "酒店餐饮",
+     "industry": "酒店餐饮",
+     "plates": [],
+     "reason": "",
+     "fund": 635189784.0,
+     "amount": 101823064.0,
+     "hs": 2.17,
+     "fbt": "09:25:00",
+     "lbt": "09:25:00",
+     "zbc": 0,
+     "stat": "8天6板",
+     "ltsz": 4682973215.12
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "通信设备",
+   "plate_reason": "",
+   "count": 1,
+   "max_board": 3,
+   "total_seal": 288096528.0,
+   "total_amount": 1257454208.0,
+   "leader": "东信和平",
+   "stocks": [
+    {
+     "code": "002017",
+     "name": "东信和平",
+     "price": 17.38,
+     "pct": 10.0,
+     "lbc": 3,
+     "hybk": "通信设备",
+     "industry": "通信设备",
+     "plates": [],
+     "reason": "",
+     "fund": 288096528.0,
+     "amount": 1257454208.0,
+     "hs": 12.64,
+     "fbt": "09:40:51",
+     "lbt": "09:55:18",
+     "zbc": 1,
+     "stat": "7天4板",
+     "ltsz": 10083396120.82
     }
    ],
    "catalyst": null
@@ -282,8 +622,8 @@
    "plate_reason": "",
    "count": 1,
    "max_board": 3,
-   "total_seal": 122596313.0,
-   "total_amount": 138837435.0,
+   "total_seal": 86203868.0,
+   "total_amount": 307211648.0,
    "leader": "华新精科",
    "stocks": [
     {
@@ -296,12 +636,12 @@
      "industry": "电机Ⅱ",
      "plates": [],
      "reason": "",
-     "fund": 122596313.0,
-     "amount": 138837435.0,
-     "hs": 5.44,
+     "fund": 86203868.0,
+     "amount": 307211648.0,
+     "hs": 12.05,
      "fbt": "09:30:03",
-     "lbt": "09:30:03",
-     "zbc": 0,
+     "lbt": "09:41:48",
+     "zbc": 2,
      "stat": "3天3板",
      "ltsz": 2553035441.69
     }
@@ -313,8 +653,8 @@
    "plate_reason": "",
    "count": 1,
    "max_board": 2,
-   "total_seal": 218268894.0,
-   "total_amount": 157337000.0,
+   "total_seal": 316962054.0,
+   "total_amount": 167241200.0,
    "leader": "富奥股份",
    "stocks": [
     {
@@ -327,9 +667,9 @@
      "industry": "汽车零部",
      "plates": [],
      "reason": "",
-     "fund": 218268894.0,
-     "amount": 157337000.0,
-     "hs": 2.31,
+     "fund": 316962054.0,
+     "amount": 167241200.0,
+     "hs": 2.46,
      "fbt": "09:30:00",
      "lbt": "09:30:00",
      "zbc": 0,
@@ -340,243 +680,69 @@
    "catalyst": null
   },
   {
-   "name": "饮料乳品",
+   "name": "工程机械",
    "plate_reason": "",
    "count": 1,
    "max_board": 2,
-   "total_seal": 94115161.0,
-   "total_amount": 213862661.0,
-   "leader": "一鸣食品",
+   "total_seal": 300815184.0,
+   "total_amount": 1690101888.0,
+   "leader": "华东重机",
    "stocks": [
     {
-     "code": "605179",
-     "name": "一鸣食品",
-     "price": 23.71,
-     "pct": 10.02,
+     "code": "002685",
+     "name": "华东重机",
+     "price": 10.29,
+     "pct": 10.05,
      "lbc": 2,
-     "hybk": "饮料乳品",
-     "industry": "饮料乳品",
+     "hybk": "工程机械",
+     "industry": "工程机械",
      "plates": [],
      "reason": "",
-     "fund": 94115161.0,
-     "amount": 213862661.0,
-     "hs": 2.3,
-     "fbt": "09:31:30",
-     "lbt": "09:31:30",
-     "zbc": 0,
-     "stat": "4天3板",
-     "ltsz": 9507710000.0,
-     "catalyst": {
-      "title": "【乳业板块直线拉升，一鸣食品涨停】乳业板块直线拉升，一鸣食品涨停，妙可蓝多、立高食品、金健米业、品渥食品、青岛食品跟涨。",
-      "time": "2026-12-11 09:32:53",
-      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5024341.d.html"
-     }
+     "fund": 300815184.0,
+     "amount": 1690101888.0,
+     "hs": 16.55,
+     "fbt": "09:35:18",
+     "lbt": "09:35:42",
+     "zbc": 1,
+     "stat": "2天2板",
+     "ltsz": 10368094061.64
     }
    ],
    "catalyst": null
   },
   {
-   "name": "医疗器械",
+   "name": "通用设备",
    "plate_reason": "",
    "count": 1,
-   "max_board": 1,
-   "total_seal": 1160865028.0,
-   "total_amount": 822270528.0,
-   "leader": "九安医疗",
+   "max_board": 2,
+   "total_seal": 287133283.0,
+   "total_amount": 1315842832.0,
+   "leader": "冰山冷热",
    "stocks": [
     {
-     "code": "002432",
-     "name": "九安医疗",
-     "price": 55.01,
-     "pct": 10.0,
-     "lbc": 1,
-     "hybk": "医疗器械",
-     "industry": "医疗器械",
+     "code": "000530",
+     "name": "冰山冷热",
+     "price": 12.89,
+     "pct": 9.98,
+     "lbc": 2,
+     "hybk": "通用设备",
+     "industry": "通用设备",
      "plates": [],
      "reason": "",
-     "fund": 1160865028.0,
-     "amount": 822270528.0,
-     "hs": 3.22,
-     "fbt": "09:30:54",
-     "lbt": "09:30:54",
+     "fund": 287133283.0,
+     "amount": 1315842832.0,
+     "hs": 17.24,
+     "fbt": "09:37:57",
+     "lbt": "09:37:57",
      "zbc": 0,
-     "stat": "",
-     "ltsz": 25614456037.219997
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "家居用品",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 1,
-   "total_seal": 359679064.0,
-   "total_amount": 67835251.0,
-   "leader": "悦心健康",
-   "stocks": [
-    {
-     "code": "002162",
-     "name": "悦心健康",
-     "price": 3.81,
-     "pct": 10.12,
-     "lbc": 1,
-     "hybk": "家居用品",
-     "industry": "家居用品",
-     "plates": [],
-     "reason": "",
-     "fund": 359679064.0,
-     "amount": 67835251.0,
-     "hs": 1.94,
-     "fbt": "09:30:00",
-     "lbt": "09:30:00",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 3498805376.01
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "教育",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 1,
-   "total_seal": 276182936.0,
-   "total_amount": 74361333.0,
-   "leader": "传智教育",
-   "stocks": [
-    {
-     "code": "003032",
-     "name": "传智教育",
-     "price": 9.67,
-     "pct": 10.01,
-     "lbc": 1,
-     "hybk": "教育",
-     "industry": "教育",
-     "plates": [],
-     "reason": "",
-     "fund": 276182936.0,
-     "amount": 74361333.0,
-     "hs": 2.7,
-     "fbt": "09:25:00",
-     "lbt": "09:25:00",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 2750937149.36,
-     "catalyst": {
-      "title": "【教育板块短线拉升，传智教育涨停】教育板块短线拉升，传智教育涨停，全通教育、行动教育、昂立教育、中公教育跟涨。",
-      "time": "2026-12-11 09:32:56",
-      "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3405631.d.html"
-     }
-    }
-   ],
-   "catalyst": {
-    "title": "【教育板块短线拉升，传智教育涨停】教育板块短线拉升，传智教育涨停，全通教育、行动教育、昂立教育、中公教育跟涨。",
-    "time": "2026-12-11 09:32:56",
-    "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3405631.d.html"
-   }
-  },
-  {
-   "name": "环境治理",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 1,
-   "total_seal": 227332989.0,
-   "total_amount": 40658292.0,
-   "leader": "顺控发展",
-   "stocks": [
-    {
-     "code": "003039",
-     "name": "顺控发展",
-     "price": 11.99,
-     "pct": 10.0,
-     "lbc": 1,
-     "hybk": "环境治理",
-     "industry": "环境治理",
-     "plates": [],
-     "reason": "",
-     "fund": 227332989.0,
-     "amount": 40658292.0,
-     "hs": 0.56,
-     "fbt": "09:32:03",
-     "lbt": "09:32:03",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 7404049572.7
+     "stat": "2天2板",
+     "ltsz": 7735504585.25
     }
    ],
    "catalyst": null
   }
  ],
- "top_inflow": [
-  {
-   "code": "BK0825",
-   "name": "新零售",
-   "pct": -0.34,
-   "main_inflow": 282257568.0,
-   "main_ratio": 4.01,
-   "super_inflow": 446478864.0,
-   "big_inflow": -164221296.0,
-   "lead_name": "九安医疗",
-   "lead_code": "002432"
-  },
-  {
-   "code": "BK0883",
-   "name": "数字货币",
-   "pct": -1.33,
-   "main_inflow": 229266848.0,
-   "main_ratio": 3.19,
-   "super_inflow": 298882176.0,
-   "big_inflow": -69615328.0,
-   "lead_name": "信雅达",
-   "lead_code": "600571"
-  },
-  {
-   "code": "BK1774",
-   "name": "天津自贸区",
-   "pct": -0.19,
-   "main_inflow": 209258207.0,
-   "main_ratio": 22.12,
-   "super_inflow": 280396715.0,
-   "big_inflow": -71138508.0,
-   "lead_name": "九安医疗",
-   "lead_code": "002432"
-  },
-  {
-   "code": "BK0514",
-   "name": "参股券商",
-   "pct": -0.56,
-   "main_inflow": 170043744.0,
-   "main_ratio": 2.86,
-   "super_inflow": 272993920.0,
-   "big_inflow": -102950176.0,
-   "lead_name": "信雅达",
-   "lead_code": "600571"
-  },
-  {
-   "code": "BK0556",
-   "name": "移动支付",
-   "pct": -1.14,
-   "main_inflow": 165534064.0,
-   "main_ratio": 2.41,
-   "super_inflow": 225881936.0,
-   "big_inflow": -60347872.0,
-   "lead_name": "信雅达",
-   "lead_code": "600571"
-  },
-  {
-   "code": "BK1024",
-   "name": "绿色电力",
-   "pct": -0.43,
-   "main_inflow": 163013232.0,
-   "main_ratio": 3.64,
-   "super_inflow": 242722032.0,
-   "big_inflow": -79708800.0,
-   "lead_name": "长江电力",
-   "lead_code": "600900"
-  }
- ],
+ "top_inflow": [],
  "global_items": [
   {
    "symbol": "SOXX",
@@ -657,65 +823,33 @@
  ],
  "themes": [
   {
-   "code": "gn_swyz",
-   "name": "生物育种",
-   "pct": 0.79,
+   "code": "gn_scp1",
+   "name": "水产品",
+   "pct": 2.35,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 15,
-   "amount": 1312771829.0,
-   "lead_code": "300189",
-   "lead_name": "神农种业",
-   "lead_pct": 7.3,
-   "hot": 34,
-   "limit_up": 0,
+   "stock_count": 9,
+   "amount": 3220419788.0,
+   "lead_code": "002696",
+   "lead_name": "百洋股份",
+   "lead_pct": 10.06,
+   "hot": 57,
+   "limit_up": 1,
    "stocks": [
     {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 6.82
+     "code": "002696",
+     "name": "百洋股份",
+     "pct": 10.06
     },
     {
-     "code": "300189",
-     "name": "神农种业",
-     "pct": 5.13
+     "code": "600467",
+     "name": "好当家",
+     "pct": 8.93
     },
     {
-     "code": "600354",
-     "name": "敦煌种业",
-     "pct": 2.49
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_jycx",
-   "name": "基因测序",
-   "pct": 0.76,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 10,
-   "amount": 1613836570.0,
-   "lead_code": "600127",
-   "lead_name": "金健米业",
-   "lead_pct": 6.67,
-   "hot": 35,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600127",
-     "name": "金健米业",
-     "pct": 5.29
-    },
-    {
-     "code": "002642",
-     "name": "荣联科技",
-     "pct": 4.92
-    },
-    {
-     "code": "300289",
-     "name": "利德曼",
-     "pct": 0.19
+     "code": "600257",
+     "name": "大湖股份",
+     "pct": 3.66
     }
    ],
    "news": null
@@ -723,95 +857,95 @@
   {
    "code": "gn_zxsy",
    "name": "振兴沈阳",
-   "pct": 0.37,
+   "pct": 1.91,
    "delta": null,
    "prev_pct": null,
    "stock_count": 25,
-   "amount": 1240062797.0,
-   "lead_code": "000530",
-   "lead_name": "冰山冷热",
-   "lead_pct": 8.7,
-   "hot": 39,
-   "limit_up": 1,
+   "amount": 3468885920.0,
+   "lead_code": "600396",
+   "lead_name": "华电辽能",
+   "lead_pct": 10.04,
+   "hot": 78,
+   "limit_up": 4,
    "stocks": [
     {
-     "code": "600719",
-     "name": "大连热电",
-     "pct": 10.0
+     "code": "600396",
+     "name": "华电辽能",
+     "pct": 10.04
     },
     {
      "code": "000818",
      "name": "航锦科技",
-     "pct": 9.17
+     "pct": 10.02
     },
     {
-     "code": "000530",
-     "name": "冰山冷热",
-     "pct": 8.7
+     "code": "600719",
+     "name": "大连热电",
+     "pct": 10.0
     }
    ],
    "news": null
   },
   {
-   "code": "gn_swrl",
-   "name": "生物燃料",
-   "pct": 0.36,
+   "code": "gn_sygg",
+   "name": "水域改革",
+   "pct": 1.49,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 13,
-   "amount": 231680623.0,
-   "lead_code": "600371",
-   "lead_name": "万向德农",
-   "lead_pct": 4.98,
-   "hot": 24,
-   "limit_up": 0,
+   "stock_count": 10,
+   "amount": 3306354550.0,
+   "lead_code": "002696",
+   "lead_name": "百洋股份",
+   "lead_pct": 10.06,
+   "hot": 51,
+   "limit_up": 1,
    "stocks": [
     {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 6.82
+     "code": "002696",
+     "name": "百洋股份",
+     "pct": 10.06
     },
     {
-     "code": "300335",
-     "name": "迪森股份",
-     "pct": 1.43
+     "code": "600467",
+     "name": "好当家",
+     "pct": 8.93
     },
     {
-     "code": "600311",
-     "name": "*ST荣华",
-     "pct": 0.0
+     "code": "600257",
+     "name": "大湖股份",
+     "pct": 3.66
     }
    ],
    "news": null
   },
   {
-   "code": "gn_stny",
-   "name": "生态农业",
-   "pct": 0.34,
+   "code": "gn_jycx",
+   "name": "基因测序",
+   "pct": 1.32,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 22,
-   "amount": 771503106.0,
-   "lead_code": "300189",
-   "lead_name": "神农种业",
-   "lead_pct": 7.3,
-   "hot": 29,
-   "limit_up": 0,
+   "stock_count": 10,
+   "amount": 3768800780.0,
+   "lead_code": "600127",
+   "lead_name": "金健米业",
+   "lead_pct": 10.0,
+   "hot": 50,
+   "limit_up": 1,
    "stocks": [
     {
-     "code": "600371",
-     "name": "万向德农",
-     "pct": 6.82
+     "code": "600127",
+     "name": "金健米业",
+     "pct": 10.0
     },
     {
-     "code": "300189",
-     "name": "神农种业",
-     "pct": 5.13
+     "code": "002642",
+     "name": "荣联科技",
+     "pct": 4.85
     },
     {
-     "code": "600354",
-     "name": "敦煌种业",
-     "pct": 2.49
+     "code": "300289",
+     "name": "利德曼",
+     "pct": 0.95
     }
    ],
    "news": null
@@ -819,63 +953,95 @@
   {
    "code": "gn_nmgh",
    "name": "内贸规划",
-   "pct": 0.19,
+   "pct": 1.12,
    "delta": null,
    "prev_pct": null,
    "stock_count": 30,
-   "amount": 1161575195.0,
-   "lead_code": "600712",
-   "lead_name": "南宁百货",
-   "lead_pct": 5.81,
-   "hot": 29,
-   "limit_up": 0,
+   "amount": 3223760384.0,
+   "lead_code": "000759",
+   "lead_name": "中百集团",
+   "lead_pct": 9.96,
+   "hot": 48,
+   "limit_up": 1,
    "stocks": [
     {
      "code": "000759",
      "name": "中百集团",
-     "pct": 4.7
+     "pct": 9.96
+    },
+    {
+     "code": "002277",
+     "name": "友阿股份",
+     "pct": 5.77
     },
     {
      "code": "600712",
      "name": "南宁百货",
-     "pct": 4.3
-    },
-    {
-     "code": "600693",
-     "name": "东百集团",
-     "pct": 1.55
+     "pct": 5.16
     }
    ],
    "news": null
   },
   {
-   "code": "gn_rhmy",
-   "name": "日韩贸易",
-   "pct": 0.05,
+   "code": "gn_swyz",
+   "name": "生物育种",
+   "pct": 0.98,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 21,
-   "amount": 355873861.0,
-   "lead_code": "600690",
-   "lead_name": "海尔智家",
-   "lead_pct": 3.27,
-   "hot": 24,
+   "stock_count": 15,
+   "amount": 3971163884.0,
+   "lead_code": "600371",
+   "lead_name": "万向德农",
+   "lead_pct": 5.13,
+   "hot": 40,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "600690",
-     "name": "海尔智家",
-     "pct": 4.55
+     "code": "600371",
+     "name": "万向德农",
+     "pct": 4.83
     },
     {
-     "code": "300001",
-     "name": "特锐德",
-     "pct": 0.67
+     "code": "300189",
+     "name": "神农种业",
+     "pct": 4.34
     },
     {
-     "code": "600060",
-     "name": "海信视像",
-     "pct": 0.27
+     "code": "300106",
+     "name": "西部牧业",
+     "pct": 3.67
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_swrl",
+   "name": "生物燃料",
+   "pct": 0.98,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 13,
+   "amount": 816695354.0,
+   "lead_code": "600371",
+   "lead_name": "万向德农",
+   "lead_pct": 5.13,
+   "hot": 34,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "600371",
+     "name": "万向德农",
+     "pct": 4.83
+    },
+    {
+     "code": "300335",
+     "name": "迪森股份",
+     "pct": 4.52
+    },
+    {
+     "code": "600803",
+     "name": "新奥股份",
+     "pct": 1.04
     }
    ],
    "news": null
@@ -883,63 +1049,63 @@
   {
    "code": "gn_sljs",
    "name": "水利建设",
-   "pct": -0.09,
+   "pct": 0.56,
    "delta": null,
    "prev_pct": null,
    "stock_count": 19,
-   "amount": 487766261.0,
-   "lead_code": "002457",
-   "lead_name": "青龙管业",
-   "lead_pct": 3.31,
-   "hot": 24,
+   "amount": 1906488314.0,
+   "lead_code": "300021",
+   "lead_name": "大禹节水",
+   "lead_pct": 8.17,
+   "hot": 34,
    "limit_up": 0,
    "stocks": [
     {
      "code": "300021",
      "name": "大禹节水",
-     "pct": 7.52
+     "pct": 8.17
     },
     {
      "code": "002457",
      "name": "青龙管业",
-     "pct": 4.38
+     "pct": 4.09
     },
     {
-     "code": "600326",
-     "name": "西藏天路",
-     "pct": 2.47
+     "code": "002060",
+     "name": "广东建工",
+     "pct": 1.63
     }
    ],
    "news": null
   },
   {
-   "code": "gn_scp1",
-   "name": "水产品",
-   "pct": -0.12,
+   "code": "gn_stny",
+   "name": "生态农业",
+   "pct": 0.56,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 9,
-   "amount": 1192028854.0,
-   "lead_code": "002696",
-   "lead_name": "百洋股份",
-   "lead_pct": 5.95,
-   "hot": 27,
+   "stock_count": 22,
+   "amount": 2618736040.0,
+   "lead_code": "600371",
+   "lead_name": "万向德农",
+   "lead_pct": 5.13,
+   "hot": 35,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "002696",
-     "name": "百洋股份",
-     "pct": 4.96
+     "code": "600371",
+     "name": "万向德农",
+     "pct": 4.83
     },
     {
-     "code": "600257",
-     "name": "大湖股份",
-     "pct": 2.85
+     "code": "300189",
+     "name": "神农种业",
+     "pct": 4.34
     },
     {
-     "code": "600467",
-     "name": "好当家",
-     "pct": 1.15
+     "code": "300106",
+     "name": "西部牧业",
+     "pct": 3.67
     }
    ],
    "news": null
@@ -947,31 +1113,31 @@
   {
    "code": "gn_myyx",
    "name": "民营银行",
-   "pct": -0.17,
+   "pct": 0.28,
    "delta": null,
    "prev_pct": null,
    "stock_count": 49,
-   "amount": 1150636111.0,
+   "amount": 3974592249.0,
    "lead_code": "600882",
    "lead_name": "妙可蓝多",
-   "lead_pct": 5.11,
-   "hot": 27,
+   "lead_pct": 5.39,
+   "hot": 35,
    "limit_up": 0,
    "stocks": [
     {
+     "code": "002277",
+     "name": "友阿股份",
+     "pct": 5.77
+    },
+    {
      "code": "600882",
      "name": "妙可蓝多",
-     "pct": 4.46
+     "pct": 5.39
     },
     {
      "code": "002457",
      "name": "青龙管业",
-     "pct": 4.38
-    },
-    {
-     "code": "002612",
-     "name": "朗姿股份",
-     "pct": 1.76
+     "pct": 4.09
     }
    ],
    "news": null
@@ -986,5 +1152,5 @@
   "2026-12-11"
  ],
  "note": null,
- "generated_at": "2026-12-11 01:36:20"
+ "generated_at": "2026-12-11 02:03:11"
 }
