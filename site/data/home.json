@@ -5,10 +5,10 @@
  "market_trade_date": "2026-12-15",
  "is_latest": true,
  "stats": {
-  "total": 158,
-  "up": 15,
-  "down": 143,
-  "flat": 0
+  "total": 519,
+  "up": 42,
+  "down": 476,
+  "flat": 1
  },
  "emotion": {
   "zt_count": 30,
@@ -274,12 +274,7 @@
      "lbt": "09:31:27",
      "zbc": 0,
      "stat": "",
-     "ltsz": 13403553449.44,
-     "catalyst": {
-      "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-      "time": "2026-12-15 11:31:05",
-      "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-     }
+     "ltsz": 13403553449.44
     },
     {
      "code": "600171",
@@ -298,12 +293,7 @@
      "lbt": "10:09:05",
      "zbc": 0,
      "stat": "",
-     "ltsz": 18105901158.62,
-     "catalyst": {
-      "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-      "time": "2026-12-15 11:31:05",
-      "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-     }
+     "ltsz": 18105901158.62
     },
     {
      "code": "002077",
@@ -322,19 +312,10 @@
      "lbt": "10:27:27",
      "zbc": 0,
      "stat": "",
-     "ltsz": 8165503577.91,
-     "catalyst": {
-      "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-      "time": "2026-12-15 11:31:05",
-      "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-     }
+     "ltsz": 8165503577.91
     }
    ],
-   "catalyst": {
-    "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-    "time": "2026-12-15 11:31:05",
-    "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-   }
+   "catalyst": null
   },
   {
    "name": "汽车零部",
@@ -631,12 +612,7 @@
      "lbt": "09:54:45",
      "zbc": 0,
      "stat": "",
-     "ltsz": 3083799046.32,
-     "catalyst": {
-      "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-      "time": "2026-12-15 11:31:05",
-      "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-     }
+     "ltsz": 3083799046.32
     },
     {
      "code": "301513",
@@ -655,19 +631,10 @@
      "lbt": "10:06:00",
      "zbc": 1,
      "stat": "",
-     "ltsz": 1246950000.0,
-     "catalyst": {
-      "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-      "time": "2026-12-15 11:31:05",
-      "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-     }
+     "ltsz": 1246950000.0
     }
    ],
-   "catalyst": {
-    "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-    "time": "2026-12-15 11:31:05",
-    "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-   }
+   "catalyst": null
   },
   {
    "name": "其他电源",
@@ -742,7 +709,15 @@
    "pct": -3.28,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK1121",
+     "name": "第四代半导体"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -753,7 +728,20 @@
    "sector": "AI算力",
    "price": "123.62",
    "pct": -3.07,
-   "a_themes": []
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
@@ -761,7 +749,20 @@
    "sector": "科技成长",
    "price": "153.19",
    "pct": -1.85,
-   "a_themes": []
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
@@ -771,12 +772,16 @@
    "pct": 3.84,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -788,8 +793,16 @@
    "pct": -1.77,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -801,343 +814,288 @@
    "pct": -1.7,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_hwhs",
-   "name": "华为海思",
-   "pct": 1.06,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 36,
-   "amount": 17939833809.0,
-   "lead_code": "688037",
-   "lead_name": "芯源微",
-   "lead_pct": 3.49,
-   "hot": 46,
+   "code": "BK1145",
+   "name": "机器人执行器",
+   "pct": 1.88,
+   "delta": 1.5,
+   "prev_pct": 0.38,
+   "stock_count": 41,
+   "amount": 20213350881.0,
+   "lead_code": "002031",
+   "lead_name": "巨轮智能",
+   "lead_pct": 9.91,
+   "hot": 52,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "688037",
-     "name": "芯源微",
-     "pct": 3.49
-    },
-    {
-     "code": "002371",
-     "name": "北方华创",
-     "pct": 3.29
-    },
-    {
-     "code": "603236",
-     "name": "移远通信",
-     "pct": 3.26
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_kc50",
-   "name": "科创50",
-   "pct": 0.78,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 50,
-   "amount": 12268817368.0,
-   "lead_code": "688033",
-   "lead_name": "*ST天宜",
-   "lead_pct": 6.34,
-   "hot": 43,
+   "code": "BK1675",
+   "name": "历史新高",
+   "pct": 1.8,
+   "delta": 0.58,
+   "prev_pct": 1.22,
+   "stock_count": 10,
+   "amount": 3422548246.0,
+   "lead_code": "301529",
+   "lead_name": "福赛科技",
+   "lead_pct": 5.26,
+   "hot": 45,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "688033",
-     "name": "*ST天宜",
-     "pct": 6.34
-    },
-    {
-     "code": "688368",
-     "name": "晶丰明源",
-     "pct": 4.88
-    },
-    {
-     "code": "688018",
-     "name": "乐鑫科技",
-     "pct": 3.42
-    }
-   ],
-   "news": {
-    "title": "【午评：创业板指震荡半日跌0.57%，人形机器人、半导体、电池板块表现活跃】A股三大指数早盘集体下跌，截至午盘，上证指数跌0.17%，深证成指跌0.41%，创业板指跌0.57%，北证50跌0.1%，科创50指数涨0.63%。全市场成交额84",
-    "time": "2026-12-15 11:31:05",
-    "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2633246.d.html"
-   }
-  },
-  {
-   "code": "gn_fd",
-   "name": "风电",
-   "pct": 0.44,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 100,
-   "amount": 27129758009.0,
-   "lead_code": "600818",
-   "lead_name": "ST中路",
-   "lead_pct": 6.6,
-   "hot": 51,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "002576",
-     "name": "通达动力",
-     "pct": 9.97
-    },
-    {
-     "code": "600818",
-     "name": "ST中路",
-     "pct": 6.6
-    },
-    {
-     "code": "688585",
-     "name": "上纬新材",
-     "pct": 6.46
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_wscl",
-   "name": "污水处理",
-   "pct": 0.36,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 65,
-   "amount": 3869464374.0,
-   "lead_code": "002483",
-   "lead_name": "润邦股份",
-   "lead_pct": 6.22,
+   "code": "BK1131",
+   "name": "同步磁阻电机",
+   "pct": 1.43,
+   "delta": 0.34,
+   "prev_pct": 1.09,
+   "stock_count": 6,
+   "amount": 1250814886.0,
+   "lead_code": "688698",
+   "lead_name": "伟创电气",
+   "lead_pct": 8.69,
+   "hot": 38,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1119",
+   "name": "PLC概念",
+   "pct": 1.19,
+   "delta": 0.69,
+   "prev_pct": 0.5,
+   "stock_count": 11,
+   "amount": 3031517999.0,
+   "lead_code": "688698",
+   "lead_name": "伟创电气",
+   "lead_pct": 8.69,
+   "hot": 40,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1100",
+   "name": "减速器",
+   "pct": 1.18,
+   "delta": 0.65,
+   "prev_pct": 0.53,
+   "stock_count": 93,
+   "amount": 26995273747.0,
+   "lead_code": "003021",
+   "lead_name": "兆威机电",
+   "lead_pct": 10.0,
+   "hot": 49,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK0872",
+   "name": "青蒿素",
+   "pct": 0.79,
+   "delta": 0.9,
+   "prev_pct": -0.11,
+   "stock_count": 11,
+   "amount": 1841374322.0,
+   "lead_code": "000593",
+   "lead_name": "德龙汇能",
+   "lead_pct": 10.02,
    "hot": 35,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002483",
-     "name": "润邦股份",
-     "pct": 6.22
-    },
-    {
-     "code": "300007",
-     "name": "汉威科技",
-     "pct": 5.31
-    },
-    {
-     "code": "600323",
-     "name": "瀚蓝环境",
-     "pct": 3.84
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_ljfl",
-   "name": "垃圾分类",
-   "pct": 0.35,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 38,
-   "amount": 2694086282.0,
-   "lead_code": "002483",
-   "lead_name": "润邦股份",
-   "lead_pct": 6.22,
-   "hot": 34,
+   "code": "BK1184",
+   "name": "人形机器人",
+   "pct": 0.79,
+   "delta": 1.08,
+   "prev_pct": -0.29,
+   "stock_count": 349,
+   "amount": 102086574830.0,
+   "lead_code": "603119",
+   "lead_name": "浙江荣泰",
+   "lead_pct": 9.99,
+   "hot": 50,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002483",
-     "name": "润邦股份",
-     "pct": 6.22
-    },
-    {
-     "code": "300376",
-     "name": "易事特",
-     "pct": 5.75
-    },
-    {
-     "code": "600323",
-     "name": "瀚蓝环境",
-     "pct": 3.84
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_hdhn",
-   "name": "核电核能",
-   "pct": 0.31,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 65,
-   "amount": 13745087339.0,
-   "lead_code": "002058",
-   "lead_name": "紫竹高科",
-   "lead_pct": 10.03,
-   "hot": 56,
-   "limit_up": 2,
-   "stocks": [
-    {
-     "code": "002058",
-     "name": "紫竹高科",
-     "pct": 10.03
-    },
-    {
-     "code": "002364",
-     "name": "中恒电气",
-     "pct": 9.98
-    },
-    {
-     "code": "300092",
-     "name": "科新机电",
-     "pct": 5.09
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_jxlg",
-   "name": "甲型流感",
-   "pct": 0.22,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 15,
-   "amount": 1218255887.0,
-   "lead_code": "600201",
-   "lead_name": "生物股份",
-   "lead_pct": 1.78,
-   "hot": 30,
+   "code": "BK1121",
+   "name": "第四代半导体",
+   "pct": 0.72,
+   "delta": 2.01,
+   "prev_pct": -1.29,
+   "stock_count": 5,
+   "amount": 1111915805.0,
+   "lead_code": "301575",
+   "lead_name": "艾芬达",
+   "lead_pct": 4.44,
+   "hot": 33,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600201",
-     "name": "生物股份",
-     "pct": 1.78
-    },
-    {
-     "code": "000739",
-     "name": "普洛药业",
-     "pct": 1.74
-    },
-    {
-     "code": "600557",
-     "name": "康缘药业",
-     "pct": 0.68
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_znjq",
-   "name": "智能机器",
-   "pct": 0.2,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 43,
-   "amount": 6139888286.0,
-   "lead_code": "300278",
-   "lead_name": "华昌达",
-   "lead_pct": 20.06,
-   "hot": 52,
-   "limit_up": 2,
-   "stocks": [
-    {
-     "code": "300278",
-     "name": "华昌达",
-     "pct": 20.06
-    },
-    {
-     "code": "002031",
-     "name": "巨轮智能",
-     "pct": 9.91
-    },
-    {
-     "code": "600560",
-     "name": "金自天正",
-     "pct": 4.02
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_hwqc",
-   "name": "华为汽车",
-   "pct": 0.17,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 97,
-   "amount": 17722601735.0,
-   "lead_code": "002674",
-   "lead_name": "兴业科技",
-   "lead_pct": 10.01,
-   "hot": 56,
-   "limit_up": 2,
-   "stocks": [
-    {
-     "code": "002674",
-     "name": "兴业科技",
-     "pct": 10.01
-    },
-    {
-     "code": "003021",
-     "name": "兆威机电",
-     "pct": 10.0
-    },
-    {
-     "code": "300580",
-     "name": "贝斯特",
-     "pct": 6.77
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_kqzl",
-   "name": "空气治理",
-   "pct": 0.16,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 42,
-   "amount": 4378848751.0,
-   "lead_code": "300007",
-   "lead_name": "汉威科技",
-   "lead_pct": 5.31,
-   "hot": 34,
+   "code": "BK0807",
+   "name": "共享经济",
+   "pct": 0.68,
+   "delta": -0.47,
+   "prev_pct": 1.15,
+   "stock_count": 19,
+   "amount": 1982973571.0,
+   "lead_code": "000572",
+   "lead_name": "海马汽车",
+   "lead_pct": 10.0,
+   "hot": 35,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "300007",
-     "name": "汉威科技",
-     "pct": 5.31
-    },
-    {
-     "code": "300056",
-     "name": "中创环保",
-     "pct": 3.27
-    },
-    {
-     "code": "300012",
-     "name": "华测检测",
-     "pct": 2.19
-    }
-   ],
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1108",
+   "name": "科创板做市股",
+   "pct": 0.67,
+   "delta": 0.98,
+   "prev_pct": -0.31,
+   "stock_count": 44,
+   "amount": 11079559184.0,
+   "lead_code": "688778",
+   "lead_name": "厦钨新能",
+   "lead_pct": 14.47,
+   "hot": 42,
+   "limit_up": 0,
+   "stocks": [],
    "news": null
   }
  ],
- "sustained": [],
+ "sustained": [
+  {
+   "code": "BK1082",
+   "name": "噪声防治",
+   "up_days": 5,
+   "window": 5,
+   "latest": 0.57,
+   "series": [
+    5.6,
+    2.8,
+    2.97,
+    0.67,
+    0.57
+   ]
+  },
+  {
+   "code": "BK1145",
+   "name": "机器人执行器",
+   "up_days": 4,
+   "window": 5,
+   "latest": 1.88,
+   "series": [
+    5.27,
+    null,
+    0.67,
+    0.38,
+    1.88
+   ]
+  },
+  {
+   "code": "BK1131",
+   "name": "同步磁阻电机",
+   "up_days": 4,
+   "window": 5,
+   "latest": 1.43,
+   "series": [
+    4.53,
+    null,
+    0.44,
+    1.09,
+    1.43
+   ]
+  },
+  {
+   "code": "BK1119",
+   "name": "PLC概念",
+   "up_days": 4,
+   "window": 5,
+   "latest": 1.19,
+   "series": [
+    4.05,
+    null,
+    0.24,
+    0.5,
+    1.19
+   ]
+  },
+  {
+   "code": "BK1100",
+   "name": "减速器",
+   "up_days": 4,
+   "window": 5,
+   "latest": 1.18,
+   "series": [
+    5.08,
+    null,
+    0.69,
+    0.53,
+    1.18
+   ]
+  },
+  {
+   "code": "BK0807",
+   "name": "共享经济",
+   "up_days": 4,
+   "window": 5,
+   "latest": 0.68,
+   "series": [
+    3.01,
+    null,
+    1.75,
+    1.15,
+    0.68
+   ]
+  },
+  {
+   "code": "BK1012",
+   "name": "PVDF概念",
+   "up_days": 4,
+   "window": 5,
+   "latest": 0.65,
+   "series": [
+    3.89,
+    null,
+    0.85,
+    0.11,
+    0.65
+   ]
+  },
+  {
+   "code": "BK1640",
+   "name": "价值股",
+   "up_days": 4,
+   "window": 5,
+   "latest": 0.64,
+   "series": [
+    0.93,
+    null,
+    0.49,
+    0.61,
+    0.64
+   ]
+  }
+ ],
  "sustained_dates": [
   "2026-12-08",
   "2026-12-09",
@@ -1146,5 +1104,5 @@
   "2026-12-15"
  ],
  "note": null,
- "generated_at": "2026-12-15 03:32:58"
+ "generated_at": "2026-12-15 04:02:55"
 }
