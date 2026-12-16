@@ -6,20 +6,20 @@
  "is_latest": true,
  "stats": {
   "total": 158,
-  "up": 66,
-  "down": 92,
-  "flat": 0
+  "up": 48,
+  "down": 109,
+  "flat": 1
  },
  "emotion": {
-  "zt_count": 28,
-  "zb_count": 17,
-  "dt_count": 13,
-  "zb_rate": 37.8,
+  "zt_count": 26,
+  "zb_count": 24,
+  "dt_count": 20,
+  "zb_rate": 48.0,
   "max_board": 3,
   "lianban_count": 6,
-  "total_seal": 6868994530.0,
-  "zt_amount": 14550001234.0,
-  "prev_zt_avg_pct": 1.35,
+  "total_seal": 4060684496.0,
+  "zt_amount": 13428616119.0,
+  "prev_zt_avg_pct": 0.63,
   "overall_promote_rate": 15.0
  },
  "top_ladders": [
@@ -38,9 +38,9 @@
      "industry": "房地产开",
      "plates": [],
      "reason": "",
-     "fund": 112342593.0,
-     "amount": 143044497.0,
-     "hs": 1.75,
+     "fund": 108256780.0,
+     "amount": 148466148.0,
+     "hs": 1.82,
      "fbt": "09:25:01",
      "lbt": "09:25:01",
      "zbc": 0,
@@ -57,9 +57,9 @@
      "industry": "装修建材",
      "plates": [],
      "reason": "",
-     "fund": 104306618.0,
-     "amount": 531150976.0,
-     "hs": 9.81,
+     "fund": 68376919.0,
+     "amount": 544165456.0,
+     "hs": 10.03,
      "fbt": "10:19:18",
      "lbt": "10:19:18",
      "zbc": 0,
@@ -83,9 +83,9 @@
      "industry": "房地产开",
      "plates": [],
      "reason": "",
-     "fund": 270191675.0,
-     "amount": 118448154.0,
-     "hs": 5.57,
+     "fund": 255215947.0,
+     "amount": 122169649.0,
+     "hs": 5.74,
      "fbt": "09:30:00",
      "lbt": "09:30:00",
      "zbc": 0,
@@ -102,9 +102,9 @@
      "industry": "电机Ⅱ",
      "plates": [],
      "reason": "",
-     "fund": 387243956.0,
-     "amount": 1963034992.0,
-     "hs": 8.75,
+     "fund": 392663953.0,
+     "amount": 1993553472.0,
+     "hs": 8.88,
      "fbt": "09:31:39",
      "lbt": "11:16:09",
      "zbc": 1,
@@ -121,14 +121,19 @@
      "industry": "半导体",
      "plates": [],
      "reason": "",
-     "fund": 128910985.0,
-     "amount": 783896832.0,
-     "hs": 5.52,
+     "fund": 111006690.0,
+     "amount": 805649472.0,
+     "hs": 5.67,
      "fbt": "09:51:14",
      "lbt": "09:51:14",
      "zbc": 0,
      "stat": "2天2板",
-     "ltsz": 14741540675.4
+     "ltsz": 14741540675.4,
+     "catalyst": {
+      "title": "【迈为股份成立空间科技公司，含半导体器件业务】企查查APP显示，近日，苏州迈宇空间科技有限公司成立，经营范围包含：光电子器件制造；光电子器件销售；半导体器件专用设备制造；半导体器件专用设备销售等。企查查股权穿透显示，该公司由迈为股份全资持股",
+      "time": "2026-12-16 13:50:17",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1215712.d.html"
+     }
     },
     {
      "code": "603926",
@@ -140,9 +145,9 @@
      "industry": "汽车零部",
      "plates": [],
      "reason": "",
-     "fund": 69389702.0,
-     "amount": 508183328.0,
-     "hs": 9.07,
+     "fund": 60595650.0,
+     "amount": 515899600.0,
+     "hs": 9.21,
      "fbt": "10:44:18",
      "lbt": "10:47:06",
      "zbc": 1,
@@ -154,119 +159,12 @@
  ],
  "zt_themes": [
   {
-   "name": "半导体",
-   "plate_reason": "",
-   "count": 5,
-   "max_board": 2,
-   "total_seal": 1257004296.0,
-   "total_amount": 3178196960.0,
-   "leader": "电科芯片",
-   "stocks": [
-    {
-     "code": "600877",
-     "name": "电科芯片",
-     "price": 12.45,
-     "pct": 9.98,
-     "lbc": 2,
-     "hybk": "半导体",
-     "industry": "半导体",
-     "plates": [],
-     "reason": "",
-     "fund": 128910985.0,
-     "amount": 783896832.0,
-     "hs": 5.52,
-     "fbt": "09:51:14",
-     "lbt": "09:51:14",
-     "zbc": 0,
-     "stat": "2天2板",
-     "ltsz": 14741540675.4
-    },
-    {
-     "code": "603690",
-     "name": "至纯科技",
-     "price": 20.96,
-     "pct": 10.03,
-     "lbc": 1,
-     "hybk": "半导体",
-     "industry": "半导体",
-     "plates": [],
-     "reason": "",
-     "fund": 306531217.0,
-     "amount": 528389056.0,
-     "hs": 6.89,
-     "fbt": "10:18:52",
-     "lbt": "10:18:52",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 8026930680.0
-    },
-    {
-     "code": "002213",
-     "name": "大为股份",
-     "price": 22.12,
-     "pct": 10.0,
-     "lbc": 1,
-     "hybk": "半导体",
-     "industry": "半导体",
-     "plates": [],
-     "reason": "",
-     "fund": 224168216.0,
-     "amount": 408475680.0,
-     "hs": 9.23,
-     "fbt": "10:46:51",
-     "lbt": "10:46:51",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 4583225046.68
-    },
-    {
-     "code": "301629",
-     "name": "矽电股份",
-     "price": 221.02,
-     "pct": 20.0,
-     "lbc": 1,
-     "hybk": "半导体",
-     "industry": "半导体",
-     "plates": [],
-     "reason": "",
-     "fund": 382784538.0,
-     "amount": 595485264.0,
-     "hs": 15.26,
-     "fbt": "11:10:33",
-     "lbt": "11:10:33",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 4242733957.0800004
-    },
-    {
-     "code": "603160",
-     "name": "汇顶科技",
-     "price": 59.53,
-     "pct": 10.0,
-     "lbc": 1,
-     "hybk": "半导体",
-     "industry": "半导体",
-     "plates": [],
-     "reason": "",
-     "fund": 214609340.0,
-     "amount": 861950128.0,
-     "hs": 3.19,
-     "fbt": "11:16:11",
-     "lbt": "11:16:11",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 27737270507.11
-    }
-   ],
-   "catalyst": null
-  },
-  {
    "name": "房地产开",
    "plate_reason": "",
    "count": 2,
    "max_board": 3,
-   "total_seal": 382534268.0,
-   "total_amount": 261492651.0,
+   "total_seal": 363472727.0,
+   "total_amount": 270635797.0,
    "leader": "首开股份",
    "stocks": [
     {
@@ -279,9 +177,9 @@
      "industry": "房地产开",
      "plates": [],
      "reason": "",
-     "fund": 112342593.0,
-     "amount": 143044497.0,
-     "hs": 1.75,
+     "fund": 108256780.0,
+     "amount": 148466148.0,
+     "hs": 1.82,
      "fbt": "09:25:01",
      "lbt": "09:25:01",
      "zbc": 0,
@@ -298,9 +196,9 @@
      "industry": "房地产开",
      "plates": [],
      "reason": "",
-     "fund": 270191675.0,
-     "amount": 118448154.0,
-     "hs": 5.57,
+     "fund": 255215947.0,
+     "amount": 122169649.0,
+     "hs": 5.74,
      "fbt": "09:30:00",
      "lbt": "09:30:00",
      "zbc": 0,
@@ -311,12 +209,62 @@
    "catalyst": null
   },
   {
+   "name": "装修建材",
+   "plate_reason": "",
+   "count": 2,
+   "max_board": 3,
+   "total_seal": 245010490.0,
+   "total_amount": 582231032.0,
+   "leader": "中旗新材",
+   "stocks": [
+    {
+     "code": "001212",
+     "name": "中旗新材",
+     "price": 32.68,
+     "pct": 10.0,
+     "lbc": 3,
+     "hybk": "装修建材",
+     "industry": "装修建材",
+     "plates": [],
+     "reason": "",
+     "fund": 68376919.0,
+     "amount": 544165456.0,
+     "hs": 10.03,
+     "fbt": "10:19:18",
+     "lbt": "10:19:18",
+     "zbc": 0,
+     "stat": "6天4板",
+     "ltsz": 5902872353.32
+    },
+    {
+     "code": "002641",
+     "name": "公元股份",
+     "price": 3.53,
+     "pct": 9.97,
+     "lbc": 1,
+     "hybk": "装修建材",
+     "industry": "装修建材",
+     "plates": [],
+     "reason": "",
+     "fund": 176633571.0,
+     "amount": 38065576.0,
+     "hs": 0.99,
+     "fbt": "13:00:06",
+     "lbt": "13:00:06",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 3992437395.35
+    }
+   ],
+   "catalyst": null
+  },
+  {
    "name": "电机Ⅱ",
    "plate_reason": "",
    "count": 2,
    "max_board": 2,
-   "total_seal": 655580055.0,
-   "total_amount": 3089894608.0,
+   "total_seal": 613159922.0,
+   "total_amount": 3151248640.0,
    "leader": "兆威机电",
    "stocks": [
     {
@@ -329,9 +277,9 @@
      "industry": "电机Ⅱ",
      "plates": [],
      "reason": "",
-     "fund": 387243956.0,
-     "amount": 1963034992.0,
-     "hs": 8.75,
+     "fund": 392663953.0,
+     "amount": 1993553472.0,
+     "hs": 8.88,
      "fbt": "09:31:39",
      "lbt": "11:16:09",
      "zbc": 1,
@@ -348,9 +296,9 @@
      "industry": "电机Ⅱ",
      "plates": [],
      "reason": "",
-     "fund": 268336099.0,
-     "amount": 1126859616.0,
-     "hs": 4.54,
+     "fund": 220495969.0,
+     "amount": 1157695168.0,
+     "hs": 4.66,
      "fbt": "09:33:23",
      "lbt": "10:47:05",
      "zbc": 1,
@@ -361,51 +309,51 @@
    "catalyst": null
   },
   {
-   "name": "元件",
+   "name": "造纸",
    "plate_reason": "",
    "count": 2,
    "max_board": 1,
-   "total_seal": 1465543482.0,
-   "total_amount": 2018989296.0,
-   "leader": "超声电子",
+   "total_seal": 475110043.0,
+   "total_amount": 1374878180.0,
+   "leader": "青山纸业",
    "stocks": [
     {
-     "code": "000823",
-     "name": "超声电子",
-     "price": 21.58,
-     "pct": 9.99,
+     "code": "600103",
+     "name": "青山纸业",
+     "price": 3.5,
+     "pct": 10.06,
      "lbc": 1,
-     "hybk": "元件",
-     "industry": "元件",
+     "hybk": "造纸",
+     "industry": "造纸",
      "plates": [],
      "reason": "",
-     "fund": 1208909442.0,
-     "amount": 1615086496.0,
-     "hs": 13.17,
-     "fbt": "11:02:48",
-     "lbt": "11:04:15",
+     "fund": 454969648.0,
+     "amount": 1140520064.0,
+     "hs": 15.19,
+     "fbt": "11:01:47",
+     "lbt": "13:43:02",
      "zbc": 1,
      "stat": "",
-     "ltsz": 12838636163.859999
+     "ltsz": 7743151664.5
     },
     {
-     "code": "605058",
-     "name": "澳弘电子",
-     "price": 44.2,
-     "pct": 10.0,
+     "code": "600793",
+     "name": "宜宾纸业",
+     "price": 15.1,
+     "pct": 9.98,
      "lbc": 1,
-     "hybk": "元件",
-     "industry": "元件",
+     "hybk": "造纸",
+     "industry": "造纸",
      "plates": [],
      "reason": "",
-     "fund": 256634040.0,
-     "amount": 403902800.0,
-     "hs": 6.73,
-     "fbt": "11:13:03",
-     "lbt": "11:14:39",
-     "zbc": 1,
+     "fund": 20140395.0,
+     "amount": 234358116.0,
+     "hs": 9.13,
+     "fbt": "11:19:06",
+     "lbt": "13:21:36",
+     "zbc": 3,
      "stat": "",
-     "ltsz": 6317516166.0
+     "ltsz": 2671250430.2
     }
    ],
    "catalyst": null
@@ -415,8 +363,8 @@
    "plate_reason": "",
    "count": 2,
    "max_board": 1,
-   "total_seal": 422896114.0,
-   "total_amount": 1111163632.0,
+   "total_seal": 351770784.0,
+   "total_amount": 1129866160.0,
    "leader": "天融信",
    "stocks": [
     {
@@ -429,9 +377,9 @@
      "industry": "软件开发",
      "plates": [],
      "reason": "",
-     "fund": 209366951.0,
-     "amount": 654625408.0,
-     "hs": 8.22,
+     "fund": 186181246.0,
+     "amount": 667056400.0,
+     "hs": 8.37,
      "fbt": "09:42:54",
      "lbt": "09:46:45",
      "zbc": 1,
@@ -448,9 +396,9 @@
      "industry": "软件开发",
      "plates": [],
      "reason": "",
-     "fund": 213529163.0,
-     "amount": 456538224.0,
-     "hs": 14.67,
+     "fund": 165589538.0,
+     "amount": 462809760.0,
+     "hs": 14.86,
      "fbt": "09:54:36",
      "lbt": "09:54:36",
      "zbc": 0,
@@ -465,8 +413,8 @@
    "plate_reason": "",
    "count": 2,
    "max_board": 1,
-   "total_seal": 133558032.0,
-   "total_amount": 117395793.0,
+   "total_seal": 121688492.0,
+   "total_amount": 123986597.0,
    "leader": "华控赛格",
    "stocks": [
     {
@@ -479,9 +427,9 @@
      "industry": "环境治理",
      "plates": [],
      "reason": "",
-     "fund": 49644672.0,
-     "amount": 64684927.0,
-     "hs": 2.24,
+     "fund": 41628104.0,
+     "amount": 67627119.0,
+     "hs": 2.34,
      "fbt": "09:35:42",
      "lbt": "09:35:42",
      "zbc": 0,
@@ -498,9 +446,9 @@
      "industry": "环境治理",
      "plates": [],
      "reason": "",
-     "fund": 83913360.0,
-     "amount": 52710866.0,
-     "hs": 1.97,
+     "fund": 80060388.0,
+     "amount": 56359478.0,
+     "hs": 2.11,
      "fbt": "09:50:12",
      "lbt": "09:50:12",
      "zbc": 0,
@@ -511,43 +459,52 @@
    "catalyst": null
   },
   {
-   "name": "装修建材",
+   "name": "半导体",
    "plate_reason": "",
    "count": 1,
-   "max_board": 3,
-   "total_seal": 104306618.0,
-   "total_amount": 531150976.0,
-   "leader": "中旗新材",
+   "max_board": 2,
+   "total_seal": 111006690.0,
+   "total_amount": 805649472.0,
+   "leader": "电科芯片",
    "stocks": [
     {
-     "code": "001212",
-     "name": "中旗新材",
-     "price": 32.68,
-     "pct": 10.0,
-     "lbc": 3,
-     "hybk": "装修建材",
-     "industry": "装修建材",
+     "code": "600877",
+     "name": "电科芯片",
+     "price": 12.45,
+     "pct": 9.98,
+     "lbc": 2,
+     "hybk": "半导体",
+     "industry": "半导体",
      "plates": [],
      "reason": "",
-     "fund": 104306618.0,
-     "amount": 531150976.0,
-     "hs": 9.81,
-     "fbt": "10:19:18",
-     "lbt": "10:19:18",
+     "fund": 111006690.0,
+     "amount": 805649472.0,
+     "hs": 5.67,
+     "fbt": "09:51:14",
+     "lbt": "09:51:14",
      "zbc": 0,
-     "stat": "6天4板",
-     "ltsz": 5902872353.32
+     "stat": "2天2板",
+     "ltsz": 14741540675.4,
+     "catalyst": {
+      "title": "【迈为股份成立空间科技公司，含半导体器件业务】企查查APP显示，近日，苏州迈宇空间科技有限公司成立，经营范围包含：光电子器件制造；光电子器件销售；半导体器件专用设备制造；半导体器件专用设备销售等。企查查股权穿透显示，该公司由迈为股份全资持股",
+      "time": "2026-12-16 13:50:17",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1215712.d.html"
+     }
     }
    ],
-   "catalyst": null
+   "catalyst": {
+    "title": "【迈为股份成立空间科技公司，含半导体器件业务】企查查APP显示，近日，苏州迈宇空间科技有限公司成立，经营范围包含：光电子器件制造；光电子器件销售；半导体器件专用设备制造；半导体器件专用设备销售等。企查查股权穿透显示，该公司由迈为股份全资持股",
+    "time": "2026-12-16 13:50:17",
+    "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1215712.d.html"
+   }
   },
   {
    "name": "汽车零部",
    "plate_reason": "",
    "count": 1,
    "max_board": 2,
-   "total_seal": 69389702.0,
-   "total_amount": 508183328.0,
+   "total_seal": 60595650.0,
+   "total_amount": 515899600.0,
    "leader": "铁流股份",
    "stocks": [
     {
@@ -560,9 +517,9 @@
      "industry": "汽车零部",
      "plates": [],
      "reason": "",
-     "fund": 69389702.0,
-     "amount": 508183328.0,
-     "hs": 9.07,
+     "fund": 60595650.0,
+     "amount": 515899600.0,
+     "hs": 9.21,
      "fbt": "10:44:18",
      "lbt": "10:47:06",
      "zbc": 1,
@@ -573,43 +530,12 @@
    "catalyst": null
   },
   {
-   "name": "造纸",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 1,
-   "total_seal": 775143950.0,
-   "total_amount": 851901440.0,
-   "leader": "青山纸业",
-   "stocks": [
-    {
-     "code": "600103",
-     "name": "青山纸业",
-     "price": 3.5,
-     "pct": 10.06,
-     "lbc": 1,
-     "hybk": "造纸",
-     "industry": "造纸",
-     "plates": [],
-     "reason": "",
-     "fund": 775143950.0,
-     "amount": 851901440.0,
-     "hs": 11.47,
-     "fbt": "11:01:47",
-     "lbt": "11:01:47",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 7743151664.5
-    }
-   ],
-   "catalyst": null
-  },
-  {
    "name": "消费电子",
    "plate_reason": "",
    "count": 1,
    "max_board": 1,
-   "total_seal": 454771800.0,
-   "total_amount": 288851776.0,
+   "total_seal": 371439264.0,
+   "total_amount": 298576048.0,
    "leader": "国光电器",
    "stocks": [
     {
@@ -622,9 +548,9 @@
      "industry": "消费电子",
      "plates": [],
      "reason": "",
-     "fund": 454771800.0,
-     "amount": 288851776.0,
-     "hs": 4.62,
+     "fund": 371439264.0,
+     "amount": 298576048.0,
+     "hs": 4.77,
      "fbt": "09:30:00",
      "lbt": "09:30:00",
      "zbc": 0,
@@ -633,6 +559,46 @@
     }
    ],
    "catalyst": null
+  },
+  {
+   "name": "专用设备",
+   "plate_reason": "",
+   "count": 1,
+   "max_board": 1,
+   "total_seal": 288945278.0,
+   "total_amount": 944519504.0,
+   "leader": "天奇股份",
+   "stocks": [
+    {
+     "code": "002009",
+     "name": "天奇股份",
+     "price": 17.42,
+     "pct": 9.97,
+     "lbc": 1,
+     "hybk": "专用设备",
+     "industry": "专用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 288945278.0,
+     "amount": 944519504.0,
+     "hs": 16.14,
+     "fbt": "13:02:18",
+     "lbt": "13:34:42",
+     "zbc": 1,
+     "stat": "",
+     "ltsz": 6170709576.9800005,
+     "catalyst": {
+      "title": "【迈为股份成立空间科技公司，含半导体器件业务】企查查APP显示，近日，苏州迈宇空间科技有限公司成立，经营范围包含：光电子器件制造；光电子器件销售；半导体器件专用设备制造；半导体器件专用设备销售等。企查查股权穿透显示，该公司由迈为股份全资持股",
+      "time": "2026-12-16 13:50:17",
+      "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1215712.d.html"
+     }
+    }
+   ],
+   "catalyst": {
+    "title": "【迈为股份成立空间科技公司，含半导体器件业务】企查查APP显示，近日，苏州迈宇空间科技有限公司成立，经营范围包含：光电子器件制造；光电子器件销售；半导体器件专用设备制造；半导体器件专用设备销售等。企查查股权穿透显示，该公司由迈为股份全资持股",
+    "time": "2026-12-16 13:50:17",
+    "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1215712.d.html"
+   }
   }
  ],
  "top_inflow": [],
@@ -716,161 +682,97 @@
  ],
  "themes": [
   {
-   "code": "gn_gtk",
-   "name": "钙钛矿",
-   "pct": 2.83,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 38,
-   "amount": 8585260472.0,
-   "lead_code": "600438",
-   "lead_name": "通威股份",
-   "lead_pct": 6.92,
-   "hot": 56,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600438",
-     "name": "通威股份",
-     "pct": 6.92
-    },
-    {
-     "code": "688025",
-     "name": "杰普特",
-     "pct": 6.4
-    },
-    {
-     "code": "301325",
-     "name": "曼恩斯特",
-     "pct": 4.35
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_HITdc",
-   "name": "HIT电池",
-   "pct": 2.76,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 31,
-   "amount": 6099995673.0,
-   "lead_code": "600438",
-   "lead_name": "通威股份",
-   "lead_pct": 6.92,
-   "hot": 54,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600438",
-     "name": "通威股份",
-     "pct": 6.92
-    },
-    {
-     "code": "300757",
-     "name": "罗博特科",
-     "pct": 4.62
-    },
-    {
-     "code": "300751",
-     "name": "迈为股份",
-     "pct": 4.23
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_TOPCon",
-   "name": "TOPCon",
-   "pct": 2.46,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 35,
-   "amount": 8865419047.0,
-   "lead_code": "600438",
-   "lead_name": "通威股份",
-   "lead_pct": 6.92,
-   "hot": 53,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600438",
-     "name": "通威股份",
-     "pct": 6.92
-    },
-    {
-     "code": "688559",
-     "name": "海目星",
-     "pct": 5.07
-    },
-    {
-     "code": "300757",
-     "name": "罗博特科",
-     "pct": 4.62
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_hwhs",
-   "name": "华为海思",
-   "pct": 2.31,
-   "delta": null,
-   "prev_pct": null,
-   "stock_count": 36,
-   "amount": 20870722784.0,
-   "lead_code": "301312",
-   "lead_name": "智立方",
-   "lead_pct": 6.31,
-   "hot": 56,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "301312",
-     "name": "智立方",
-     "pct": 6.31
-    },
-    {
-     "code": "688037",
-     "name": "芯源微",
-     "pct": 5.38
-    },
-    {
-     "code": "301316",
-     "name": "慧博云通",
-     "pct": 4.89
-    }
-   ],
-   "news": null
-  },
-  {
    "code": "gn_CROgn",
    "name": "CRO概念",
-   "pct": 2.21,
+   "pct": 2.43,
    "delta": null,
    "prev_pct": null,
    "stock_count": 19,
-   "amount": 6080000608.0,
+   "amount": 8450362407.0,
    "lead_code": "300759",
    "lead_name": "康龙化成",
-   "lead_pct": 4.21,
-   "hot": 50,
+   "lead_pct": 5.12,
+   "hot": 53,
    "limit_up": 0,
    "stocks": [
     {
      "code": "300759",
      "name": "康龙化成",
-     "pct": 4.21
+     "pct": 5.02
     },
     {
      "code": "300363",
      "name": "博腾股份",
-     "pct": 4.12
+     "pct": 4.72
     },
     {
-     "code": "002821",
-     "name": "凯莱英",
-     "pct": 3.84
+     "code": "688131",
+     "name": "皓元医药",
+     "pct": 4.05
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_gtk",
+   "name": "钙钛矿",
+   "pct": 2.33,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 37,
+   "amount": 11016971470.0,
+   "lead_code": "688025",
+   "lead_name": "杰普特",
+   "lead_pct": 7.59,
+   "hot": 53,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "688025",
+     "name": "杰普特",
+     "pct": 7.41
+    },
+    {
+     "code": "600438",
+     "name": "通威股份",
+     "pct": 4.7
+    },
+    {
+     "code": "300585",
+     "name": "奥联电子",
+     "pct": 2.77
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_CXOgn",
+   "name": "CXO概念",
+   "pct": 2.19,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 24,
+   "amount": 8909213975.0,
+   "lead_code": "300759",
+   "lead_name": "康龙化成",
+   "lead_pct": 5.12,
+   "hot": 51,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "300759",
+     "name": "康龙化成",
+     "pct": 5.02
+    },
+    {
+     "code": "300363",
+     "name": "博腾股份",
+     "pct": 4.72
+    },
+    {
+     "code": "688131",
+     "name": "皓元医药",
+     "pct": 4.05
     }
    ],
    "news": null
@@ -878,11 +780,11 @@
   {
    "code": "gn_wxej",
    "name": "无线耳机",
-   "pct": 2.14,
+   "pct": 1.92,
    "delta": null,
    "prev_pct": null,
    "stock_count": 40,
-   "amount": 21369682939.0,
+   "amount": 27888576298.0,
    "lead_code": "002045",
    "lead_name": "国光电器",
    "lead_pct": 9.98,
@@ -895,142 +797,206 @@
      "pct": 9.98
     },
     {
-     "code": "603595",
-     "name": "东尼电子",
-     "pct": 6.51
+     "code": "603501",
+     "name": "豪威集团",
+     "pct": 7.72
     },
     {
-     "code": "002655",
-     "name": "共达电声",
-     "pct": 5.51
+     "code": "603595",
+     "name": "东尼电子",
+     "pct": 5.3
     }
    ],
    "news": null
   },
   {
-   "code": "gn_CXOgn",
-   "name": "CXO概念",
-   "pct": 2.03,
+   "code": "gn_qcdz",
+   "name": "汽车电子",
+   "pct": 1.88,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 24,
-   "amount": 6417486164.0,
-   "lead_code": "300759",
-   "lead_name": "康龙化成",
-   "lead_pct": 4.21,
-   "hot": 49,
+   "stock_count": 31,
+   "amount": 18191714981.0,
+   "lead_code": "601689",
+   "lead_name": "拓普集团",
+   "lead_pct": 7.71,
+   "hot": 52,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "300759",
-     "name": "康龙化成",
-     "pct": 4.21
+     "code": "601689",
+     "name": "拓普集团",
+     "pct": 7.52
     },
     {
-     "code": "300363",
-     "name": "博腾股份",
-     "pct": 4.12
+     "code": "000823",
+     "name": "超声电子",
+     "pct": 7.44
     },
     {
-     "code": "002821",
-     "name": "凯莱英",
-     "pct": 3.84
+     "code": "002048",
+     "name": "宁波华翔",
+     "pct": 5.86
     }
    ],
    "news": null
   },
   {
-   "code": "gn_cmp",
-   "name": "触摸屏",
-   "pct": 1.97,
+   "code": "gn_HITdc",
+   "name": "HIT电池",
+   "pct": 1.68,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 33,
-   "amount": 13934870481.0,
-   "lead_code": "000823",
-   "lead_name": "超声电子",
-   "lead_pct": 9.99,
-   "hot": 68,
+   "stock_count": 29,
+   "amount": 7511152299.0,
+   "lead_code": "600438",
+   "lead_name": "通威股份",
+   "lead_pct": 4.62,
+   "hot": 47,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "600438",
+     "name": "通威股份",
+     "pct": 4.7
+    },
+    {
+     "code": "600546",
+     "name": "山煤国际",
+     "pct": 3.81
+    },
+    {
+     "code": "300757",
+     "name": "罗博特科",
+     "pct": 3.75
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_bdgn",
+   "name": "百度概念",
+   "pct": 1.65,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 18,
+   "amount": 4927252479.0,
+   "lead_code": "601777",
+   "lead_name": "千里科技",
+   "lead_pct": 10.06,
+   "hot": 61,
    "limit_up": 2,
    "stocks": [
     {
-     "code": "000823",
-     "name": "超声电子",
-     "pct": 9.99
+     "code": "601777",
+     "name": "千里科技",
+     "pct": 10.06
     },
     {
-     "code": "002045",
-     "name": "国光电器",
-     "pct": 9.98
+     "code": "603399",
+     "name": "永杉锂业",
+     "pct": 10.04
     },
     {
-     "code": "600171",
-     "name": "上海贝岭",
-     "pct": 5.83
+     "code": "002920",
+     "name": "德赛西威",
+     "pct": 3.68
     }
    ],
    "news": null
   },
   {
-   "code": "gn_zncd",
-   "name": "智能穿戴",
-   "pct": 1.93,
+   "code": "gn_TOPCon",
+   "name": "TOPCon",
+   "pct": 1.55,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 21,
-   "amount": 11818696076.0,
-   "lead_code": "002579",
-   "lead_name": "中京电子",
-   "lead_pct": 9.34,
-   "hot": 51,
+   "stock_count": 34,
+   "amount": 10894914370.0,
+   "lead_code": "600438",
+   "lead_name": "通威股份",
+   "lead_pct": 4.62,
+   "hot": 48,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "002579",
-     "name": "中京电子",
-     "pct": 9.34
+     "code": "600438",
+     "name": "通威股份",
+     "pct": 4.7
     },
     {
-     "code": "002655",
-     "name": "共达电声",
-     "pct": 5.51
+     "code": "300757",
+     "name": "罗博特科",
+     "pct": 3.75
     },
     {
-     "code": "002241",
-     "name": "歌尔股份",
-     "pct": 3.63
+     "code": "688559",
+     "name": "海目星",
+     "pct": 3.31
     }
    ],
    "news": null
   },
   {
-   "code": "gn_pggn",
-   "name": "苹果概念",
-   "pct": 1.85,
+   "code": "gn_xxaq",
+   "name": "信息安全",
+   "pct": 1.41,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 36,
-   "amount": 19432652521.0,
-   "lead_code": "000823",
-   "lead_name": "超声电子",
-   "lead_pct": 9.99,
-   "hot": 60,
-   "limit_up": 1,
+   "stock_count": 15,
+   "amount": 8181987698.0,
+   "lead_code": "300010",
+   "lead_name": "ST豆神",
+   "lead_pct": 5.86,
+   "hot": 46,
+   "limit_up": 0,
    "stocks": [
     {
-     "code": "000823",
-     "name": "超声电子",
-     "pct": 9.99
+     "code": "300010",
+     "name": "ST豆神",
+     "pct": 5.56
     },
     {
-     "code": "002182",
-     "name": "宝武镁业",
-     "pct": 6.8
+     "code": "300017",
+     "name": "网宿科技",
+     "pct": 4.05
     },
     {
-     "code": "002655",
-     "name": "共达电声",
-     "pct": 5.51
+     "code": "300369",
+     "name": "绿盟科技",
+     "pct": 3.08
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_hhsj",
+   "name": "黄河三角",
+   "pct": 1.3,
+   "delta": null,
+   "prev_pct": null,
+   "stock_count": 96,
+   "amount": 33191918491.0,
+   "lead_code": "300308",
+   "lead_name": "中际旭创",
+   "lead_pct": 5.3,
+   "hot": 50,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "300308",
+     "name": "中际旭创",
+     "pct": 5.22
+    },
+    {
+     "code": "002086",
+     "name": "东方海洋",
+     "pct": 4.49
+    },
+    {
+     "code": "300224",
+     "name": "正海磁材",
+     "pct": 4.48
     }
    ],
    "news": null
@@ -1045,5 +1011,5 @@
   "2026-12-16"
  ],
  "note": null,
- "generated_at": "2026-12-16 04:49:00"
+ "generated_at": "2026-12-16 05:53:35"
 }
