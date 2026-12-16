@@ -785,7 +785,7 @@
    "pct": 2.46,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 34,
+   "stock_count": 35,
    "amount": 8865419047.0,
    "lead_code": "600438",
    "lead_name": "通威股份",
@@ -1045,5 +1045,5 @@
   "2026-12-16"
  ],
  "note": null,
- "generated_at": "2026-12-16 03:59:01"
+ "generated_at": "2026-12-16 04:31:49"
 }
