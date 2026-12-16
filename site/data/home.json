@@ -977,7 +977,7 @@
    "pct": 1.93,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 19,
+   "stock_count": 21,
    "amount": 11818696076.0,
    "lead_code": "002579",
    "lead_name": "中京电子",
@@ -1045,5 +1045,5 @@
   "2026-12-16"
  ],
  "note": null,
- "generated_at": "2026-12-16 04:31:49"
+ "generated_at": "2026-12-16 04:49:00"
 }
