@@ -721,7 +721,7 @@
    "pct": 2.83,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 37,
+   "stock_count": 38,
    "amount": 8585260472.0,
    "lead_code": "600438",
    "lead_name": "通威股份",
@@ -753,7 +753,7 @@
    "pct": 2.76,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 29,
+   "stock_count": 31,
    "amount": 6099995673.0,
    "lead_code": "600438",
    "lead_name": "通威股份",
@@ -785,7 +785,7 @@
    "pct": 2.46,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 35,
+   "stock_count": 34,
    "amount": 8865419047.0,
    "lead_code": "600438",
    "lead_name": "通威股份",
@@ -881,7 +881,7 @@
    "pct": 2.14,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 39,
+   "stock_count": 40,
    "amount": 21369682939.0,
    "lead_code": "002045",
    "lead_name": "国光电器",
@@ -977,7 +977,7 @@
    "pct": 1.93,
    "delta": null,
    "prev_pct": null,
-   "stock_count": 21,
+   "stock_count": 19,
    "amount": 11818696076.0,
    "lead_code": "002579",
    "lead_name": "中京电子",
@@ -1045,5 +1045,5 @@
   "2026-12-16"
  ],
  "note": null,
- "generated_at": "2026-12-16 03:46:05"
+ "generated_at": "2026-12-16 03:59:01"
 }
