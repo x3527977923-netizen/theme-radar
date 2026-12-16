@@ -19,8 +19,8 @@
   "lianban_count": 5,
   "total_seal": 2446694896.0,
   "zt_amount": 24164760043.0,
-  "prev_zt_avg_pct": 0.44,
-  "overall_promote_rate": 12.5
+  "prev_zt_avg_pct": 0.89,
+  "overall_promote_rate": 13.9
  },
  "top_ladders": [
   {
@@ -109,12 +109,7 @@
      "lbt": "09:51:14",
      "zbc": 0,
      "stat": "2天2板",
-     "ltsz": 14741540675.4,
-     "catalyst": {
-      "title": "【费城半导体指数日内涨6%】费城半导体指数日内涨6.04%，现报9374.19点。英伟达涨3.28%，博通涨3.83%，美光涨7.81%，英特尔涨4.18%，AMD涨10.18%，高通涨6.95%，台积电涨4.85%，阿斯麦涨4.86%。",
-      "time": "2026-12-17 02:51:12",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1749434.d.html"
-     }
+     "ltsz": 14741540675.4
     },
     {
      "code": "603926",
@@ -534,19 +529,10 @@
      "lbt": "09:51:14",
      "zbc": 0,
      "stat": "2天2板",
-     "ltsz": 14741540675.4,
-     "catalyst": {
-      "title": "【费城半导体指数日内涨6%】费城半导体指数日内涨6.04%，现报9374.19点。英伟达涨3.28%，博通涨3.83%，美光涨7.81%，英特尔涨4.18%，AMD涨10.18%，高通涨6.95%，台积电涨4.85%，阿斯麦涨4.86%。",
-      "time": "2026-12-17 02:51:12",
-      "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1749434.d.html"
-     }
+     "ltsz": 14741540675.4
     }
    ],
-   "catalyst": {
-    "title": "【费城半导体指数日内涨6%】费城半导体指数日内涨6.04%，现报9374.19点。英伟达涨3.28%，博通涨3.83%，美光涨7.81%，英特尔涨4.18%，AMD涨10.18%，高通涨6.95%，台积电涨4.85%，阿斯麦涨4.86%。",
-    "time": "2026-12-17 02:51:12",
-    "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhmz1749434.d.html"
-   }
+   "catalyst": null
   },
   {
    "name": "消费电子",
@@ -617,8 +603,8 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "136.63",
-   "pct": 6.41,
+   "price": "136.34",
+   "pct": 6.18,
    "a_themes": [
     {
      "code": "gn_hwhs",
@@ -630,24 +616,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "122.33",
-   "pct": 2.6,
+   "price": "122.30",
+   "pct": 2.58,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "156.69",
-   "pct": 3.09,
+   "price": "156.41",
+   "pct": 2.9,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "368.91",
-   "pct": 0.75,
+   "price": "366.82",
+   "pct": 0.17,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -663,8 +649,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "327.73",
-   "pct": 0.02,
+   "price": "326.93",
+   "pct": -0.23,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -676,8 +662,8 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.71",
-   "pct": -0.12,
+   "price": "21.66",
+   "pct": -0.32,
    "a_themes": [
     {
      "code": "gn_dsgn",
@@ -1021,5 +1007,5 @@
   "2026-12-16"
  ],
  "note": null,
- "generated_at": "2026-12-16 19:10:50"
+ "generated_at": "2026-12-16 19:37:49"
 }
