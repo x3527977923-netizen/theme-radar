@@ -876,8 +876,8 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "136.84",
-   "pct": 6.57,
+   "price": "143.67",
+   "pct": 4.99,
    "a_themes": [
     {
      "code": "gn_hwhs",
@@ -889,24 +889,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "123.28",
-   "pct": 3.41,
+   "price": "133.29",
+   "pct": 8.12,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "156.54",
-   "pct": 2.99,
+   "price": "161.49",
+   "pct": 3.16,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "363.56",
-   "pct": -0.72,
+   "price": "372.81",
+   "pct": 2.54,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -922,8 +922,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "326.57",
-   "pct": -0.34,
+   "price": "325.30",
+   "pct": -0.39,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -935,8 +935,8 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.65",
-   "pct": -0.37,
+   "price": "21.74",
+   "pct": 0.43,
    "a_themes": [
     {
      "code": "gn_dsgn",
@@ -1280,5 +1280,5 @@
   "2026-12-17"
  ],
  "note": null,
- "generated_at": "2026-12-17 14:17:27"
+ "generated_at": "2026-12-17 14:37:37"
 }
