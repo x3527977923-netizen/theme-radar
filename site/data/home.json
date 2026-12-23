@@ -5,9 +5,9 @@
  "market_trade_date": "2026-12-23",
  "is_latest": true,
  "stats": {
-  "total": 158,
+  "total": 519,
   "up": 4,
-  "down": 154,
+  "down": 515,
   "flat": 0
  },
  "emotion": {
@@ -19,8 +19,8 @@
   "lianban_count": 5,
   "total_seal": 2711663213.0,
   "zt_amount": 24466640114.0,
-  "prev_zt_avg_pct": 1.66,
-  "overall_promote_rate": 16.7
+  "prev_zt_avg_pct": 1.48,
+  "overall_promote_rate": 15.6
  },
  "top_ladders": [
   {
@@ -607,7 +607,15 @@
    "pct": -0.58,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK1121",
+     "name": "第四代半导体"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -616,32 +624,62 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "135.77",
-   "pct": 0.62,
-   "a_themes": []
+   "price": "135.64",
+   "pct": 0.52,
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "164.68",
-   "pct": -0.04,
-   "a_themes": []
+   "price": "164.55",
+   "pct": -0.12,
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "390.13",
-   "pct": -0.52,
+   "price": "391.24",
+   "pct": -0.23,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -649,12 +687,20 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "341.53",
-   "pct": 0.0,
+   "price": "341.11",
+   "pct": -0.13,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -662,453 +708,289 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "22.22",
-   "pct": 0.05,
+   "price": "22.21",
+   "pct": 0.0,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_scp1",
-   "name": "水产品",
-   "pct": 2.2,
-   "delta": 2.32,
-   "prev_pct": -0.12,
-   "stock_count": 9,
-   "amount": 5818218480.0,
+   "code": "BK1784",
+   "name": "中韩自贸区",
+   "pct": 1.1,
+   "delta": -0.14,
+   "prev_pct": 1.24,
+   "stock_count": 11,
+   "amount": 3810755566.0,
    "lead_code": "600467",
    "lead_name": "好当家",
    "lead_pct": 10.1,
-   "hot": 74,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "600467",
-     "name": "好当家",
-     "pct": 10.1
-    },
-    {
-     "code": "002086",
-     "name": "东方海洋",
-     "pct": 10.02
-    },
-    {
-     "code": "002696",
-     "name": "百洋股份",
-     "pct": 10.01
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_sygg",
-   "name": "水域改革",
-   "pct": 2.08,
-   "delta": 2.52,
-   "prev_pct": -0.44,
-   "stock_count": 10,
-   "amount": 5881564027.0,
-   "lead_code": "600467",
-   "lead_name": "好当家",
-   "lead_pct": 10.1,
-   "hot": 73,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "600467",
-     "name": "好当家",
-     "pct": 10.1
-    },
-    {
-     "code": "002086",
-     "name": "东方海洋",
-     "pct": 10.02
-    },
-    {
-     "code": "002696",
-     "name": "百洋股份",
-     "pct": 10.01
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "pct": 0.2,
-   "delta": -1.49,
-   "prev_pct": 1.69,
-   "stock_count": 16,
-   "amount": 9751922684.0,
-   "lead_code": "600612",
-   "lead_name": "老凤祥",
-   "lead_pct": 0.66,
-   "hot": 38,
+   "hot": 40,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600612",
-     "name": "老凤祥",
-     "pct": 0.66
-    },
-    {
-     "code": "000987",
-     "name": "越秀资本",
-     "pct": 0.46
-    },
-    {
-     "code": "600519",
-     "name": "贵州茅台",
-     "pct": 0.38
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_hssl",
-   "name": "海上丝路",
-   "pct": 0.04,
-   "delta": -0.54,
-   "prev_pct": 0.58,
-   "stock_count": 21,
-   "amount": 3352223194.0,
-   "lead_code": "601018",
-   "lead_name": "宁波港",
-   "lead_pct": 4.01,
-   "hot": 33,
+   "code": "BK0872",
+   "name": "青蒿素",
+   "pct": 0.92,
+   "delta": -0.61,
+   "prev_pct": 1.53,
+   "stock_count": 11,
+   "amount": 2394270259.0,
+   "lead_code": "603880",
+   "lead_name": "南卫股份",
+   "lead_pct": 9.99,
+   "hot": 37,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "601018",
-     "name": "宁波港",
-     "pct": 4.01
-    },
-    {
-     "code": "600428",
-     "name": "中远海特",
-     "pct": 2.91
-    },
-    {
-     "code": "600717",
-     "name": "天津港",
-     "pct": 1.09
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "pct": -0.04,
-   "delta": -1.91,
-   "prev_pct": 1.87,
-   "stock_count": 38,
-   "amount": 19150699290.0,
-   "lead_code": "000888",
-   "lead_name": "峨眉山Ａ",
-   "lead_pct": 5.5,
-   "hot": 39,
+   "code": "BK1640",
+   "name": "价值股",
+   "pct": 0.4,
+   "delta": -0.48,
+   "prev_pct": 0.88,
+   "stock_count": 97,
+   "amount": 29608849673.0,
+   "lead_code": "600583",
+   "lead_name": "海油工程",
+   "lead_pct": 4.23,
+   "hot": 44,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "000888",
-     "name": "峨眉山Ａ",
-     "pct": 5.5
-    },
-    {
-     "code": "000721",
-     "name": "西安饮食",
-     "pct": 4.21
-    },
-    {
-     "code": "600381",
-     "name": "青海春天",
-     "pct": 2.64
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_rhmy",
-   "name": "日韩贸易",
-   "pct": -0.15,
-   "delta": 0.1,
-   "prev_pct": -0.25,
-   "stock_count": 21,
-   "amount": 2541174734.0,
-   "lead_code": "600735",
-   "lead_name": "ST新华锦",
-   "lead_pct": 7.14,
-   "hot": 30,
+   "code": "BK1666",
+   "name": "大盘价值",
+   "pct": 0.25,
+   "delta": -0.57,
+   "prev_pct": 0.82,
+   "stock_count": 70,
+   "amount": 59016082267.0,
+   "lead_code": "000425",
+   "lead_name": "徐工机械",
+   "lead_pct": 3.13,
+   "hot": 45,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600735",
-     "name": "ST新华锦",
-     "pct": 7.14
-    },
-    {
-     "code": "600060",
-     "name": "海信视像",
-     "pct": 3.2
-    },
-    {
-     "code": "601000",
-     "name": "唐山港",
-     "pct": 1.93
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_dsgn",
-   "name": "电商概念",
-   "pct": -0.24,
-   "delta": 1.13,
-   "prev_pct": -1.37,
-   "stock_count": 16,
-   "amount": 7704920404.0,
-   "lead_code": "002017",
-   "lead_name": "东信和平",
-   "lead_pct": 10.03,
+   "code": "BK0967",
+   "name": "水产概念",
+   "pct": -0.02,
+   "delta": -2.46,
+   "prev_pct": 2.44,
+   "stock_count": 17,
+   "amount": 7508176739.0,
+   "lead_code": "002086",
+   "lead_name": "东方海洋",
+   "lead_pct": 10.02,
+   "hot": 35,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1714",
+   "name": "金融地产风格",
+   "pct": -0.02,
+   "delta": -0.71,
+   "prev_pct": 0.69,
+   "stock_count": 99,
+   "amount": 55599649782.0,
+   "lead_code": "601319",
+   "lead_name": "中国人保",
+   "lead_pct": 2.84,
+   "hot": 43,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1017",
+   "name": "资源开采概念",
+   "pct": -0.18,
+   "delta": -1.57,
+   "prev_pct": 1.39,
+   "stock_count": 30,
+   "amount": 16058731174.0,
+   "lead_code": "300157",
+   "lead_name": "新锦动力",
+   "lead_pct": 8.06,
+   "hot": 37,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1662",
+   "name": "权重股",
+   "pct": -0.22,
+   "delta": -1.4,
+   "prev_pct": 1.18,
+   "stock_count": 50,
+   "amount": 155887401178.0,
+   "lead_code": "601319",
+   "lead_name": "中国人保",
+   "lead_pct": 2.84,
    "hot": 42,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "002017",
-     "name": "东信和平",
-     "pct": 10.03
-    },
-    {
-     "code": "600415",
-     "name": "小商品城",
-     "pct": 1.33
-    },
-    {
-     "code": "300295",
-     "name": "*ST三六",
-     "pct": 1.22
-    }
-   ],
+   "limit_up": 0,
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_dsn",
-   "name": "迪士尼",
+   "code": "BK1139",
+   "name": "中特估",
+   "pct": -0.24,
+   "delta": -0.74,
+   "prev_pct": 0.5,
+   "stock_count": 78,
+   "amount": 56055882636.0,
+   "lead_code": "002368",
+   "lead_name": "太极股份",
+   "lead_pct": 7.56,
+   "hot": 42,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1121",
+   "name": "第四代半导体",
    "pct": -0.31,
-   "delta": 0.06,
-   "prev_pct": -0.37,
-   "stock_count": 27,
-   "amount": 4811140287.0,
-   "lead_code": "600818",
-   "lead_name": "ST中路",
-   "lead_pct": 3.9,
-   "hot": 31,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600818",
-     "name": "ST中路",
-     "pct": 3.9
-    },
-    {
-     "code": "600895",
-     "name": "张江高科",
-     "pct": 2.53
-    },
-    {
-     "code": "600662",
-     "name": "外服控股",
-     "pct": 0.92
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_cxgg",
-   "name": "朝鲜改革",
-   "pct": -0.34,
-   "delta": -0.25,
-   "prev_pct": -0.09,
-   "stock_count": 45,
-   "amount": 5098114120.0,
-   "lead_code": "002338",
-   "lead_name": "奥普光电",
-   "lead_pct": 9.8,
-   "hot": 31,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002338",
-     "name": "奥普光电",
-     "pct": 9.8
-    },
-    {
-     "code": "600247",
-     "name": "*ST成城",
-     "pct": 0.0
-    },
-    {
-     "code": "600317",
-     "name": "营口港",
-     "pct": 0.0
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_zr",
-   "name": "猪肉",
-   "pct": -0.43,
-   "delta": -0.25,
-   "prev_pct": -0.18,
-   "stock_count": 21,
-   "amount": 3643782517.0,
-   "lead_code": "600073",
-   "lead_name": "光明肉业",
-   "lead_pct": 3.56,
+   "delta": -3.11,
+   "prev_pct": 2.8,
+   "stock_count": 5,
+   "amount": 3334495339.0,
+   "lead_code": "300346",
+   "lead_name": "南大光电",
+   "lead_pct": 4.28,
    "hot": 30,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600073",
-     "name": "光明肉业",
-     "pct": 3.56
-    },
-    {
-     "code": "300498",
-     "name": "温氏股份",
-     "pct": 1.52
-    },
-    {
-     "code": "002714",
-     "name": "牧原股份",
-     "pct": 0.71
-    }
-   ],
+   "stocks": [],
    "news": null
   }
  ],
  "sustained": [
   {
-   "code": "gn_hssl",
-   "name": "海上丝路",
+   "code": "BK1784",
+   "name": "中韩自贸区",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.1,
+   "series": [
+    1.5,
+    1.68,
+    1.57,
+    1.24,
+    1.1
+   ]
+  },
+  {
+   "code": "BK0872",
+   "name": "青蒿素",
+   "up_days": 5,
+   "window": 5,
+   "latest": 0.92,
+   "series": [
+    1.36,
+    1.2,
+    1.62,
+    1.53,
+    0.92
+   ]
+  },
+  {
+   "code": "BK1640",
+   "name": "价值股",
+   "up_days": 5,
+   "window": 5,
+   "latest": 0.4,
+   "series": [
+    1.32,
+    1.11,
+    0.64,
+    0.88,
+    0.4
+   ]
+  },
+  {
+   "code": "BK1666",
+   "name": "大盘价值",
+   "up_days": 5,
+   "window": 5,
+   "latest": 0.25,
+   "series": [
+    0.61,
+    0.54,
+    0.62,
+    0.82,
+    0.25
+   ]
+  },
+  {
+   "code": "BK0967",
+   "name": "水产概念",
    "up_days": 4,
    "window": 5,
-   "latest": 0.04,
+   "latest": -0.02,
    "series": [
-    -1.69,
-    0.21,
-    0.17,
-    0.58,
-    0.04
+    1.86,
+    2.38,
+    2.72,
+    2.44,
+    -0.02
    ]
   },
   {
-   "code": "gn_sygg",
-   "name": "水域改革",
-   "up_days": 3,
+   "code": "BK1714",
+   "name": "金融地产风格",
+   "up_days": 4,
    "window": 5,
-   "latest": 2.08,
+   "latest": -0.02,
    "series": [
-    0.03,
-    -0.8,
-    1.01,
-    -0.44,
-    2.08
+    0.44,
+    0.85,
+    0.89,
+    0.69,
+    -0.02
    ]
   },
   {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "up_days": 3,
+   "code": "BK1017",
+   "name": "资源开采概念",
+   "up_days": 4,
    "window": 5,
-   "latest": 0.2,
+   "latest": -0.18,
    "series": [
-    -0.13,
-    1.76,
-    -0.8,
-    1.69,
-    0.2
+    0.87,
+    1.63,
+    0.91,
+    1.39,
+    -0.18
    ]
   },
   {
-   "code": "gn_dsgn",
-   "name": "电商概念",
-   "up_days": 3,
+   "code": "BK1662",
+   "name": "权重股",
+   "up_days": 4,
    "window": 5,
-   "latest": -0.24,
+   "latest": -0.22,
    "series": [
-    0.57,
-    0.35,
-    4.39,
-    -1.37,
-    -0.24
-   ]
-  },
-  {
-   "code": "gn_ztss",
-   "name": "整体上市",
-   "up_days": 3,
-   "window": 5,
-   "latest": -0.79,
-   "series": [
-    0.39,
-    0.26,
-    1.83,
-    -0.58,
-    -0.79
-   ]
-  },
-  {
-   "code": "gn_hljr",
-   "name": "互联金融",
-   "up_days": 3,
-   "window": 5,
-   "latest": -0.94,
-   "series": [
-    0.05,
-    0.55,
-    2.55,
-    -1.88,
-    -0.94
-   ]
-  },
-  {
-   "code": "gn_cgl",
-   "name": "草甘膦",
-   "up_days": 3,
-   "window": 5,
-   "latest": -1.05,
-   "series": [
-    -0.3,
-    0.66,
-    0.29,
-    1.12,
-    -1.05
-   ]
-  },
-  {
-   "code": "gn_dzzf",
-   "name": "电子支付",
-   "up_days": 3,
-   "window": 5,
-   "latest": -1.06,
-   "series": [
-    1.22,
-    0.54,
-    3.93,
-    -3.93,
-    -1.06
+    0.51,
+    0.94,
+    0.82,
+    1.18,
+    -0.22
    ]
   }
  ],
@@ -1120,5 +1002,5 @@
   "2026-12-23"
  ],
  "note": null,
- "generated_at": "2026-12-23 15:49:54"
+ "generated_at": "2026-12-23 16:03:36"
 }
