@@ -19,8 +19,8 @@
   "lianban_count": 7,
   "total_seal": 2098640684.0,
   "zt_amount": 17044089403.0,
-  "prev_zt_avg_pct": -1.43,
-  "overall_promote_rate": 11.3
+  "prev_zt_avg_pct": -1.58,
+  "overall_promote_rate": 10.3
  },
  "top_ladders": [
   {
@@ -953,7 +953,23 @@
    "lead_pct": 7.6,
    "hot": 37,
    "limit_up": 0,
-   "stocks": [],
+   "stocks": [
+    {
+     "code": "688005",
+     "name": "容百科技",
+     "pct": 7.6
+    },
+    {
+     "code": "002580",
+     "name": "圣阳股份",
+     "pct": 5.68
+    },
+    {
+     "code": "002480",
+     "name": "新筑股份",
+     "pct": 4.36
+    }
+   ],
    "news": null
   },
   {
@@ -998,5 +1014,5 @@
   "2026-12-25"
  ],
  "note": null,
- "generated_at": "2026-12-25 14:44:50"
+ "generated_at": "2026-12-25 15:10:39"
 }
