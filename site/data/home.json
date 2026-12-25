@@ -19,8 +19,8 @@
   "lianban_count": 7,
   "total_seal": 2098640684.0,
   "zt_amount": 17044089403.0,
-  "prev_zt_avg_pct": -1.8,
-  "overall_promote_rate": 9.8
+  "prev_zt_avg_pct": -1.43,
+  "overall_promote_rate": 11.3
  },
  "top_ladders": [
   {
@@ -1014,5 +1014,5 @@
   "2026-12-25"
  ],
  "note": null,
- "generated_at": "2026-12-25 15:47:04"
+ "generated_at": "2026-12-25 16:01:40"
 }
