@@ -1,268 +1,399 @@
 {
  "ok": true,
- "data_date": "2026-12-25",
- "prev_date": "2026-12-24",
- "market_trade_date": "2026-12-25",
+ "data_date": "2026-12-28",
+ "prev_date": "2026-12-25",
+ "market_trade_date": "2026-12-28",
  "is_latest": true,
  "stats": {
   "total": 158,
-  "up": 8,
-  "down": 150,
-  "flat": 0
+  "up": 62,
+  "down": 95,
+  "flat": 1
  },
  "emotion": {
-  "zt_count": 24,
-  "zb_count": 15,
-  "dt_count": 66,
-  "zb_rate": 38.5,
-  "max_board": 4,
-  "lianban_count": 7,
-  "total_seal": 2098640684.0,
-  "zt_amount": 17044089403.0,
-  "prev_zt_avg_pct": -1.43,
-  "overall_promote_rate": 11.3
+  "zt_count": 44,
+  "zb_count": 16,
+  "dt_count": 46,
+  "zb_rate": 26.7,
+  "max_board": 3,
+  "lianban_count": 6,
+  "total_seal": 2723509286.0,
+  "zt_amount": 26158277360.0,
+  "prev_zt_avg_pct": 1.89,
+  "overall_promote_rate": 25.0
  },
  "top_ladders": [
   {
-   "board": 4,
-   "label": "4连板",
+   "board": 3,
+   "label": "3连板",
    "count": 1,
    "stocks": [
     {
-     "code": "002101",
-     "name": "广东鸿图",
-     "price": 10.66,
-     "pct": 10.01,
-     "lbc": 4,
-     "hybk": "汽车零部",
-     "industry": "汽车零部",
-     "plates": [],
-     "reason": "",
-     "fund": 219323274.0,
-     "amount": 155753814.0,
-     "hs": 2.21,
-     "fbt": "09:25:00",
-     "lbt": "09:25:00",
-     "zbc": 0,
-     "stat": "4天4板",
-     "ltsz": 7059182041.34
-    }
-   ]
-  },
-  {
-   "board": 3,
-   "label": "3连板",
-   "count": 2,
-   "stocks": [
-    {
-     "code": "002104",
-     "name": "恒宝股份",
-     "price": 13.43,
-     "pct": 9.99,
+     "code": "002212",
+     "name": "天融信",
+     "price": 9.32,
+     "pct": 10.04,
      "lbc": 3,
-     "hybk": "通信设备",
-     "industry": "通信设备",
+     "hybk": "软件开发",
+     "industry": "软件开发",
      "plates": [],
      "reason": "",
-     "fund": 156604544.0,
-     "amount": 2072679248.0,
-     "hs": 25.66,
+     "fund": 236143477.0,
+     "amount": 2405814176.0,
+     "hs": 22.28,
      "fbt": "09:25:00",
-     "lbt": "09:42:33",
-     "zbc": 2,
-     "stat": "5天4板",
-     "ltsz": 8160358705.78
-    },
-    {
-     "code": "603221",
-     "name": "爱丽家居",
-     "price": 18.77,
-     "pct": 10.02,
-     "lbc": 3,
-     "hybk": "家居用品",
-     "industry": "家居用品",
-     "plates": [],
-     "reason": "",
-     "fund": 32591571.0,
-     "amount": 507796016.0,
-     "hs": 11.55,
-     "fbt": "09:35:33",
-     "lbt": "09:57:24",
-     "zbc": 4,
-     "stat": "5天4板",
-     "ltsz": 4547407900.0
+     "lbt": "09:42:21",
+     "zbc": 3,
+     "stat": "9天5板",
+     "ltsz": 10875034385.56
     }
    ]
   },
   {
    "board": 2,
    "label": "2连板",
-   "count": 4,
+   "count": 5,
    "stocks": [
     {
-     "code": "000985",
-     "name": "大庆华科",
-     "price": 18.55,
-     "pct": 10.02,
+     "code": "600120",
+     "name": "浙江东方",
+     "price": 5.25,
+     "pct": 10.06,
      "lbc": 2,
-     "hybk": "炼化及贸",
-     "industry": "炼化及贸",
+     "hybk": "多元金融",
+     "industry": "多元金融",
      "plates": [],
      "reason": "",
-     "fund": 336811459.0,
-     "amount": 261778478.0,
-     "hs": 10.9,
-     "fbt": "09:30:00",
-     "lbt": "09:30:48",
-     "zbc": 1,
-     "stat": "4天3板",
-     "ltsz": 2404812725.0
-    },
-    {
-     "code": "002212",
-     "name": "天融信",
-     "price": 8.47,
-     "pct": 10.0,
-     "lbc": 2,
-     "hybk": "软件开发",
-     "industry": "软件开发",
-     "plates": [],
-     "reason": "",
-     "fund": 265188077.0,
-     "amount": 936637888.0,
-     "hs": 9.48,
-     "fbt": "09:30:15",
-     "lbt": "09:30:15",
-     "zbc": 0,
-     "stat": "8天4板",
-     "ltsz": 9883212580.01
-    },
-    {
-     "code": "600293",
-     "name": "三峡新材",
-     "price": 3.33,
-     "pct": 9.9,
-     "lbc": 2,
-     "hybk": "玻璃玻纤",
-     "industry": "玻璃玻纤",
-     "plates": [],
-     "reason": "",
-     "fund": 47372187.0,
-     "amount": 335216672.0,
-     "hs": 8.79,
-     "fbt": "09:32:02",
-     "lbt": "09:32:02",
+     "fund": 211981754.0,
+     "amount": 497375104.0,
+     "hs": 2.79,
+     "fbt": "09:30:05",
+     "lbt": "09:30:05",
      "zbc": 0,
      "stat": "2天2板",
-     "ltsz": 3863283003.1800003
+     "ltsz": 17930752833.0
     },
     {
-     "code": "600579",
-     "name": "中化装备",
-     "price": 7.29,
-     "pct": 9.95,
+     "code": "002645",
+     "name": "华宏科技",
+     "price": 14.89,
+     "pct": 9.97,
      "lbc": 2,
-     "hybk": "专用设备",
-     "industry": "专用设备",
+     "hybk": "环境治理",
+     "industry": "环境治理",
      "plates": [],
      "reason": "",
-     "fund": 80186355.0,
-     "amount": 250995289.0,
-     "hs": 7.41,
-     "fbt": "14:13:44",
-     "lbt": "14:13:44",
+     "fund": 108373514.0,
+     "amount": 555360816.0,
+     "hs": 5.68,
+     "fbt": "09:33:39",
+     "lbt": "09:33:39",
      "zbc": 0,
      "stat": "2天2板",
-     "ltsz": 3587975134.11
+     "ltsz": 10128378821.43
+    },
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "price": 2.89,
+     "pct": 9.89,
+     "lbc": 2,
+     "hybk": "电力",
+     "industry": "电力",
+     "plates": [],
+     "reason": "",
+     "fund": 63838597.0,
+     "amount": 583470240.0,
+     "hs": 10.99,
+     "fbt": "09:53:27",
+     "lbt": "09:53:27",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 5485649682.31
+    },
+    {
+     "code": "002235",
+     "name": "安妮股份",
+     "price": 7.99,
+     "pct": 10.06,
+     "lbc": 2,
+     "hybk": "造纸",
+     "industry": "造纸",
+     "plates": [],
+     "reason": "",
+     "fund": 34107712.0,
+     "amount": 912462320.0,
+     "hs": 21.97,
+     "fbt": "13:13:57",
+     "lbt": "13:13:57",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 4423090632.9800005
+    },
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "price": 6.94,
+     "pct": 9.98,
+     "lbc": 2,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 36606813.0,
+     "amount": 931463440.0,
+     "hs": 27.27,
+     "fbt": "14:12:42",
+     "lbt": "14:12:42",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 3728344498.0800004
     }
    ]
   }
  ],
  "zt_themes": [
   {
-   "name": "软件开发",
+   "name": "专用设备",
    "plate_reason": "",
    "count": 4,
-   "max_board": 2,
-   "total_seal": 510724825.0,
-   "total_amount": 5161445565.0,
-   "leader": "天融信",
+   "max_board": 1,
+   "total_seal": 236267106.0,
+   "total_amount": 717014811.0,
+   "leader": "远信工业",
    "stocks": [
     {
-     "code": "002212",
-     "name": "天融信",
-     "price": 8.47,
-     "pct": 10.0,
-     "lbc": 2,
-     "hybk": "软件开发",
-     "industry": "软件开发",
+     "code": "301053",
+     "name": "远信工业",
+     "price": 22.13,
+     "pct": 20.01,
+     "lbc": 1,
+     "hybk": "专用设备",
+     "industry": "专用设备",
      "plates": [],
      "reason": "",
-     "fund": 265188077.0,
-     "amount": 936637888.0,
-     "hs": 9.48,
-     "fbt": "09:30:15",
-     "lbt": "09:30:15",
+     "fund": 2995516.0,
+     "amount": 201733015.0,
+     "hs": 7.56,
+     "fbt": "09:35:09",
+     "lbt": "13:22:30",
+     "zbc": 2,
+     "stat": "",
+     "ltsz": 2726939241.72
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "price": 6.28,
+     "pct": 9.98,
+     "lbc": 1,
+     "hybk": "专用设备",
+     "industry": "专用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 126800221.0,
+     "amount": 372339056.0,
+     "hs": 4.72,
+     "fbt": "09:49:18",
+     "lbt": "09:49:18",
      "zbc": 0,
-     "stat": "8天4板",
-     "ltsz": 9883212580.01
+     "stat": "",
+     "ltsz": 8203512491.440001
     },
     {
-     "code": "603138",
-     "name": "海量数据",
-     "price": 14.33,
-     "pct": 9.98,
+     "code": "001332",
+     "name": "锡装股份",
+     "price": 22.22,
+     "pct": 10.0,
      "lbc": 1,
-     "hybk": "软件开发",
-     "industry": "软件开发",
+     "hybk": "专用设备",
+     "industry": "专用设备",
      "plates": [],
      "reason": "",
-     "fund": 78273297.0,
-     "amount": 261936077.0,
-     "hs": 6.3,
-     "fbt": "09:31:07",
-     "lbt": "09:38:37",
-     "zbc": 1,
+     "fund": 34898087.0,
+     "amount": 54186777.0,
+     "hs": 3.66,
+     "fbt": "10:00:12",
+     "lbt": "10:00:12",
+     "zbc": 0,
      "stat": "",
-     "ltsz": 4205263314.3
+     "ltsz": 1517409377.22
     },
     {
-     "code": "002439",
-     "name": "启明星辰",
-     "price": 17.41,
-     "pct": 9.98,
+     "code": "003036",
+     "name": "泰坦股份",
+     "price": 25.21,
+     "pct": 9.99,
      "lbc": 1,
-     "hybk": "软件开发",
-     "industry": "软件开发",
+     "hybk": "专用设备",
+     "industry": "专用设备",
      "plates": [],
      "reason": "",
-     "fund": 61000774.0,
-     "amount": 2304310256.0,
-     "hs": 18.48,
-     "fbt": "09:51:27",
-     "lbt": "13:51:39",
-     "zbc": 6,
+     "fund": 71573282.0,
+     "amount": 88755963.0,
+     "hs": 1.69,
+     "fbt": "10:09:27",
+     "lbt": "10:09:27",
+     "zbc": 0,
      "stat": "",
-     "ltsz": 12684205817.94
-    },
+     "ltsz": 5460638369.24
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "通用设备",
+   "plate_reason": "",
+   "count": 4,
+   "max_board": 1,
+   "total_seal": 205255389.0,
+   "total_amount": 3428763639.0,
+   "leader": "秦川机床",
+   "stocks": [
     {
-     "code": "603232",
-     "name": "格尔软件",
-     "price": 24.62,
+     "code": "000837",
+     "name": "秦川机床",
+     "price": 14.62,
      "pct": 10.01,
      "lbc": 1,
-     "hybk": "软件开发",
-     "industry": "软件开发",
+     "hybk": "通用设备",
+     "industry": "通用设备",
      "plates": [],
      "reason": "",
-     "fund": 106262677.0,
-     "amount": 1658561344.0,
-     "hs": 30.74,
-     "fbt": "14:30:12",
-     "lbt": "14:30:12",
+     "fund": 80974127.0,
+     "amount": 2776974352.0,
+     "hs": 19.13,
+     "fbt": "09:30:12",
+     "lbt": "10:55:57",
+     "zbc": 9,
+     "stat": "3天2板",
+     "ltsz": 14728151259.939999
+    },
+    {
+     "code": "002520",
+     "name": "日发精机",
+     "price": 7.93,
+     "pct": 9.99,
+     "lbc": 1,
+     "hybk": "通用设备",
+     "industry": "通用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 81243103.0,
+     "amount": 390924528.0,
+     "hs": 7.08,
+     "fbt": "09:31:21",
+     "lbt": "09:31:21",
      "zbc": 0,
      "stat": "",
-     "ltsz": 5694605876.900001
+     "ltsz": 5593212746.03
+    },
+    {
+     "code": "002633",
+     "name": "申科股份",
+     "price": 13.05,
+     "pct": 10.03,
+     "lbc": 1,
+     "hybk": "通用设备",
+     "industry": "通用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 9717030.0,
+     "amount": 48999740.0,
+     "hs": 2.61,
+     "fbt": "10:58:36",
+     "lbt": "10:58:36",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 1951811022.15
+    },
+    {
+     "code": "603969",
+     "name": "银龙股份",
+     "price": 5.69,
+     "pct": 10.06,
+     "lbc": 1,
+     "hybk": "通用设备",
+     "industry": "通用设备",
+     "plates": [],
+     "reason": "",
+     "fund": 33321129.0,
+     "amount": 211865019.0,
+     "hs": 4.52,
+     "fbt": "13:18:21",
+     "lbt": "13:18:21",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 4852112222.0
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "通信设备",
+   "plate_reason": "",
+   "count": 3,
+   "max_board": 1,
+   "total_seal": 318160504.0,
+   "total_amount": 3839250336.0,
+   "leader": "通鼎互联",
+   "stocks": [
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "price": 12.31,
+     "pct": 10.01,
+     "lbc": 1,
+     "hybk": "通信设备",
+     "industry": "通信设备",
+     "plates": [],
+     "reason": "",
+     "fund": 141642097.0,
+     "amount": 876019216.0,
+     "hs": 6.24,
+     "fbt": "10:19:24",
+     "lbt": "10:19:24",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 14482330878.76
+    },
+    {
+     "code": "600105",
+     "name": "永鼎股份",
+     "price": 20.67,
+     "pct": 10.01,
+     "lbc": 1,
+     "hybk": "通信设备",
+     "industry": "通信设备",
+     "plates": [],
+     "reason": "",
+     "fund": 115603176.0,
+     "amount": 2525186784.0,
+     "hs": 8.57,
+     "fbt": "10:30:51",
+     "lbt": "13:38:57",
+     "zbc": 6,
+     "stat": "",
+     "ltsz": 30219432557.340004
+    },
+    {
+     "code": "688635",
+     "name": "长进光子",
+     "price": 157.27,
+     "pct": 20.0,
+     "lbc": 1,
+     "hybk": "通信设备",
+     "industry": "通信设备",
+     "plates": [],
+     "reason": "",
+     "fund": 60915231.0,
+     "amount": 438044336.0,
+     "hs": 15.25,
+     "fbt": "10:31:00",
+     "lbt": "11:06:48",
+     "zbc": 1,
+     "stat": "",
+     "ltsz": 2972891637.8900003
     }
    ],
    "catalyst": null
@@ -272,333 +403,347 @@
    "plate_reason": "",
    "count": 3,
    "max_board": 1,
-   "total_seal": 109736310.0,
-   "total_amount": 1665388112.0,
-   "leader": "龙蟠科技",
+   "total_seal": 90347821.0,
+   "total_amount": 693806491.0,
+   "leader": "时代万恒",
    "stocks": [
     {
-     "code": "603906",
-     "name": "龙蟠科技",
-     "price": 14.91,
-     "pct": 10.04,
+     "code": "600241",
+     "name": "时代万恒",
+     "price": 7.33,
+     "pct": 10.06,
      "lbc": 1,
      "hybk": "电池",
      "industry": "电池",
      "plates": [],
      "reason": "",
-     "fund": 66056011.0,
-     "amount": 781408864.0,
-     "hs": 8.21,
-     "fbt": "10:13:06",
-     "lbt": "10:17:18",
-     "zbc": 1,
-     "stat": "",
-     "ltsz": 9782628518.460001
-    },
-    {
-     "code": "300340",
-     "name": "科恒股份",
-     "price": 8.21,
-     "pct": 20.03,
-     "lbc": 1,
-     "hybk": "电池",
-     "industry": "电池",
-     "plates": [],
-     "reason": "",
-     "fund": 17044781.0,
-     "amount": 334659888.0,
-     "hs": 15.66,
-     "fbt": "10:55:06",
-     "lbt": "11:00:06",
+     "fund": 39484144.0,
+     "amount": 107698303.0,
+     "hs": 5.05,
+     "fbt": "09:31:18",
+     "lbt": "09:33:06",
      "zbc": 2,
      "stat": "",
-     "ltsz": 2244993104.96
+     "ltsz": 2157234502.95
     },
     {
-     "code": "600152",
-     "name": "维科技术",
-     "price": 7.07,
-     "pct": 9.95,
+     "code": "000695",
+     "name": "滨海能源",
+     "price": 10.43,
+     "pct": 10.02,
      "lbc": 1,
      "hybk": "电池",
      "industry": "电池",
      "plates": [],
      "reason": "",
-     "fund": 26635518.0,
-     "amount": 549319360.0,
-     "hs": 15.45,
-     "fbt": "11:04:35",
-     "lbt": "11:04:35",
+     "fund": 7062153.0,
+     "amount": 86564124.0,
+     "hs": 3.77,
+     "fbt": "09:31:42",
+     "lbt": "09:31:42",
      "zbc": 0,
      "stat": "",
-     "ltsz": 3740591181.25
+     "ltsz": 2315387657.52
+    },
+    {
+     "code": "603026",
+     "name": "石大胜华",
+     "price": 44.98,
+     "pct": 10.0,
+     "lbc": 1,
+     "hybk": "电池",
+     "industry": "电池",
+     "plates": [],
+     "reason": "",
+     "fund": 43801524.0,
+     "amount": 499544064.0,
+     "hs": 4.82,
+     "fbt": "09:34:53",
+     "lbt": "13:36:17",
+     "zbc": 3,
+     "stat": "",
+     "ltsz": 10466891609.72
     }
    ],
    "catalyst": null
   },
   {
-   "name": "造纸",
+   "name": "电力",
+   "plate_reason": "",
+   "count": 2,
+   "max_board": 2,
+   "total_seal": 116312496.0,
+   "total_amount": 799258877.0,
+   "leader": "梅雁吉祥",
+   "stocks": [
+    {
+     "code": "600868",
+     "name": "梅雁吉祥",
+     "price": 2.89,
+     "pct": 9.89,
+     "lbc": 2,
+     "hybk": "电力",
+     "industry": "电力",
+     "plates": [],
+     "reason": "",
+     "fund": 63838597.0,
+     "amount": 583470240.0,
+     "hs": 10.99,
+     "fbt": "09:53:27",
+     "lbt": "09:53:27",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 5485649682.31
+    },
+    {
+     "code": "605011",
+     "name": "杭州热电",
+     "price": 16.4,
+     "pct": 9.99,
+     "lbc": 1,
+     "hybk": "电力",
+     "industry": "电力",
+     "plates": [],
+     "reason": "",
+     "fund": 52473899.0,
+     "amount": 215788637.0,
+     "hs": 3.4,
+     "fbt": "09:51:06",
+     "lbt": "09:51:06",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 6561639999.999999
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "IT服务Ⅱ",
+   "plate_reason": "",
+   "count": 2,
+   "max_board": 2,
+   "total_seal": 108290773.0,
+   "total_amount": 3974804352.0,
+   "leader": "榕基软件",
+   "stocks": [
+    {
+     "code": "002474",
+     "name": "榕基软件",
+     "price": 6.94,
+     "pct": 9.98,
+     "lbc": 2,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 36606813.0,
+     "amount": 931463440.0,
+     "hs": 27.27,
+     "fbt": "14:12:42",
+     "lbt": "14:12:42",
+     "zbc": 0,
+     "stat": "2天2板",
+     "ltsz": 3728344498.0800004
+    },
+    {
+     "code": "000555",
+     "name": "神州信息",
+     "price": 14.14,
+     "pct": 10.04,
+     "lbc": 1,
+     "hybk": "IT服务Ⅱ",
+     "industry": "IT服务Ⅱ",
+     "plates": [],
+     "reason": "",
+     "fund": 71683960.0,
+     "amount": 3043340912.0,
+     "hs": 23.24,
+     "fbt": "10:15:30",
+     "lbt": "14:10:54",
+     "zbc": 5,
+     "stat": "",
+     "ltsz": 13785324782.18
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "消费电子",
    "plate_reason": "",
    "count": 2,
    "max_board": 1,
-   "total_seal": 111439620.0,
-   "total_amount": 670250205.0,
-   "leader": "凯恩股份",
+   "total_seal": 163252744.0,
+   "total_amount": 2241929925.0,
+   "leader": "东尼电子",
    "stocks": [
     {
-     "code": "002012",
-     "name": "凯恩股份",
-     "price": 5.7,
-     "pct": 10.04,
+     "code": "603595",
+     "name": "东尼电子",
+     "price": 31.55,
+     "pct": 10.01,
      "lbc": 1,
-     "hybk": "造纸",
-     "industry": "造纸",
+     "hybk": "消费电子",
+     "industry": "消费电子",
      "plates": [],
      "reason": "",
-     "fund": 29038650.0,
-     "amount": 58950413.0,
-     "hs": 2.25,
-     "fbt": "09:46:12",
-     "lbt": "09:46:12",
-     "zbc": 0,
-     "stat": "",
-     "ltsz": 2665465179.0
-    },
-    {
-     "code": "002235",
-     "name": "安妮股份",
-     "price": 7.26,
-     "pct": 10.0,
-     "lbc": 1,
-     "hybk": "造纸",
-     "industry": "造纸",
-     "plates": [],
-     "reason": "",
-     "fund": 82400970.0,
-     "amount": 611299792.0,
-     "hs": 15.78,
-     "fbt": "10:27:33",
-     "lbt": "13:42:15",
+     "fund": 64797390.0,
+     "amount": 152978853.0,
+     "hs": 2.1,
+     "fbt": "09:32:38",
+     "lbt": "09:44:59",
      "zbc": 1,
      "stat": "",
-     "ltsz": 4018978472.52
+     "ltsz": 7333555385.3
+    },
+    {
+     "code": "002045",
+     "name": "国光电器",
+     "price": 12.83,
+     "pct": 10.03,
+     "lbc": 1,
+     "hybk": "消费电子",
+     "industry": "消费电子",
+     "plates": [],
+     "reason": "",
+     "fund": 98455354.0,
+     "amount": 2088951072.0,
+     "hs": 29.41,
+     "fbt": "09:35:06",
+     "lbt": "09:56:42",
+     "zbc": 5,
+     "stat": "12天6板",
+     "ltsz": 7208315876.06
     }
    ],
    "catalyst": null
   },
   {
-   "name": "汽车零部",
+   "name": "塑料",
    "plate_reason": "",
-   "count": 1,
-   "max_board": 4,
-   "total_seal": 219323274.0,
-   "total_amount": 155753814.0,
-   "leader": "广东鸿图",
+   "count": 2,
+   "max_board": 1,
+   "total_seal": 121955398.0,
+   "total_amount": 247752888.0,
+   "leader": "乐凯胶片",
    "stocks": [
     {
-     "code": "002101",
-     "name": "广东鸿图",
-     "price": 10.66,
-     "pct": 10.01,
-     "lbc": 4,
-     "hybk": "汽车零部",
-     "industry": "汽车零部",
+     "code": "600135",
+     "name": "乐凯胶片",
+     "price": 7.14,
+     "pct": 10.02,
+     "lbc": 1,
+     "hybk": "塑料",
+     "industry": "塑料",
      "plates": [],
      "reason": "",
-     "fund": 219323274.0,
-     "amount": 155753814.0,
-     "hs": 2.21,
+     "fund": 72673776.0,
+     "amount": 59251211.0,
+     "hs": 1.5,
      "fbt": "09:25:00",
      "lbt": "09:25:00",
      "zbc": 0,
-     "stat": "4天4板",
-     "ltsz": 7059182041.34
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "通信设备",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 3,
-   "total_seal": 156604544.0,
-   "total_amount": 2072679248.0,
-   "leader": "恒宝股份",
-   "stocks": [
+     "stat": "",
+     "ltsz": 3950612686.8599997
+    },
     {
-     "code": "002104",
-     "name": "恒宝股份",
-     "price": 13.43,
-     "pct": 9.99,
-     "lbc": 3,
-     "hybk": "通信设备",
-     "industry": "通信设备",
-     "plates": [],
-     "reason": "",
-     "fund": 156604544.0,
-     "amount": 2072679248.0,
-     "hs": 25.66,
-     "fbt": "09:25:00",
-     "lbt": "09:42:33",
-     "zbc": 2,
-     "stat": "5天4板",
-     "ltsz": 8160358705.78
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "家居用品",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 3,
-   "total_seal": 32591571.0,
-   "total_amount": 507796016.0,
-   "leader": "爱丽家居",
-   "stocks": [
-    {
-     "code": "603221",
-     "name": "爱丽家居",
-     "price": 18.77,
-     "pct": 10.02,
-     "lbc": 3,
-     "hybk": "家居用品",
-     "industry": "家居用品",
-     "plates": [],
-     "reason": "",
-     "fund": 32591571.0,
-     "amount": 507796016.0,
-     "hs": 11.55,
-     "fbt": "09:35:33",
-     "lbt": "09:57:24",
-     "zbc": 4,
-     "stat": "5天4板",
-     "ltsz": 4547407900.0
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "炼化及贸",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 2,
-   "total_seal": 336811459.0,
-   "total_amount": 261778478.0,
-   "leader": "大庆华科",
-   "stocks": [
-    {
-     "code": "000985",
-     "name": "大庆华科",
-     "price": 18.55,
-     "pct": 10.02,
-     "lbc": 2,
-     "hybk": "炼化及贸",
-     "industry": "炼化及贸",
-     "plates": [],
-     "reason": "",
-     "fund": 336811459.0,
-     "amount": 261778478.0,
-     "hs": 10.9,
-     "fbt": "09:30:00",
-     "lbt": "09:30:48",
-     "zbc": 1,
-     "stat": "4天3板",
-     "ltsz": 2404812725.0
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "专用设备",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 2,
-   "total_seal": 80186355.0,
-   "total_amount": 250995289.0,
-   "leader": "中化装备",
-   "stocks": [
-    {
-     "code": "600579",
-     "name": "中化装备",
-     "price": 7.29,
-     "pct": 9.95,
-     "lbc": 2,
-     "hybk": "专用设备",
-     "industry": "专用设备",
-     "plates": [],
-     "reason": "",
-     "fund": 80186355.0,
-     "amount": 250995289.0,
-     "hs": 7.41,
-     "fbt": "14:13:44",
-     "lbt": "14:13:44",
-     "zbc": 0,
-     "stat": "2天2板",
-     "ltsz": 3587975134.11
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "玻璃玻纤",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 2,
-   "total_seal": 47372187.0,
-   "total_amount": 335216672.0,
-   "leader": "三峡新材",
-   "stocks": [
-    {
-     "code": "600293",
-     "name": "三峡新材",
-     "price": 3.33,
-     "pct": 9.9,
-     "lbc": 2,
-     "hybk": "玻璃玻纤",
-     "industry": "玻璃玻纤",
-     "plates": [],
-     "reason": "",
-     "fund": 47372187.0,
-     "amount": 335216672.0,
-     "hs": 8.79,
-     "fbt": "09:32:02",
-     "lbt": "09:32:02",
-     "zbc": 0,
-     "stat": "2天2板",
-     "ltsz": 3863283003.1800003
-    }
-   ],
-   "catalyst": null
-  },
-  {
-   "name": "小金属",
-   "plate_reason": "",
-   "count": 1,
-   "max_board": 1,
-   "total_seal": 169923286.0,
-   "total_amount": 1494507904.0,
-   "leader": "盛和资源",
-   "stocks": [
-    {
-     "code": "600392",
-     "name": "盛和资源",
-     "price": 15.65,
+     "code": "002522",
+     "name": "浙江众成",
+     "price": 4.63,
      "pct": 9.98,
      "lbc": 1,
-     "hybk": "小金属",
-     "industry": "小金属",
+     "hybk": "塑料",
+     "industry": "塑料",
      "plates": [],
      "reason": "",
-     "fund": 169923286.0,
-     "amount": 1494507904.0,
-     "hs": 5.48,
-     "fbt": "09:30:27",
-     "lbt": "10:03:30",
-     "zbc": 2,
+     "fund": 49281622.0,
+     "amount": 188501677.0,
+     "hs": 4.57,
+     "fbt": "09:38:15",
+     "lbt": "09:38:15",
+     "zbc": 0,
      "stat": "",
-     "ltsz": 27431735820.5
+     "ltsz": 4191121170.2799997
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "电子化学",
+   "plate_reason": "",
+   "count": 2,
+   "max_board": 1,
+   "total_seal": 63332539.0,
+   "total_amount": 935099584.0,
+   "leader": "宏和科技",
+   "stocks": [
+    {
+     "code": "603256",
+     "name": "宏和科技",
+     "price": 65.56,
+     "pct": 10.0,
+     "lbc": 1,
+     "hybk": "电子化学",
+     "industry": "电子化学",
+     "plates": [],
+     "reason": "",
+     "fund": 44758467.0,
+     "amount": 740418272.0,
+     "hs": 1.3,
+     "fbt": "10:18:12",
+     "lbt": "10:18:12",
+     "zbc": 0,
+     "stat": "",
+     "ltsz": 59304687334.200005
+    },
+    {
+     "code": "603115",
+     "name": "海星股份",
+     "price": 36.52,
+     "pct": 10.0,
+     "lbc": 1,
+     "hybk": "电子化学",
+     "industry": "电子化学",
+     "plates": [],
+     "reason": "",
+     "fund": 18574072.0,
+     "amount": 194681312.0,
+     "hs": 2.25,
+     "fbt": "10:21:33",
+     "lbt": "10:24:42",
+     "zbc": 1,
+     "stat": "",
+     "ltsz": 8932156552.0
+    }
+   ],
+   "catalyst": null
+  },
+  {
+   "name": "软件开发",
+   "plate_reason": "",
+   "count": 1,
+   "max_board": 3,
+   "total_seal": 236143477.0,
+   "total_amount": 2405814176.0,
+   "leader": "天融信",
+   "stocks": [
+    {
+     "code": "002212",
+     "name": "天融信",
+     "price": 9.32,
+     "pct": 10.04,
+     "lbc": 3,
+     "hybk": "软件开发",
+     "industry": "软件开发",
+     "plates": [],
+     "reason": "",
+     "fund": 236143477.0,
+     "amount": 2405814176.0,
+     "hs": 22.28,
+     "fbt": "09:25:00",
+     "lbt": "09:42:21",
+     "zbc": 3,
+     "stat": "9天5板",
+     "ltsz": 10875034385.56
     }
    ],
    "catalyst": null
@@ -610,8 +755,8 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "141.76",
-   "pct": -0.96,
+   "price": "140.18",
+   "pct": -1.11,
    "a_themes": [
     {
      "code": "gn_hwhs",
@@ -623,24 +768,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "141.83",
-   "pct": 0.72,
+   "price": "140.05",
+   "pct": -1.26,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "167.56",
-   "pct": 0.45,
+   "price": "166.19",
+   "pct": -0.82,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "393.52",
-   "pct": -0.13,
+   "price": "382.63",
+   "pct": -2.77,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -656,8 +801,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "345.67",
-   "pct": 0.95,
+   "price": "344.61",
+   "pct": -0.31,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -669,8 +814,8 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "22.57",
-   "pct": 0.67,
+   "price": "21.96",
+   "pct": -2.72,
    "a_themes": [
     {
      "code": "gn_dsgn",
@@ -685,33 +830,193 @@
  ],
  "themes": [
   {
-   "code": "gn_hssl",
-   "name": "海上丝路",
-   "pct": 2.29,
-   "delta": 2.7,
-   "prev_pct": -0.41,
-   "stock_count": 21,
-   "amount": 3706400512.0,
-   "lead_code": "000088",
-   "lead_name": "盐 田 港",
-   "lead_pct": 5.02,
-   "hot": 49,
+   "code": "gn_mtjzm",
+   "name": "天津自贸",
+   "pct": 2.71,
+   "delta": 4.0,
+   "prev_pct": -1.29,
+   "stock_count": 9,
+   "amount": 694167936.0,
+   "lead_code": "000695",
+   "lead_name": "滨海能源",
+   "lead_pct": 10.02,
+   "hot": 53,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "000695",
+     "name": "滨海能源",
+     "pct": 10.02
+    },
+    {
+     "code": "600717",
+     "name": "天津港",
+     "pct": 3.15
+    },
+    {
+     "code": "000965",
+     "name": "天保基建",
+     "pct": 0.4
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_kdts",
+   "name": "宽带提速",
+   "pct": 2.42,
+   "delta": 6.5,
+   "prev_pct": -4.08,
+   "stock_count": 18,
+   "amount": 11579004569.0,
+   "lead_code": "002491",
+   "lead_name": "通鼎互联",
+   "lead_pct": 10.01,
+   "hot": 70,
+   "limit_up": 2,
+   "stocks": [
+    {
+     "code": "002491",
+     "name": "通鼎互联",
+     "pct": 10.01
+    },
+    {
+     "code": "000890",
+     "name": "法尔胜",
+     "pct": 9.88
+    },
+    {
+     "code": "600487",
+     "name": "亨通光电",
+     "pct": 4.61
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_swrl",
+   "name": "生物燃料",
+   "pct": 2.2,
+   "delta": 3.21,
+   "prev_pct": -1.01,
+   "stock_count": 13,
+   "amount": 1075423696.0,
+   "lead_code": "600371",
+   "lead_name": "万向德农",
+   "lead_pct": 9.98,
+   "hot": 51,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "600371",
+     "name": "万向德农",
+     "pct": 9.98
+    },
+    {
+     "code": "600598",
+     "name": "北大荒",
+     "pct": 3.5
+    },
+    {
+     "code": "600475",
+     "name": "华光环能",
+     "pct": 1.98
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_cdgn",
+   "name": "超导概念",
+   "pct": 1.98,
+   "delta": 5.76,
+   "prev_pct": -3.78,
+   "stock_count": 17,
+   "amount": 6057137992.0,
+   "lead_code": "600105",
+   "lead_name": "永鼎股份",
+   "lead_pct": 10.01,
+   "hot": 64,
+   "limit_up": 2,
+   "stocks": [
+    {
+     "code": "600105",
+     "name": "永鼎股份",
+     "pct": 10.01
+    },
+    {
+     "code": "000890",
+     "name": "法尔胜",
+     "pct": 9.88
+    },
+    {
+     "code": "600468",
+     "name": "百利电气",
+     "pct": 4.43
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_gtk",
+   "name": "钙钛矿",
+   "pct": 1.44,
+   "delta": 6.07,
+   "prev_pct": -4.63,
+   "stock_count": 38,
+   "amount": 9287805389.0,
+   "lead_code": "301325",
+   "lead_name": "曼恩斯特",
+   "lead_pct": 8.55,
+   "hot": 46,
    "limit_up": 0,
    "stocks": [
     {
-     "code": "000088",
-     "name": "盐 田 港",
-     "pct": 5.02
+     "code": "301325",
+     "name": "曼恩斯特",
+     "pct": 8.55
     },
     {
-     "code": "000582",
-     "name": "北部湾港",
-     "pct": 4.99
+     "code": "300340",
+     "name": "科恒股份",
+     "pct": 7.67
     },
     {
-     "code": "600436",
-     "name": "片仔癀",
-     "pct": 3.52
+     "code": "688025",
+     "name": "杰普特",
+     "pct": 3.72
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_fngn",
+   "name": "风能概念",
+   "pct": 1.38,
+   "delta": 4.05,
+   "prev_pct": -2.67,
+   "stock_count": 42,
+   "amount": 8811034597.0,
+   "lead_code": "002487",
+   "lead_name": "大金重工",
+   "lead_pct": 10.02,
+   "hot": 54,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "002487",
+     "name": "大金重工",
+     "pct": 10.02
+    },
+    {
+     "code": "002531",
+     "name": "天顺风能",
+     "pct": 4.15
+    },
+    {
+     "code": "002122",
+     "name": "汇洲智能",
+     "pct": 3.4
     }
    ],
    "news": null
@@ -719,300 +1024,155 @@
   {
    "code": "gn_xxaq",
    "name": "信息安全",
-   "pct": 2.0,
-   "delta": -0.19,
-   "prev_pct": 2.19,
+   "pct": 1.29,
+   "delta": -0.71,
+   "prev_pct": 2.0,
    "stock_count": 15,
-   "amount": 16250487922.0,
-   "lead_code": "002439",
-   "lead_name": "启明星辰",
+   "amount": 19108425989.0,
+   "lead_code": "002474",
+   "lead_name": "榕基软件",
    "lead_pct": 9.98,
-   "hot": 68,
-   "limit_up": 2,
+   "hot": 56,
+   "limit_up": 1,
    "stocks": [
-    {
-     "code": "002439",
-     "name": "启明星辰",
-     "pct": 9.98
-    },
     {
      "code": "002474",
      "name": "榕基软件",
-     "pct": 9.93
+     "pct": 9.98
+    },
+    {
+     "code": "300311",
+     "name": "任子行",
+     "pct": 6.05
     },
     {
      "code": "002268",
      "name": "电科网安",
-     "pct": 5.16
+     "pct": 4.03
     }
    ],
    "news": null
   },
   {
-   "code": "gn_hljr",
-   "name": "互联金融",
-   "pct": 0.49,
-   "delta": -0.18,
-   "prev_pct": 0.67,
-   "stock_count": 19,
-   "amount": 13529629939.0,
-   "lead_code": "002268",
-   "lead_name": "电科网安",
-   "lead_pct": 5.16,
-   "hot": 41,
-   "limit_up": 0,
+   "code": "gn_hdhn",
+   "name": "核电核能",
+   "pct": 1.24,
+   "delta": 3.98,
+   "prev_pct": -2.74,
+   "stock_count": 65,
+   "amount": 14220050784.0,
+   "lead_code": "002212",
+   "lead_name": "天融信",
+   "lead_pct": 10.04,
+   "hot": 71,
+   "limit_up": 3,
    "stocks": [
     {
-     "code": "002268",
-     "name": "电科网安",
-     "pct": 5.16
-    },
-    {
-     "code": "600570",
-     "name": "恒生电子",
-     "pct": 3.44
-    },
-    {
-     "code": "600446",
-     "name": "金证股份",
-     "pct": 2.14
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_ka",
-   "name": "抗癌",
-   "pct": 0.27,
-   "delta": 0.47,
-   "prev_pct": -0.2,
-   "stock_count": 50,
-   "amount": 9166579113.0,
-   "lead_code": "000078",
-   "lead_name": "ST海王",
-   "lead_pct": 10.39,
-   "hot": 38,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "000078",
-     "name": "ST海王",
-     "pct": 10.39
-    },
-    {
-     "code": "300122",
-     "name": "智飞生物",
-     "pct": 3.79
-    },
-    {
-     "code": "600436",
-     "name": "片仔癀",
-     "pct": 3.52
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "pct": 0.25,
-   "delta": 0.67,
-   "prev_pct": -0.42,
-   "stock_count": 16,
-   "amount": 7392179389.0,
-   "lead_code": "000026",
-   "lead_name": "飞亚达",
-   "lead_pct": 6.1,
-   "hot": 37,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "000026",
-     "name": "飞亚达",
-     "pct": 6.1
-    },
-    {
-     "code": "002721",
-     "name": "金一文化",
-     "pct": 2.26
-    },
-    {
-     "code": "600612",
-     "name": "老凤祥",
-     "pct": 0.81
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "pct": 0.07,
-   "delta": 0.9,
-   "prev_pct": -0.83,
-   "stock_count": 38,
-   "amount": 13745165089.0,
-   "lead_code": "000888",
-   "lead_name": "峨眉山Ａ",
-   "lead_pct": 7.42,
-   "hot": 38,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "000888",
-     "name": "峨眉山Ａ",
-     "pct": 7.42
-    },
-    {
-     "code": "000568",
-     "name": "泸州老窖",
-     "pct": 2.37
-    },
-    {
-     "code": "603369",
-     "name": "今世缘",
-     "pct": 1.54
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_xqzy",
-   "name": "稀缺资源",
-   "pct": 0.07,
-   "delta": 1.31,
-   "prev_pct": -1.24,
-   "stock_count": 51,
-   "amount": 21775455141.0,
-   "lead_code": "600265",
-   "lead_name": "*ST景谷",
-   "lead_pct": 10.03,
-   "hot": 40,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600265",
-     "name": "*ST景谷",
-     "pct": 10.03
-    },
-    {
-     "code": "600714",
-     "name": "金瑞矿业",
-     "pct": 8.1
-    },
-    {
-     "code": "000831",
-     "name": "中国稀土",
-     "pct": 4.32
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_jxlg",
-   "name": "甲型流感",
-   "pct": 0.02,
-   "delta": 0.06,
-   "prev_pct": -0.04,
-   "stock_count": 15,
-   "amount": 1553562539.0,
-   "lead_code": "000078",
-   "lead_name": "ST海王",
-   "lead_pct": 10.39,
-   "hot": 29,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "000078",
-     "name": "ST海王",
-     "pct": 10.39
-    },
-    {
-     "code": "600201",
-     "name": "生物股份",
-     "pct": 3.83
-    },
-    {
-     "code": "600085",
-     "name": "同仁堂",
-     "pct": 0.62
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_ndc",
-   "name": "钠电池",
-   "pct": -0.03,
-   "delta": 0.6,
-   "prev_pct": -0.63,
-   "stock_count": 19,
-   "amount": 11883038752.0,
-   "lead_code": "688005",
-   "lead_name": "容百科技",
-   "lead_pct": 7.6,
-   "hot": 37,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "688005",
-     "name": "容百科技",
-     "pct": 7.6
-    },
-    {
-     "code": "002580",
-     "name": "圣阳股份",
-     "pct": 5.68
-    },
-    {
-     "code": "002480",
-     "name": "新筑股份",
-     "pct": 4.36
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_ldc",
-   "name": "锂电池",
-   "pct": -0.35,
-   "delta": -0.09,
-   "prev_pct": -0.26,
-   "stock_count": 100,
-   "amount": 36606941903.0,
-   "lead_code": "300340",
-   "lead_name": "科恒股份",
-   "lead_pct": 20.03,
-   "hot": 55,
-   "limit_up": 2,
-   "stocks": [
-    {
-     "code": "300340",
-     "name": "科恒股份",
-     "pct": 20.03
-    },
-    {
-     "code": "002012",
-     "name": "凯恩股份",
+     "code": "002212",
+     "name": "天融信",
      "pct": 10.04
     },
     {
-     "code": "002580",
-     "name": "圣阳股份",
-     "pct": 5.68
+     "code": "002255",
+     "name": "海陆重工",
+     "pct": 10.0
+    },
+    {
+     "code": "603169",
+     "name": "兰石重装",
+     "pct": 9.98
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_djy",
+   "name": "电解液",
+   "pct": 1.23,
+   "delta": 2.01,
+   "prev_pct": -0.78,
+   "stock_count": 29,
+   "amount": 6911735699.0,
+   "lead_code": "603026",
+   "lead_name": "石大胜华",
+   "lead_pct": 10.0,
+   "hot": 52,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "603026",
+     "name": "石大胜华",
+     "pct": 10.0
+    },
+    {
+     "code": "300082",
+     "name": "奥克股份",
+     "pct": 4.07
+    },
+    {
+     "code": "688353",
+     "name": "华盛锂电",
+     "pct": 2.53
+    }
+   ],
+   "news": null
+  },
+  {
+   "code": "gn_TOPCon",
+   "name": "TOPCon",
+   "pct": 1.14,
+   "delta": 5.88,
+   "prev_pct": -4.74,
+   "stock_count": 35,
+   "amount": 8796745888.0,
+   "lead_code": "300757",
+   "lead_name": "罗博特科",
+   "lead_pct": 3.83,
+   "hot": 44,
+   "limit_up": 0,
+   "stocks": [
+    {
+     "code": "300757",
+     "name": "罗博特科",
+     "pct": 3.83
+    },
+    {
+     "code": "002329",
+     "name": "皇氏集团",
+     "pct": 3.03
+    },
+    {
+     "code": "002506",
+     "name": "协鑫集成",
+     "pct": 3.01
     }
    ],
    "news": null
   }
  ],
- "sustained": [],
+ "sustained": [
+  {
+   "code": "gn_xxaq",
+   "name": "信息安全",
+   "up_days": 3,
+   "window": 5,
+   "latest": 1.29,
+   "series": [
+    null,
+    null,
+    2.19,
+    2.0,
+    1.29
+   ]
+  }
+ ],
  "sustained_dates": [
-  "2026-12-21",
   "2026-12-22",
   "2026-12-23",
   "2026-12-24",
-  "2026-12-25"
+  "2026-12-25",
+  "2026-12-28"
  ],
  "note": null,
- "generated_at": "2026-12-25 18:40:37"
+ "generated_at": "2026-12-28 17:42:16"
 }
