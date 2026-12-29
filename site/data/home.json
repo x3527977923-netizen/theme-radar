@@ -1021,8 +1021,8 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "140.55",
-   "pct": -1.44,
+   "price": "140.84",
+   "pct": -1.24,
    "a_themes": [
     {
      "code": "gn_hwhs",
@@ -1034,24 +1034,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "140.90",
-   "pct": -0.67,
+   "price": "141.04",
+   "pct": -0.57,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "166.72",
-   "pct": -0.37,
+   "price": "166.89",
+   "pct": -0.27,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "385.27",
-   "pct": -0.15,
+   "price": "385.56",
+   "pct": -0.07,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -1067,8 +1067,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "343.85",
-   "pct": 0.03,
+   "price": "343.70",
+   "pct": -0.02,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -1330,9 +1330,25 @@
    "lead_code": "000590",
    "lead_name": "古汉医药",
    "lead_pct": 10.04,
-   "hot": 53,
-   "limit_up": 0,
-   "stocks": [],
+   "hot": 61,
+   "limit_up": 1,
+   "stocks": [
+    {
+     "code": "000590",
+     "name": "古汉医药",
+     "pct": 10.04
+    },
+    {
+     "code": "000938",
+     "name": "紫光股份",
+     "pct": 7.16
+    },
+    {
+     "code": "300205",
+     "name": "*ST天喻",
+     "pct": 6.54
+    }
+   ],
    "news": null
   },
   {
@@ -1522,5 +1538,5 @@
   "2026-12-29"
  ],
  "note": null,
- "generated_at": "2026-12-29 16:34:46"
+ "generated_at": "2026-12-29 16:50:44"
 }
