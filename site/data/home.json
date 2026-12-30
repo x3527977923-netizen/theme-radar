@@ -5,9 +5,9 @@
  "market_trade_date": "2026-12-30",
  "is_latest": true,
  "stats": {
-  "total": 158,
-  "up": 34,
-  "down": 124,
+  "total": 519,
+  "up": 43,
+  "down": 476,
   "flat": 0
  },
  "emotion": {
@@ -19,8 +19,8 @@
   "lianban_count": 8,
   "total_seal": 2599362016.0,
   "zt_amount": 22532832455.0,
-  "prev_zt_avg_pct": -1.41,
-  "overall_promote_rate": 12.1
+  "prev_zt_avg_pct": -1.25,
+  "overall_promote_rate": 13.3
  },
  "top_ladders": [
   {
@@ -755,11 +755,19 @@
    "symbol": "SOXX",
    "name": "费城半导体ETF",
    "sector": "半导体/芯片",
-   "price": "140.24",
-   "pct": 0.19,
+   "price": "138.75",
+   "pct": -0.87,
    "a_themes": [
     {
-     "code": "gn_hwhs",
+     "code": "BK1121",
+     "name": "第四代半导体"
+    },
+    {
+     "code": "BK1152",
+     "name": "高带宽内存"
+    },
+    {
+     "code": "BK1180",
      "name": "华为海思"
     }
    ]
@@ -768,32 +776,62 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "138.63",
-   "pct": -1.06,
-   "a_themes": []
+   "price": "137.47",
+   "pct": -1.89,
+   "a_themes": [
+    {
+     "code": "BK1134",
+     "name": "算力概念"
+    },
+    {
+     "code": "BK1128",
+     "name": "CPO概念"
+    },
+    {
+     "code": "BK0995",
+     "name": "华为昇腾"
+    }
+   ]
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "167.37",
-   "pct": 0.64,
-   "a_themes": []
+   "price": "166.52",
+   "pct": 0.13,
+   "a_themes": [
+    {
+     "code": "BK0809",
+     "name": "AI智能体"
+    },
+    {
+     "code": "BK0800",
+     "name": "人工智能"
+    },
+    {
+     "code": "BK1104",
+     "name": "信创"
+    }
+   ]
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "387.06",
-   "pct": 0.73,
+   "price": "383.95",
+   "pct": -0.08,
    "a_themes": [
     {
-     "code": "gn_gtdc",
+     "code": "BK1184",
+     "name": "人形机器人"
+    },
+    {
+     "code": "BK0968",
      "name": "固态电池"
     },
     {
-     "code": "gn_tsl",
-     "name": "特斯拉"
+     "code": "BK0644",
+     "name": "特斯拉概念"
     }
    ]
   },
@@ -801,12 +839,20 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "342.18",
-   "pct": -0.36,
+   "price": "341.03",
+   "pct": -0.69,
    "a_themes": [
     {
-     "code": "gn_pggn",
+     "code": "BK1646",
+     "name": "消费电子概念"
+    },
+    {
+     "code": "BK0666",
      "name": "苹果概念"
+    },
+    {
+     "code": "BK1162",
+     "name": "AI手机"
     }
    ]
   },
@@ -814,453 +860,289 @@
    "symbol": "KWEB",
    "name": "中概互联ETF",
    "sector": "互联网/传媒",
-   "price": "21.70",
-   "pct": 0.09,
+   "price": "21.68",
+   "pct": 0.0,
    "a_themes": [
     {
-     "code": "gn_dsgn",
+     "code": "BK0665",
      "name": "电商概念"
-    },
-    {
-     "code": "gn_wlyx",
-     "name": "网络游戏"
     }
    ]
   }
  ],
  "themes": [
   {
-   "code": "gn_djy",
-   "name": "电解液",
-   "pct": 3.2,
-   "delta": 4.54,
-   "prev_pct": -1.34,
-   "stock_count": 29,
-   "amount": 10807548129.0,
-   "lead_code": "688353",
-   "lead_name": "华盛锂电",
-   "lead_pct": 11.94,
-   "hot": 67,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "688353",
-     "name": "华盛锂电",
-     "pct": 11.94
-    },
-    {
-     "code": "603026",
-     "name": "石大胜华",
-     "pct": 10.01
-    },
-    {
-     "code": "300214",
-     "name": "日科化学",
-     "pct": 7.89
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_mtjzm",
-   "name": "天津自贸",
-   "pct": 2.32,
-   "delta": 2.29,
-   "prev_pct": 0.03,
-   "stock_count": 9,
-   "amount": 807765707.0,
-   "lead_code": "000695",
-   "lead_name": "滨海能源",
-   "lead_pct": 10.04,
-   "hot": 51,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "000695",
-     "name": "滨海能源",
-     "pct": 10.04
-    },
-    {
-     "code": "000965",
-     "name": "天保基建",
-     "pct": 0.81
-    },
-    {
-     "code": "000897",
-     "name": "津滨发展",
-     "pct": 0.65
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_ndc",
-   "name": "钠电池",
-   "pct": 1.97,
-   "delta": 3.26,
-   "prev_pct": -1.29,
-   "stock_count": 19,
-   "amount": 21496579302.0,
-   "lead_code": "300750",
-   "lead_name": "宁德时代",
-   "lead_pct": 4.42,
-   "hot": 53,
+   "code": "BK0505",
+   "name": "中字头",
+   "pct": 2.09,
+   "delta": 1.07,
+   "prev_pct": 1.02,
+   "stock_count": 99,
+   "amount": 51392655617.0,
+   "lead_code": "601068",
+   "lead_name": "中铝国际",
+   "lead_pct": 10.08,
+   "hot": 58,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "300750",
-     "name": "宁德时代",
-     "pct": 4.42
-    },
-    {
-     "code": "002480",
-     "name": "新筑股份",
-     "pct": 2.52
-    },
-    {
-     "code": "600328",
-     "name": "中盐化工",
-     "pct": 2.48
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "pct": 1.91,
-   "delta": 1.57,
-   "prev_pct": 0.34,
-   "stock_count": 16,
-   "amount": 11167998981.0,
-   "lead_code": "600519",
-   "lead_name": "贵州茅台",
-   "lead_pct": 2.35,
-   "hot": 50,
+   "code": "BK1666",
+   "name": "大盘价值",
+   "pct": 2.0,
+   "delta": 1.08,
+   "prev_pct": 0.92,
+   "stock_count": 65,
+   "amount": 70035929447.0,
+   "lead_code": "002709",
+   "lead_name": "天赐材料",
+   "lead_pct": 7.15,
+   "hot": 58,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "600519",
-     "name": "贵州茅台",
-     "pct": 2.35
-    },
-    {
-     "code": "000858",
-     "name": "五 粮 液",
-     "pct": 1.67
-    },
-    {
-     "code": "601888",
-     "name": "中国中免",
-     "pct": 1.46
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "pct": 1.84,
-   "delta": 1.33,
-   "prev_pct": 0.51,
-   "stock_count": 38,
-   "amount": 20471241618.0,
-   "lead_code": "603369",
-   "lead_name": "今世缘",
-   "lead_pct": 3.58,
-   "hot": 52,
-   "limit_up": 0,
-   "stocks": [
-    {
-     "code": "603369",
-     "name": "今世缘",
-     "pct": 3.58
-    },
-    {
-     "code": "600771",
-     "name": "广誉远",
-     "pct": 2.61
-    },
-    {
-     "code": "600559",
-     "name": "老白干酒",
-     "pct": 2.58
-    }
-   ],
-   "news": null
-  },
-  {
-   "code": "gn_gtdc",
-   "name": "固态电池",
+   "code": "BK1139",
+   "name": "中特估",
    "pct": 1.78,
-   "delta": 3.23,
-   "prev_pct": -1.45,
-   "stock_count": 29,
-   "amount": 28029440843.0,
-   "lead_code": "300073",
-   "lead_name": "当升科技",
-   "lead_pct": 8.9,
-   "hot": 53,
+   "delta": 1.13,
+   "prev_pct": 0.65,
+   "stock_count": 80,
+   "amount": 65017085414.0,
+   "lead_code": "600850",
+   "lead_name": "电科数字",
+   "lead_pct": 9.99,
+   "hot": 56,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "300073",
-     "name": "当升科技",
-     "pct": 8.9
-    },
-    {
-     "code": "002709",
-     "name": "天赐材料",
-     "pct": 7.15
-    },
-    {
-     "code": "300750",
-     "name": "宁德时代",
-     "pct": 4.42
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_hssl",
-   "name": "海上丝路",
-   "pct": 1.15,
-   "delta": 1.47,
-   "prev_pct": -0.32,
-   "stock_count": 21,
-   "amount": 3201776489.0,
-   "lead_code": "002040",
-   "lead_name": "南 京 港",
-   "lead_pct": 5.01,
+   "code": "BK1757",
+   "name": "2026三季报扭亏",
+   "pct": 1.49,
+   "delta": -1.39,
+   "prev_pct": 2.88,
+   "stock_count": 15,
+   "amount": 13011112358.0,
+   "lead_code": "301292",
+   "lead_name": "海科新源",
+   "lead_pct": 19.99,
+   "hot": 48,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK0979",
+   "name": "低碳冶金",
+   "pct": 1.46,
+   "delta": -0.25,
+   "prev_pct": 1.71,
+   "stock_count": 7,
+   "amount": 1608717858.0,
+   "lead_code": "600019",
+   "lead_name": "宝钢股份",
+   "lead_pct": 3.88,
    "hot": 40,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002040",
-     "name": "南 京 港",
-     "pct": 5.01
-    },
-    {
-     "code": "600428",
-     "name": "中远海特",
-     "pct": 1.84
-    },
-    {
-     "code": "600436",
-     "name": "片仔癀",
-     "pct": 1.48
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_ldc",
-   "name": "锂电池",
-   "pct": 1.12,
-   "delta": 2.36,
-   "prev_pct": -1.24,
-   "stock_count": 100,
-   "amount": 49073776109.0,
-   "lead_code": "300340",
-   "lead_name": "科恒股份",
-   "lead_pct": 12.79,
-   "hot": 75,
-   "limit_up": 3,
-   "stocks": [
-    {
-     "code": "300340",
-     "name": "科恒股份",
-     "pct": 12.79
-    },
-    {
-     "code": "000839",
-     "name": "国安股份",
-     "pct": 10.17
-    },
-    {
-     "code": "603026",
-     "name": "石大胜华",
-     "pct": 10.01
-    }
-   ],
+   "code": "BK1640",
+   "name": "价值股",
+   "pct": 1.35,
+   "delta": 0.31,
+   "prev_pct": 1.04,
+   "stock_count": 98,
+   "amount": 38430289270.0,
+   "lead_code": "601001",
+   "lead_name": "晋控煤业",
+   "lead_pct": 5.49,
+   "hot": 51,
+   "limit_up": 0,
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_lk",
-   "name": "锂矿",
-   "pct": 1.09,
-   "delta": 2.22,
-   "prev_pct": -1.13,
-   "stock_count": 44,
-   "amount": 27910275764.0,
+   "code": "BK1662",
+   "name": "权重股",
+   "pct": 1.08,
+   "delta": 0.47,
+   "prev_pct": 0.61,
+   "stock_count": 50,
+   "amount": 143668910138.0,
    "lead_code": "002594",
    "lead_name": "比亚迪",
    "lead_pct": 5.3,
-   "hot": 48,
+   "hot": 52,
    "limit_up": 0,
-   "stocks": [
-    {
-     "code": "002594",
-     "name": "比亚迪",
-     "pct": 5.3
-    },
-    {
-     "code": "300390",
-     "name": "天华新能",
-     "pct": 3.55
-    },
-    {
-     "code": "300014",
-     "name": "亿纬锂能",
-     "pct": 3.46
-    }
-   ],
+   "stocks": [],
    "news": null
   },
   {
-   "code": "gn_ckts",
-   "name": "出口退税",
-   "pct": 0.98,
-   "delta": 1.12,
-   "prev_pct": -0.14,
-   "stock_count": 40,
-   "amount": 7746264710.0,
-   "lead_code": "600241",
-   "lead_name": "时代万恒",
-   "lead_pct": 9.94,
+   "code": "BK0519",
+   "name": "稀缺资源",
+   "pct": 1.06,
+   "delta": -0.97,
+   "prev_pct": 2.03,
+   "stock_count": 76,
+   "amount": 40417505997.0,
+   "lead_code": "002378",
+   "lead_name": "章源钨业",
+   "lead_pct": 10.01,
+   "hot": 49,
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1743",
+   "name": "券商金股",
+   "pct": 1.0,
+   "delta": -0.17,
+   "prev_pct": 1.17,
+   "stock_count": 34,
+   "amount": 59245046409.0,
+   "lead_code": "601872",
+   "lead_name": "招商轮船",
+   "lead_pct": 7.02,
    "hot": 50,
-   "limit_up": 1,
-   "stocks": [
-    {
-     "code": "600241",
-     "name": "时代万恒",
-     "pct": 9.94
-    },
-    {
-     "code": "600579",
-     "name": "中化装备",
-     "pct": 5.26
-    },
-    {
-     "code": "600961",
-     "name": "株冶集团",
-     "pct": 3.86
-    }
-   ],
+   "limit_up": 0,
+   "stocks": [],
+   "news": null
+  },
+  {
+   "code": "BK1639",
+   "name": "周期股",
+   "pct": 0.91,
+   "delta": -0.15,
+   "prev_pct": 1.06,
+   "stock_count": 98,
+   "amount": 123055797076.0,
+   "lead_code": "002709",
+   "lead_name": "天赐材料",
+   "lead_pct": 7.15,
+   "hot": 50,
+   "limit_up": 0,
+   "stocks": [],
    "news": null
   }
  ],
  "sustained": [
   {
-   "code": "gn_xny",
-   "name": "新能源",
-   "up_days": 4,
+   "code": "BK0505",
+   "name": "中字头",
+   "up_days": 5,
    "window": 5,
-   "latest": 0.32,
+   "latest": 2.09,
    "series": [
-    0.26,
-    -1.78,
-    0.07,
-    0.01,
-    0.32
+    0.78,
+    1.57,
+    0.94,
+    1.02,
+    2.09
    ]
   },
   {
-   "code": "gn_krb",
-   "name": "可燃冰",
-   "up_days": 4,
+   "code": "BK1666",
+   "name": "大盘价值",
+   "up_days": 5,
    "window": 5,
-   "latest": 0.22,
+   "latest": 2.0,
    "series": [
-    0.09,
-    -2.0,
-    1.04,
-    0.15,
-    0.22
+    1.13,
+    0.6,
+    0.78,
+    0.92,
+    2.0
    ]
   },
   {
-   "code": "gn_ztss",
-   "name": "整体上市",
-   "up_days": 4,
-   "window": 5,
-   "latest": 0.14,
-   "series": [
-    0.47,
-    -0.4,
-    0.27,
-    0.43,
-    0.14
-   ]
-  },
-  {
-   "code": "gn_xxaq",
-   "name": "信息安全",
-   "up_days": 4,
-   "window": 5,
-   "latest": -0.01,
-   "series": [
-    2.19,
-    2.0,
-    1.29,
-    6.23,
-    -0.01
-   ]
-  },
-  {
-   "code": "gn_mtjzm",
-   "name": "天津自贸",
-   "up_days": 3,
-   "window": 5,
-   "latest": 2.32,
-   "series": [
-    -0.03,
-    -1.29,
-    2.71,
-    0.03,
-    2.32
-   ]
-  },
-  {
-   "code": "gn_scp",
-   "name": "奢侈品",
-   "up_days": 3,
-   "window": 5,
-   "latest": 1.91,
-   "series": [
-    -0.42,
-    0.25,
-    -0.45,
-    0.34,
-    1.91
-   ]
-  },
-  {
-   "code": "gn_bjgn",
-   "name": "白酒概念",
-   "up_days": 3,
-   "window": 5,
-   "latest": 1.84,
-   "series": [
-    -0.83,
-    0.07,
-    -0.29,
-    0.51,
-    1.84
-   ]
-  },
-  {
-   "code": "gn_gtdc",
-   "name": "固态电池",
-   "up_days": 3,
+   "code": "BK1139",
+   "name": "中特估",
+   "up_days": 5,
    "window": 5,
    "latest": 1.78,
    "series": [
-    0.19,
-    -0.5,
-    0.37,
-    -1.45,
+    0.63,
+    0.85,
+    0.87,
+    0.65,
     1.78
+   ]
+  },
+  {
+   "code": "BK1757",
+   "name": "2026三季报扭亏",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.49,
+   "series": [
+    2.0,
+    2.63,
+    2.79,
+    2.88,
+    1.49
+   ]
+  },
+  {
+   "code": "BK0979",
+   "name": "低碳冶金",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.46,
+   "series": [
+    3.1,
+    2.27,
+    1.75,
+    1.71,
+    1.46
+   ]
+  },
+  {
+   "code": "BK1640",
+   "name": "价值股",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.35,
+   "series": [
+    1.3,
+    0.55,
+    0.85,
+    1.04,
+    1.35
+   ]
+  },
+  {
+   "code": "BK1662",
+   "name": "权重股",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.08,
+   "series": [
+    0.62,
+    1.0,
+    0.78,
+    0.61,
+    1.08
+   ]
+  },
+  {
+   "code": "BK0519",
+   "name": "稀缺资源",
+   "up_days": 5,
+   "window": 5,
+   "latest": 1.06,
+   "series": [
+    1.77,
+    2.18,
+    1.81,
+    2.03,
+    1.06
    ]
   }
  ],
@@ -1272,5 +1154,5 @@
   "2026-12-30"
  ],
  "note": null,
- "generated_at": "2026-12-30 15:03:22"
+ "generated_at": "2026-12-30 15:37:45"
 }
