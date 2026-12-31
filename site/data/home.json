@@ -1376,24 +1376,24 @@
    "symbol": "NVDA",
    "name": "英伟达 NVDA",
    "sector": "AI算力",
-   "price": "134.58",
-   "pct": -1.53,
+   "price": "134.55",
+   "pct": -1.55,
    "a_themes": []
   },
   {
    "symbol": "XLK",
    "name": "美股科技ETF",
    "sector": "科技成长",
-   "price": "162.46",
-   "pct": -1.69,
+   "price": "162.34",
+   "pct": -1.76,
    "a_themes": []
   },
   {
    "symbol": "TSLA",
    "name": "特斯拉 TSLA",
    "sector": "智能汽车/机器人",
-   "price": "388.56",
-   "pct": 0.26,
+   "price": "386.29",
+   "pct": -0.32,
    "a_themes": [
     {
      "code": "gn_gtdc",
@@ -1409,8 +1409,8 @@
    "symbol": "AAPL",
    "name": "苹果 AAPL",
    "sector": "消费电子",
-   "price": "336.45",
-   "pct": -1.04,
+   "price": "335.64",
+   "pct": -1.28,
    "a_themes": [
     {
      "code": "gn_pggn",
@@ -1767,5 +1767,5 @@
   "2026-12-31"
  ],
  "note": null,
- "generated_at": "2026-12-31 17:30:18"
+ "generated_at": "2026-12-31 18:01:19"
 }
